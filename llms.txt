@@ -1,0 +1,16 @@
+# Bizzagi
+
+> Agensi digital marketing di Jakarta dengan layanan pengelolaan media sosial, content dan email marketing, iklan Facebook dan Instagram, SEO, data analytics, dan pengembangan website.
+
+## Layanan dan halaman penting
+
+- [Beranda](https://bizzagi.com/)
+- [Layanan](https://bizzagi.com/#services)
+- [Portofolio](https://bizzagi.com/#portfolio)
+- [Kontak](https://bizzagi.com/#contact)
+- [Blog](https://bizzagi.com/blog)
+
+## Artikel blog
+
+- [Apa Itu SEO?](https://bizzagi.com/blog/apa-itu-seo)
+- [Social Media Marketing untuk Bisnis](https://bizzagi.com/blog/social-media-marketing-untuk-bisnis)
