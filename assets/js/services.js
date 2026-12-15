@@ -87,7 +87,7 @@
       });
 
       if (matchCountEl) {
-        matchCountEl.textContent = `${totalMatches} layanan yang cocok`;
+        matchCountEl.textContent = `${totalMatches} SKU`;
       }
       if (emptyStateEl) {
         emptyStateEl.classList.toggle("is-visible", totalMatches === 0);

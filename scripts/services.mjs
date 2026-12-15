@@ -247,25 +247,34 @@ ${renderHeader("services")}
         <div class="bz-wrap">
           <div class="bz-toolbar">
             <div class="bz-search-box">
+              <span class="bz-search-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </span>
               <input
                 type="search"
                 class="bz-search-input"
                 data-catalog-search
-                placeholder="Coba: landing page, pen test, shopee, seo, bot discord, ai agent"
+                placeholder="Cari layanan: landing page, pen test, shopee, seo, bot, ai agent..."
                 aria-label="Cari layanan Bizzagi"
               />
-              <button type="button" class="bz-search-clear" data-catalog-clear aria-label="Hapus pencarian">&times;</button>
+              <div class="bz-search-trailing">
+                <button type="button" class="bz-search-clear" data-catalog-clear aria-label="Hapus pencarian">&times;</button>
+                <span class="bz-match-count" data-catalog-count>${services.length} SKU</span>
+              </div>
             </div>
-            <select class="bz-select" data-catalog-category aria-label="Filter kategori layanan">
-              <option value="all">Semua kategori (${categories.length})</option>
-${categories.map((cat) => `              <option value="${cat.id}">${cat.index} — ${escapeHtml(cat.name)}</option>`).join("\n")}
-            </select>
-          </div>
 
-          <div class="bz-toolbar-meta">
-            <div class="bz-match-count" data-catalog-count>${services.length} layanan yang cocok</div>
-            <a href="${fallbackWa}" target="_blank" rel="noopener noreferrer" class="bz-btn bz-btn-wa bz-btn-sm">
-              Tidak ada di daftar? Ceritakan lewat WhatsApp
+            <div class="bz-select-wrap">
+              <select class="bz-select" data-catalog-category aria-label="Filter kategori layanan">
+                <option value="all">Semua kategori (${categories.length})</option>
+${categories.map((cat) => `                <option value="${cat.id}">${cat.index} — ${escapeHtml(cat.name)}</option>`).join("\n")}
+              </select>
+              <span class="bz-select-chevron" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </div>
+
+            <a href="${fallbackWa}" target="_blank" rel="noopener noreferrer" class="bz-btn bz-btn-wa bz-toolbar-wa">
+              Request custom via WhatsApp
             </a>
           </div>
         </div>
