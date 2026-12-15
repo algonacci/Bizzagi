@@ -787,9 +787,10 @@ section {
 }
 
 .services-sku-board-eyebrow {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: "Poppins", "Open Sans", sans-serif;
   font-size: 12px;
-  letter-spacing: 0.12em;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #6fff63;
   margin-bottom: 6px;
@@ -834,8 +835,9 @@ section {
 }
 
 .services-sku-rows .sku-id {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: "Cascadia Mono", Consolas, monospace;
   font-size: 13px;
+  font-weight: 600;
   color: #6fff63;
 }
 
@@ -845,7 +847,8 @@ section {
 }
 
 .services-sku-rows .sku-price {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: "Poppins", "Open Sans", sans-serif;
+  font-variant-numeric: tabular-nums;
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
