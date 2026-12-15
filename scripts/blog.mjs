@@ -469,7 +469,7 @@ export function buildBlog() {
   }
   writeFileSync(join(ROOT, "blog.html"), listPage(posts));
 
-  const entry = (path, changefreq, priority, lastmod = "2026-12-08") =>
+  const entry = (path, changefreq, priority, lastmod = posts[0]?.date || "2026-12-08") =>
     `    <url>\n        <loc>${SITE}${path}</loc>\n        <lastmod>${lastmod}T00:00:00+00:00</lastmod>\n        <changefreq>${changefreq}</changefreq>\n        <priority>${priority}</priority>\n    </url>`;
   const sitemap = `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${entry("/", "daily", "1.00")}
