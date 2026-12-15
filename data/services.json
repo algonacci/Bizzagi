@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "brand": "Bizzagi",
+    "legalEntity": "PT Algonacci Sobat Nusantara",
+    "site": "https://bizzagi.com",
+    "whatsappNumber": "6281299851190",
+    "whatsappDisplay": "+62 812 9985 1190",
+    "email": "bizzagi.id@gmail.com",
+    "address": "Jl. Letjen S. Parman No.28, Grogol Petamburan, Kota Jakarta Barat, DKI Jakarta 11470",
+    "currency": "IDR",
+    "lastUpdated": "2026-12-15"
+  },
+  "process": [
+    {
+      "step": "01",
+      "title": "Pilih SKU layanan",
+      "description": "Pilih langsung dari katalog atau diskusikan kebutuhan lewat WhatsApp. Ruang lingkup, kriteria selesai, dan harga mulai terlihat jelas sejak awal."
+    },
+    {
+      "step": "02",
+      "title": "Setujui kerangka tertulis",
+      "description": "Tahap 1 adalah dokumen kerangka/spesifikasi kerja. Ini satu-satunya tahap untuk revisi arah agar ruang lingkup tetap tajam dan bebas scope creep."
+    },
+    {
+      "step": "03",
+      "title": "Eksekusi & verifikasi QA",
+      "description": "Tim dan workflow terotomasi Bizzagi mengeksekusi pekerjaan sesuai kerangka, lengkap dengan quality gate dan review operator sebelum preview dikirim."
+    },
+    {
+      "step": "04",
+      "title": "Lunasi & serah terima penuh",
+      "description": "Setelah pelunasan penuh, seluruh hasil kerja—kode sumber, dokumentasi, akses deployment, atau laporan audit—diserahkan sepenuhnya ke tangan Anda."
+    }
+  ],
+  "rules": [
+    {
+      "title": "Dibayar penuh sebelum serah terima",
+      "description": "Preview dan laporan kemajuan dibagikan selama pengerjaan. Serah terima penuh atas source code, aset final, akses produksi, atau aktivasi live dilakukan setelah pelunasan 100%."
+    },
+    {
+      "title": "Revisi arah berakhir di Tahap 1",
+      "description": "Semua penyesuaian struktur, alur, atau spesifikasi dilakukan sampai kerangka Tahap 1 disetujui. Perubahan besar setelah persetujuan dihitung sebagai SKU tambahan agar jadwal tetap terjaga."
+    },
+    {
+      "title": "Biaya pihak ketiga terpisah & atas nama Anda",
+      "description": "Domain, hosting berbayar, saldo iklan (ad spend), serta kuota API pihak ketiga tidak termasuk harga SKU dan didaftarkan atas nama bisnis Anda agar kepemilikan penuh tetap milik Anda."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Apa bedanya Bizzagi dengan agensi biasa atau langganan software SaaS?",
+      "a": "Bizzagi beroperasi dengan model Service-as-a-Software. Anda tidak membeli akses dashboard yang harus Anda kerjakan sendiri, dan tidak terjebak proses penawaran agensi yang lambat. Anda membeli hasil kerja yang selesai, terukur, dengan kode SKU, ruang lingkup tertulis, dan harga mulai terbuka."
+    },
+    {
+      "q": "Apakah harga di katalog sudah final?",
+      "a": "Harga yang tertera adalah harga mulai untuk ruang lingkup standar pada masing-masing SKU. Jika kebutuhan Anda sesuai spesifikasi standar di halaman layanan dan ketentuan, harganya tetap sama. Penyesuaian kompleksitas di luar scope standar selalu dikonfirmasi tertulis sebelum Tahap 1 dimulai."
+    },
+    {
+      "q": "Bagaimana sistem pembayaran dan terminnya?",
+      "a": "Untuk proyek standar, DP dibayarkan setelah kerangka Tahap 1 disetujui, dan pelunasan dilakukan sebelum serah terima penuh aset/kode/deployment. Pembayaran dilakukan melalui invoice resmi PT Algonacci Sobat Nusantara (transfer bank BCA)."
+    },
+    {
+      "q": "Berapa kali revisi yang termasuk dalam setiap SKU?",
+      "a": "Pada Tahap 1 (penyusunan kerangka/spesifikasi), Anda dapat menyesuaikan struktur dan ruang lingkup hingga disetujui. Setelah masuk tahap eksekusi, penyempurnaan minor sesuai kerangka tetap kami bereskan, sedangkan perubahan arah total atau fitur baru dihitung sebagai SKU terpisah."
+    },
+    {
+      "q": "Apakah kode sumber dan aset menjadi milik klien sepenuhnya?",
+      "a": "Ya. Setelah pembayaran lunas, seluruh deliverable yang disepakati pada SKU—termasuk source code, repositori, konfigurasi workflow, atau laporan audit—menjadi hak milik penuh klien."
+    },
+    {
+      "q": "Bagaimana prosedur untuk layanan Security & Penetration Testing?",
+      "a": "Semua pengujian keamanan hanya dilakukan pada aset yang secara sah Anda miliki atau kelola, disertai surat otorisasi tertulis (Rules of Engagement) sebelum pemindaian atau pengujian dimulai."
+    },
+    {
+      "q": "Bagaimana jika pekerjaan yang saya butuhkan belum ada di daftar SKU?",
+      "a": "Klik tombol WhatsApp dan jelaskan target hasil akhirnya dalam beberapa baris. Kami akan memetakan kebutuhan Anda menjadi kombinasi SKU yang ada atau menyusun proposal ruang lingkup tertulis dengan harga tetap sebelum mulai."
+    }
+  ],
+  "categories": [
+    {
+      "id": "web-app-engineering",
+      "index": "01",
+      "name": "Web & App Engineering",
+      "shortName": "Web & App",
+      "icon": "ri-code-s-slash-line",
+      "description": "Landing page, halaman peluncuran produk, situs perusahaan, aplikasi web MVP, hingga setup hosting dan optimasi kecepatan."
+    },
+    {
+      "id": "growth-digital-ops",
+      "index": "02",
+      "name": "Growth & Digital Operations",
+      "shortName": "Growth & Ops",
+      "icon": "ri-line-chart-line",
+      "description": "Technical SEO, eksekusi artikel SEO/GEO, iklan Meta, operasional konten media sosial, email automation, desain UI/UX, dan bot komunitas."
+    },
+    {
+      "id": "marketplace-commerce",
+      "index": "03",
+      "name": "Marketplace & E-Commerce Optimization",
+      "shortName": "Marketplace Ops",
+      "icon": "ri-store-2-line",
+      "description": "Optimasi toko Shopee, perbaikan katalog produk, pengelolaan iklan marketplace, hingga analitik order dan performa penjualan."
+    },
+    {
+      "id": "security-audits",
+      "index": "04",
+      "name": "Security & Technical Audits",
+      "shortName": "Security Audits",
+      "icon": "ri-shield-check-line",
+      "description": "Penetration testing dasar, audit keamanan API, pemeriksaan dependensi dan kebocoran rahasia kode, serta hardening server dan Cloudflare."
+    },
+    {
+      "id": "ai-agents-automation",
+      "index": "05",
+      "name": "AI Agents & Business Automation",
+      "shortName": "AI & Automation",
+      "icon": "ri-robot-2-line",
+      "description": "Workflow automasi bisnis, agen AI untuk customer support dan knowledge base internal, ekstraksi dokumen otomatis, hingga sinkronisasi CRM."
+    }
+  ],
+  "services": [
+    {
+      "sku": "BZ-001",
+      "slug": "one-page-landing-page",
+      "category": "web-app-engineering",
+      "featured": true,
+      "title": "Landing page satu halaman",
+      "summary": "Halaman web fokus konversi yang menjelaskan penawaran Anda secara jelas dan mendorong calon klien langsung menghubungi atau memesan.",
+      "priceIdr": 750000,
+      "priceNote": "Harga awal. Domain dan hosting berbayar tidak termasuk.",
+      "turnaround": "3 hari kerja",
+      "keywords": ["landing page", "one page", "website", "konversi", "promosi", "halaman jualan"],
+      "deliverables": [
+        "Kerangka tertulis struktur halaman dan alur pesan (Tahap 1)",
+        "Desain dan kode HTML/CSS/JS responsif untuk ponsel dan desktop",
+        "Tag dasar SEO (title, meta description, Open Graph, canonical)",
+        "Integrasi tombol CTA WhatsApp atau tautan formulir order",
+        "Panduan deployment atau setup awal ke Vercel / Netlify"
+      ],
+      "clientInputs": [
+        "Ringkasan produk/jasa, target audiens, dan 1 tujuan CTA utama",
+        "Logo, preferensi warna brand, serta foto/aset asli (jika ada)",
+        "Nomor WhatsApp atau tautan tujuan konversi"
+      ],
+      "exclusions": [
+        "Biaya pembelian domain dan langganan hosting berbayar",
+        "Pembuatan sistem login, database, atau panel admin CMS",
+        "Fotografi produk, produksi video, atau integrasi payment gateway"
+      ],
+      "acceptanceCriteria": [
+        "Tampilan rapi tanpa horizontal overflow pada layar 375px dan 1440px",
+        "Semua tautan CTA, anchor navigasi, dan metadata SEO tervalidasi",
+        "Skor performa halaman statis siap tayang tanpa error konsol browser"
+      ]
+    },
+    {
+      "sku": "BZ-002",
+      "slug": "product-launch-page",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Halaman peluncuran produk & waitlist",
+      "summary": "Halaman khusus peluncuran produk baru dengan penonjolan fitur, perbandingan paket, FAQ, dan formulir pendaftaran waitlist.",
+      "priceIdr": 1250000,
+      "priceNote": "Harga awal. Biaya domain dan layanan email pihak ketiga tidak termasuk.",
+      "turnaround": "4 hari kerja",
+      "keywords": ["product launch", "waitlist", "saas", "peluncuran produk", "pre-order", "landing page"],
+      "deliverables": [
+        "Kerangka copywriting peluncuran produk dan struktur section",
+        "Halaman responsif dengan bagian fitur, tabel harga, dan FAQ interaktif",
+        "Formulir waitlist terhubung ke Google Sheets, webhook, atau Formspree",
+        "Event tracking dasar untuk klik CTA dan pengiriman formulir",
+        "Kode sumber lengkap + panduan deploy ke produksi"
+      ],
+      "clientInputs": [
+        "Detail fitur utama, keunggulan produk, dan daftar harga/paket",
+        "Screenshot produk atau mockup tampilan yang ingin ditampilkan",
+        "Akun tujuan penyimpanan data waitlist"
+      ],
+      "exclusions": [
+        "Integrasi checkout pembayaran atau manajemen langganan otomatis",
+        "Desain ilustrasi 3D khusus atau animasi video motion",
+        "Biaya berlangganan tools email marketing atau analytics berbayar"
+      ],
+      "acceptanceCriteria": [
+        "Pengiriman formulir waitlist berhasil masuk ke tujuan data yang disepakati",
+        "Struktur heading, metadata Open Graph, dan JSON-LD valid",
+        "Diuji pada tampilan mobile dan desktop tanpa broken asset"
+      ]
+    },
+    {
+      "sku": "BZ-003",
+      "slug": "company-profile-website",
+      "category": "web-app-engineering",
+      "featured": true,
+      "title": "Website company profile multi-halaman",
+      "summary": "Situs perusahaan cepat dan profesional (hingga 5 halaman) yang siap tampil kredibel di Google maupun mesin pencari AI.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk hingga 5 halaman inti. Domain tidak termasuk.",
+      "turnaround": "7 hari kerja",
+      "keywords": ["company profile", "compro", "website perusahaan", "multi halaman", "web development"],
+      "deliverables": [
+        "Arsitektur informasi & kerangka tertulis hingga 5 halaman (Beranda, Tentang, Layanan, Portofolio, Kontak)",
+        "Build web statis/modern responsif dengan kecepatan tinggi",
+        "Konfigurasi SEO & GEO dasar: sitemap.xml, robots.txt, llms.txt, dan Organization JSON-LD",
+        "Integrasi kontak WhatsApp, peta lokasi, dan formulir pertanyaan",
+        "Serah terima repositori Git dan deployment produksi"
+      ],
+      "clientInputs": [
+        "Profil perusahaan, daftar layanan, portofolio/klien, dan kontak resmi",
+        "Logo resolusi tinggi dan panduan identitas visual (jika ada)",
+        "Akses DNS domain atau akun Vercel/Cloudflare saat tahap deployment"
+      ],
+      "exclusions": [
+        "Halaman di luar batas 5 halaman inti (dapat ditambah per halaman)",
+        "Sistem backend kustom, portal klien, atau e-commerce penuh",
+        "Biaya pembelian domain dan email bisnis berbayar"
+      ],
+      "acceptanceCriteria": [
+        "Seluruh halaman dapat diakses dengan clean URL dan canonical benar",
+        "Schema Organization dan sitemap.xml valid tanpa error",
+        "Responsive check lulus pada mobile, tablet, dan desktop"
+      ]
+    },
+    {
+      "sku": "BZ-004",
+      "slug": "hosting-deployment-setup",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Setup hosting, domain, SSL & CI/CD",
+      "summary": "Konfigurasi produksi bersih untuk menghubungkan repositori kode Anda ke domain resmi dengan SSL aktif dan auto-deploy.",
+      "priceIdr": 600000,
+      "priceNote": "Harga awal untuk 1 aplikasi/situs. Biaya server dan domain terpisah.",
+      "turnaround": "2 hari kerja",
+      "keywords": ["hosting", "deploy", "vercel", "cloudflare", "vps", "ssl", "dns", "ci cd"],
+      "deliverables": [
+        "Konfigurasi DNS (A/CNAME/TXT), domain utama, dan redirect www/non-www",
+        "Aktivasi HTTPS/SSL otomatis dan header keamanan dasar",
+        "Setup pipeline auto-deploy dari GitHub ke Vercel, Cloudflare Pages, atau VPS",
+        "Verifikasi environment variable dan health check produksi",
+        "Catatan handover konfigurasi agar tim Anda mudah mengelola"
+      ],
+      "clientInputs": [
+        "Akses repositori kode aplikasi/situs yang siap dibangun",
+        "Akses panel DNS domain dan akun platform hosting milik klien",
+        "Daftar environment variable yang dibutuhkan aplikasi"
+      ],
+      "exclusions": [
+        "Biaya pembelian domain, VPS, atau paket hosting berbayar",
+        "Perbaikan bug besar pada kode aplikasi yang gagal build",
+        "Arsitektur multi-region, Kubernetes, atau maintenance bulanan"
+      ],
+      "acceptanceCriteria": [
+        "Domain utama resolve dengan HTTPS valid tanpa mixed-content error",
+        "Push ke branch utama memicu deployment otomatis hingga status sukses",
+        "Dokumentasi singkat kredensial dan langkah rollback diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-005",
+      "slug": "web-app-mvp",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Aplikasi web MVP & dashboard internal",
+      "summary": "Bangun versi awal aplikasi web atau dashboard operasional dengan autentikasi, database terstruktur, dan alur kerja inti siap pakai.",
+      "priceIdr": 6500000,
+      "priceNote": "Harga awal untuk 1 alur bisnis inti (hingga 4 modul CRUD + login).",
+      "turnaround": "14 hari kerja",
+      "keywords": ["web app", "mvp", "dashboard", "aplikasi web", "crud", "internal tool", "portal"],
+      "deliverables": [
+        "Dokumen spesifikasi teknis, skema database, dan wireframe alur utama (Tahap 1)",
+        "Aplikasi web full-stack dengan autentikasi pengguna dan role dasar",
+        "Hingga 4 modul pengelolaan data (CRUD), pencarian, dan ekspor CSV",
+        "Deployment ke lingkungan staging dan produksi siap pakai",
+        "Repositori kode bersih + panduan instalasi dan penggunaan"
+      ],
+      "clientInputs": [
+        "Penjelasan alur kerja operasional saat ini dan peran pengguna",
+        "Contoh data atau spreadsheet yang ingin dipindahkan ke aplikasi",
+        "Akun hosting/database pilihan klien untuk lingkungan produksi"
+      ],
+      "exclusions": [
+        "Aplikasi mobile native (iOS/Android) atau integrasi ERP kompleks",
+        "Fitur tambahan di luar 4 modul inti yang disepakati pada Tahap 1",
+        "Biaya langganan cloud, database terkelola, atau SMTP pihak ketiga"
+      ],
+      "acceptanceCriteria": [
+        "Seluruh alur CRUD dan autentikasi lulus uji fungsional end-to-end",
+        "Migrasi database terdokumentasi dan dapat dijalankan ulang bersih",
+        "Tidak ada kebocoran kredensial pada repositori kode"
+      ]
+    },
+    {
+      "sku": "BZ-006",
+      "slug": "web-performance-optimization",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Optimasi performa & Core Web Vitals",
+      "summary": "Percepat waktu muat situs Anda agar LCP, CLS, dan skor mobile Lighthouse membaik tanpa merusak tampilan yang sudah ada.",
+      "priceIdr": 1200000,
+      "priceNote": "Harga awal untuk 1 website statis atau frontend (hingga 10 template halaman).",
+      "turnaround": "3 hari kerja",
+      "keywords": ["core web vitals", "lighthouse", "lcp", "speed", "performa website", "optimasi kecepatan"],
+      "deliverables": [
+        "Audit baseline Lighthouse mobile & desktop (sebelum perbaikan)",
+        "Kompresi & konversi gambar ke WebP/AVIF beserta ukuran eksplisit",
+        "Defer/cleanup script dan CSS vendor yang memblokir render",
+        "Optimasi font loading, lazy loading, dan header cache statis",
+        "Laporan perbandingan metrik sebelum vs sesudah perbaikan"
+      ],
+      "clientInputs": [
+        "URL website dan akses repositori kode sumber",
+        "Akses CDN/Cloudflare atau hosting jika perlu pengaturan caching"
+      ],
+      "exclusions": [
+        "Penulisan ulang backend server atau migrasi framework penuh",
+        "Optimasi script pihak ketiga di luar kendali repositori (misal tag iklan eksternal)",
+        "Redesign visual layout website"
+      ],
+      "acceptanceCriteria": [
+        "Peningkatan terukur pada LCP dan total payload halaman dibanding baseline",
+        "Tidak ada regresi tampilan visual atau fungsi interaksi utama",
+        "Laporan audit sebelum dan sesudah dilampirkan dalam format dokumen"
+      ]
+    },
+    {
+      "sku": "BZ-007",
+      "slug": "technical-seo-audit",
+      "category": "growth-digital-ops",
+      "featured": true,
+      "title": "Audit & perbaikan Technical SEO + GEO",
+      "summary": "Perbaiki fondasi teknis situs agar halaman penting terindeks bersih oleh Google dan mudah dikutip mesin pencari AI.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga awal untuk situs hingga 50 URL. Sudah termasuk implementasi perbaikan teknis dasar.",
+      "turnaround": "4 hari kerja",
+      "keywords": ["seo", "technical seo", "geo", "audit seo", "sitemap", "json-ld", "gsc", "llms.txt"],
+      "deliverables": [
+        "Laporan audit teknis: indexing, canonical, status code, heading, dan meta tag",
+        "Perbaikan langsung pada robots.txt, sitemap.xml, canonical, dan title/description",
+        "Implementasi structured data JSON-LD (Organization, Breadcrumb, Service/Article)",
+        "Penyusunan file llms.txt untuk keterbacaan mesin pencari AI (GEO)",
+        "Checklist submit Google Search Console & Bing Webmaster Tools"
+      ],
+      "clientInputs": [
+        "URL situs dan akses repositori kode atau CMS",
+        "Akses baca Google Search Console (jika sudah terpasang)"
+      ],
+      "exclusions": [
+        "Jaminan peringkat #1 pada kata kunci tertentu",
+        "Pembelian backlink atau kampanye PR eksternal",
+        "Penulisan artikel blog baru (tersedia di SKU BZ-008)"
+      ],
+      "acceptanceCriteria": [
+        "Zero error pada validasi JSON-LD dan tidak ada canonical ganda/rusak",
+        "Sitemap.xml dan robots.txt konsisten dengan URL aktif produksi",
+        "Perubahan dikirim via Pull Request atau commit terdokumentasi"
+      ]
+    },
+    {
+      "sku": "BZ-008",
+      "slug": "seo-geo-content-pack",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Paket artikel SEO & GEO statis (5 artikel)",
+      "summary": "Lima artikel informatif berbasis riset kata kunci dan struktur jawaban jelas untuk mendatangkan trafik organik non-brand.",
+      "priceIdr": 1750000,
+      "priceNote": "Harga awal untuk 5 artikel (800–1.200 kata per artikel) siap tayang.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["artikel seo", "blog", "content marketing", "copywriting", "geo", "konten website"],
+      "deliverables": [
+        "Riset 5 topik & kata kunci target sesuai intent calon klien Anda (Tahap 1)",
+        "5 artikel lengkap dalam format Markdown/HTML dengan internal link terukur",
+        "Meta title (<=60 karakter), meta description (<=155 karakter), dan slug bersih",
+        "Gambar cover legal (Unsplash berlisensi/atribusi) + alt text",
+        "Publikasi langsung via PR atau dokumen siap unggah ke CMS"
+      ],
+      "clientInputs": [
+        "Daftar produk/jasa prioritas dan profil calon pelanggan utama",
+        "Panduan gaya bahasa brand serta hal yang tidak boleh diklaim",
+        "Akses repo blog atau format file CMS yang dipakai"
+      ],
+      "exclusions": [
+        "Wawancara narasumber eksternal atau riset lapangan primer",
+        "Desain infografis kustom per artikel",
+        "Pengelolaan promosi berbayar untuk distribusi artikel"
+      ],
+      "acceptanceCriteria": [
+        "Setiap artikel memiliki H1 unik, struktur H2/H3 rapi, dan bebas klaim fiktif",
+        "Panjang meta title & description memenuhi batas SEO tanpa terpotong",
+        "Tautan internal mengarah ke halaman layanan/artikel aktif"
+      ]
+    },
+    {
+      "sku": "BZ-009",
+      "slug": "meta-ads-campaign-setup",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Setup & optimasi iklan Meta (FB & IG Ads)",
+      "summary": "Struktur kampanye Meta Ads yang rapi sejak hari pertama—lengkap dengan pixel tracking, audiens, copy iklan, dan rencana pengujian.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga jasa setup & 14 hari optimasi awal. Saldo iklan (ad spend) dibayar langsung oleh klien.",
+      "turnaround": "4 hari kerja",
+      "keywords": ["meta ads", "facebook ads", "instagram ads", "iklan", "performance marketing", "ads management"],
+      "deliverables": [
+        "Kerangka struktur kampanye, segmentasi audiens, dan pembagian budget (Tahap 1)",
+        "Verifikasi Meta Business Manager, Pixel/event konversi, atau integrasi Click-to-WhatsApp",
+        "3 variasi copy iklan + arahan brief kreatif untuk A/B testing awal",
+        "Setup kampanye siap aktif + monitoring dan penyesuaian 14 hari pertama",
+        "Ringkasan laporan metrik (CTR, CPC, CPL/hasil) dan rekomendasi scaling"
+      ],
+      "clientInputs": [
+        "Akses partner/admin ke Meta Business Portfolio, Ad Account, dan Page/IG",
+        "Materi visual/video produk dan penawaran promo yang berlaku",
+        "Metode pembayaran aktif pada akun iklan klien"
+      ],
+      "exclusions": [
+        "Budget belanja iklan (ad spend) ke Meta",
+        "Produksi syuting video komersial atau jasa talent/model",
+        "Penanganan akun iklan yang terkena pembatasan kebijakan (restricted/banned) sebelum mulai"
+      ],
+      "acceptanceCriteria": [
+        "Event tracking atau rute WhatsApp teruji aktif sebelum iklan dinyalakan",
+        "Seluruh ad set dan copy sesuai kebijakan iklan Meta",
+        "Laporan performa 14 hari dikirim lengkap dengan angka aktual"
+      ]
+    },
+    {
+      "sku": "BZ-010",
+      "slug": "social-media-content-ops",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Paket produksi & manajemen konten sosial media",
+      "summary": "Eksekusi bulanan terstruktur (12 konten feed/carousel + caption & kalender tayang) agar akun brand tetap aktif dan konsisten.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga per batch bulanan (12 konten visual + penjadwalan). Ad spend terpisah.",
+      "turnaround": "5 hari kerja untuk batch pertama",
+      "keywords": ["social media", "instagram", "konten", "desain feed", "carousel", "social media management"],
+      "deliverables": [
+        "Content pillar & kalender editorial 1 bulan (Tahap 1)",
+        "12 aset desain feed/carousel siap tayang dalam format rasio optimal",
+        "Copy caption terarah, CTA jelas, dan riset tagar relevan per unggahan",
+        "Penjadwalan publikasi rutin ke Instagram/LinkedIn sesuai kalender",
+        "Ringkasan performa bulanan (reach, engagement, konten teratas)"
+      ],
+      "clientInputs": [
+        "Panduan brand (logo, font, warna) dan materi foto/info produk terbaru",
+        "Agenda promo, peluncuran, atau acara perusahaan pada bulan berjalan",
+        "Akses penjadwalan akun media sosial"
+      ],
+      "exclusions": [
+        "Syuting video on-site, jasa talent, atau produksi Reels animasi berat",
+        "Customer service/balas DM real-time 24 jam",
+        "Biaya boost post atau kampanye iklan berbayar"
+      ],
+      "acceptanceCriteria": [
+        "Kalender editorial disetujui sebelum produksi desain dimulai",
+        "12 konten selesai sesuai spesifikasi ukuran dan bebas typo",
+        "Seluruh jadwal unggah terverifikasi di planner/akun klien"
+      ]
+    },
+    {
+      "sku": "BZ-011",
+      "slug": "email-marketing-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Setup automasi email marketing & sequence",
+      "summary": "Bangun alur email otomatis (welcome series, nurturing, atau follow-up lead) dengan autentikasi domain agar masuk kotak masuk utama.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga awal untuk 1 alur automasi (hingga 5 email). Langganan ESP terpisah.",
+      "turnaround": "4 hari kerja",
+      "keywords": ["email marketing", "newsletter", "automation", "sequence", "list building", "deliverability"],
+      "deliverables": [
+        "Peta alur automasi dan kerangka pesan 5 email (Tahap 1)",
+        "Konfigurasi DNS deliverability (SPF, DKIM, DMARC) pada domain pengirim",
+        "Template email responsif sesuai identitas visual brand",
+        "Pengaturan trigger otomatis, segmentasi dasar, dan tautan unsubscribe",
+        "Uji kirim end-to-end ke akun uji (Gmail/Outlook) + panduan pemakaian"
+      ],
+      "clientInputs": [
+        "Akun platform email (Brevo, Mailchimp, Resend, Loops, atau sejenisnya)",
+        "Akses DNS domain untuk verifikasi pengirim",
+        "Informasi penawaran atau lead magnet yang akan dikirimkan"
+      ],
+      "exclusions": [
+        "Biaya langganan bulanan platform email marketing (ESP)",
+        "Penyediaan atau pembelian daftar alamat email pihak ketiga (cold scraped list)",
+        "Integrasi custom API di luar konektor bawaan ESP"
+      ],
+      "acceptanceCriteria": [
+        "Catatan SPF dan DKIM terverifikasi hijau pada platform email",
+        "Simulasi trigger mengirim urutan email sesuai delay yang disepakati",
+        "Tampilan email rapi di layar mobile dan desktop"
+      ]
+    },
+    {
+      "sku": "BZ-012",
+      "slug": "discord-telegram-bot",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Bot Discord atau Telegram operasional & komunitas",
+      "summary": "Bot otomatis dengan perintah slash, notifikasi webhook, verifikasi anggota, atau pelaporan status tim secara deterministik.",
+      "priceIdr": 1800000,
+      "priceNote": "Harga awal untuk 1 bot dengan hingga 5 perintah/fitur inti. Hosting server terpisah.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["bot discord", "bot telegram", "chatbot", "komunitas", "webhook", "notifikasi"],
+      "deliverables": [
+        "Spesifikasi daftar command, hak akses role, dan alur pesan bot (Tahap 1)",
+        "Kode bot bersih (Node.js/Python) dengan hingga 5 command atau event trigger",
+        "Integrasi 1 sumber data eksternal (webhook, Google Sheets, atau REST API)",
+        "Error handling dan logging agar kegagalan mudah dilacak",
+        "Dokumentasi setup environment variable & panduan deploy"
+      ],
+      "clientInputs": [
+        "Token bot dari Discord Developer Portal atau Telegram BotFather",
+        "Daftar command yang diinginkan dan contoh format pesan output",
+        "Dokumentasi API/webhook jika terhubung ke sistem internal"
+      ],
+      "exclusions": [
+        "Biaya VPS/cloud untuk menjalankan bot 24/7",
+        "Integrasi pembayaran in-chat atau sistem moderasi AI skala enterprise",
+        "Penambahan fitur di luar 5 command yang disepakati di Tahap 1"
+      ],
+      "acceptanceCriteria": [
+        "Semua command merespons akurat dan menangani input tidak valid dengan aman",
+        "Bot berjalan stabil tanpa crash pada skenario uji",
+        "Kode sumber lengkap beserta README deployment diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-013",
+      "slug": "ui-ux-brand-kit",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Desain UI/UX halaman produk & kit visual Figma",
+      "summary": "Desain antarmuka Figma siap potong untuk developer—lengkap dengan sistem warna, tipografi, komponen, dan versi mobile.",
+      "priceIdr": 2000000,
+      "priceNote": "Harga awal untuk hingga 5 layar utama (desktop + mobile) di Figma.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["ui ux", "figma", "graphic design", "desain web", "wireframe", "design system"],
+      "deliverables": [
+        "Wireframe alur pengguna dan struktur tata letak (Tahap 1)",
+        "Desain high-fidelity hingga 5 layar (desktop dan mobile responsive)",
+        "Style guide mini: palet warna, skala tipografi, tombol, dan komponen kartu",
+        "File Figma rapi menggunakan Auto Layout dan penamaan layer terstruktur",
+        "Aset ikon/ilustrasi siap ekspor untuk tim engineering"
+      ],
+      "clientInputs": [
+        "Brief fitur/halaman, contoh referensi gaya visual, dan logo brand",
+        "Konten teks utama yang ingin dimasukkan ke desain"
+      ],
+      "exclusions": [
+        "Implementasi kode frontend (tersedia pada kategori Web & App Engineering)",
+        "Pembuatan logo perusahaan baru dari nol atau ilustrasi karakter kustom",
+        "Layar tambahan di luar batas 5 layar yang disepakati"
+      ],
+      "acceptanceCriteria": [
+        "Semua layar menggunakan Auto Layout konsisten dan kontras teks terbaca jelas",
+        "Tersedia spesifikasi spacing dan state tombol untuk handoff developer",
+        "File Figma dibagikan dengan akses penuh ke klien"
+      ]
+    },
+    {
+      "sku": "BZ-014",
+      "slug": "shopee-store-optimization",
+      "category": "marketplace-commerce",
+      "featured": true,
+      "title": "Audit & optimasi toko Shopee menyeluruh",
+      "summary": "Rapikan struktur toko Shopee Anda—dari dekorasi etalase, kategori produk, hingga mekanik promo—untuk mendorong konversi.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga awal untuk 1 toko Shopee (termasuk pembenahan hingga 20 produk prioritas).",
+      "turnaround": "4 hari kerja",
+      "keywords": ["shopee", "optimize shopee", "marketplace", "toko online", "e-commerce", "konversi"],
+      "deliverables": [
+        "Laporan audit kesehatan toko: trafik, rasio konversi, rating, dan struktur etalase",
+        "Penataan ulang dekorasi halaman toko dan kategori etalase produk",
+        "Optimasi judul, atribut, dan deskripsi untuk hingga 20 produk unggulan",
+        "Konfigurasi promo toko dasar (voucher ikuti toko, paket diskon, kombo hemat)",
+        "Rencana aksi 30 hari untuk menjaga momentum penjualan"
+      ],
+      "clientInputs": [
+        "Akses sub-akun Seller Centre Shopee dengan izin pengelolaan produk & dekorasi",
+        "Daftar 20 produk prioritas, margin harga, dan aturan batas diskon",
+        "Aset foto produk dan materi banner toko (jika ada)"
+      ],
+      "exclusions": [
+        "Biaya saldo Iklan Shopee atau subsidi voucher/flash sale",
+        "Pemotretan fisik produk di studio",
+        "Operasional chat pembeli dan pengemasan pengiriman harian"
+      ],
+      "acceptanceCriteria": [
+        "Dekorasi toko aktif di tampilan aplikasi mobile Shopee",
+        "20 produk prioritas terbarui judul, kategori, dan atribut wajibnya",
+        "Laporan audit + ringkasan perubahan diserahkan ke klien"
+      ]
+    },
+    {
+      "sku": "BZ-015",
+      "slug": "marketplace-catalog-seo",
+      "category": "marketplace-commerce",
+      "featured": false,
+      "title": "Optimasi katalog & SEO produk marketplace (30 SKU)",
+      "summary": "Perbaiki judul berbasis kata kunci pencarian pembeli, atribut wajib, variasi, dan deskripsi pada 30 produk Shopee/Tokopedia.",
+      "priceIdr": 1200000,
+      "priceNote": "Harga awal untuk 30 SKU produk pada 1 platform marketplace.",
+      "turnaround": "4 hari kerja",
+      "keywords": ["katalog", "seo produk", "shopee", "tokopedia", "marketplace", "judul produk"],
+      "deliverables": [
+        "Riset kata kunci pencarian marketplace untuk kategori produk Anda",
+        "Spreadsheet master revisi judul, deskripsi, dan atribut untuk 30 produk (Tahap 1)",
+        "Implementasi pembaruan langsung ke Seller Centre untuk seluruh 30 SKU",
+        "Pengecekan kelengkapan variasi, berat/dimensi pengiriman, dan harga coret",
+        "Dokumentasi pola penamaan agar tim internal mudah melanjutkan"
+      ],
+      "clientInputs": [
+        "Daftar 30 produk target beserta spesifikasi teknis dan keunggulan",
+        "Akses sub-akun Seller Centre untuk pembaruan katalog"
+      ],
+      "exclusions": [
+        "Pengeditan ulang foto produk secara massal atau desain watermark baru",
+        "Produk di luar batas 30 SKU (dapat ditambah per kelipatan 30)",
+        "Pengelolaan iklan berbayar marketplace"
+      ],
+      "acceptanceCriteria": [
+        "Seluruh 30 produk lolos pemeriksaan skor informasi produk tanpa peringatan wajib",
+        "Spreadsheet backup sebelum & sesudah diserahkan kepada klien",
+        "Tidak ada perubahan harga jual di luar persetujuan tertulis klien"
+      ]
+    },
+    {
+      "sku": "BZ-016",
+      "slug": "marketplace-ads-optimization",
+      "category": "marketplace-commerce",
+      "featured": false,
+      "title": "Setup & optimasi Iklan Shopee / Tokopedia",
+      "summary": "Struktur ulang iklan pencarian dan produk serupa agar anggaran iklan fokus pada SKU berkonversi tinggi dan ROAS terukur.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga jasa setup & 14 hari optimasi awal. Saldo iklan dibayar langsung oleh klien.",
+      "turnaround": "4 hari kerja",
+      "keywords": ["iklan shopee", "iklan tokopedia", "roas", "marketplace ads", "shopee ads"],
+      "deliverables": [
+        "Audit performa iklan historis untuk mendeteksi kata kunci boros",
+        "Pemilihan SKU pemenang dan struktur kampanye iklan (Tahap 1)",
+        "Setup iklan pencarian/produk serupa beserta batas anggaran harian",
+        "Optimasi bid dan pemangkasan kata kunci tidak efektif selama 14 hari",
+        "Laporan performa ROAS, ACOS, dan rekomendasi alokasi bulan berikutnya"
+      ],
+      "clientInputs": [
+        "Akses sub-akun Seller Centre dengan izin Iklan",
+        "Target margin bersih/ROAS minimal per kategori produk",
+        "Saldo iklan tersedia sesuai rencana anggaran harian"
+      ],
+      "exclusions": [
+        "Biaya top-up saldo iklan Shopee/Tokopedia",
+        "Perubahan harga jual atau pembuatan foto/video produk baru",
+        "Jaminan angka omzet tertentu di luar pengaruh stok dan daya saing harga"
+      ],
+      "acceptanceCriteria": [
+        "Batas biaya harian aktif sehingga pengeluaran tidak melewati pagu klien",
+        "Log perubahan bid & kata kunci selama 14 hari terdokumentasi",
+        "Laporan akhir memuat perbandingan metrik awal vs akhir periode"
+      ]
+    },
+    {
+      "sku": "BZ-017",
+      "slug": "marketplace-analytics-report",
+      "category": "marketplace-commerce",
+      "featured": false,
+      "title": "Dashboard & laporan analitik order marketplace",
+      "summary": "Ubah data ekspor order Shopee/Tokopedia yang berantakan menjadi dashboard performa SKU, margin, repeat order, dan tren bulanan.",
+      "priceIdr": 2000000,
+      "priceNote": "Harga awal untuk 1 toko/kanal dengan template update mandiri.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["analitik", "shopee analytics", "dashboard", "data analytics", "laporan penjualan", "order"],
+      "deliverables": [
+        "Definisi KPI utama: omzet bersih, kontribusi SKU (Pareto), pembatalan, dan repeat buyer",
+        "Script/pipeline pembersihan data ekspor order marketplace secara otomatis",
+        "Dashboard interaktif (Looker Studio / Web / Spreadsheet terstruktur)",
+        "Ringkasan temuan bisnis dari data historis 3–6 bulan terakhir",
+        "Panduan langkah pembaruan data bulanan untuk tim operasional"
+      ],
+      "clientInputs": [
+        "File ekspor data order/penghasilan dari Seller Centre (CSV/Excel)",
+        "Daftar HPP/margin per SKU (opsional jika ingin hitung laba kotor)"
+      ],
+      "exclusions": [
+        "Scraping ilegal atau integrasi API privat tanpa izin resmi platform",
+        "Integrasi real-time ke sistem akuntansi/ERP perusahaan",
+        "Entri data manual untuk transaksi offline yang tidak terstruktur"
+      ],
+      "acceptanceCriteria": [
+        "Angka total order dan omzet di dashboard cocok 100% dengan rekonsiliasi file sumber",
+        "Proses unggah data bulan baru terdokumentasi dan diuji berhasil",
+        "Akses penuh dashboard dan script pengolah diserahkan ke klien"
+      ]
+    },
+    {
+      "sku": "BZ-018",
+      "slug": "web-pentest-baseline",
+      "category": "security-audits",
+      "featured": true,
+      "title": "Web application penetration test dasar (OWASP)",
+      "summary": "Pengujian keamanan terotorisasi pada aplikasi web Anda berbasis OWASP Top 10 lengkap dengan bukti temuan dan panduan perbaikan.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 aplikasi web (hingga 15 endpoint/halaman utama). Wajib surat otorisasi.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["pentest", "pen test", "penetration testing", "owasp", "keamanan web", "security audit"],
+      "deliverables": [
+        "Dokumen Rules of Engagement (RoE) dan cakupan target pengujian (Tahap 1)",
+        "Pengujian manual & terotomasi mencakup autentikasi, akses kontrol, injeksi, XSS, dan konfigurasi",
+        "Laporan eksekutif & teknis lengkap dengan skor keparahan (CVSS) dan langkah reproduksi",
+        "Rekomendasi remediasi spesifik per temuan bagi tim developer",
+        "1x re-test verifikasi untuk temuan kritis/tinggi dalam 14 hari"
+      ],
+      "clientInputs": [
+        "Surat otorisasi tertulis pengujian pada domain/lingkungan target",
+        "URL lingkungan staging/produksi dan akun uji sesuai role aplikasi",
+        "Kontak teknis darurat selama jendela pengujian berlangsung"
+      ],
+      "exclusions": [
+        "Serangan Denial of Service (DoS/DDoS) atau rekayasa sosial terhadap karyawan",
+        "Implementasi langsung perbaikan kode pada repositori klien",
+        "Pengujian infrastruktur pihak ketiga di luar cakupan otorisasi"
+      ],
+      "acceptanceCriteria": [
+        "Seluruh checklist cakupan OWASP pada target teruji dan terdokumentasi",
+        "Setiap temuan disertai bukti reproduksi valid dan langkah perbaikan konkret",
+        "Laporan diserahkan secara privat hanya kepada pihak berwenang klien"
+      ]
+    },
+    {
+      "sku": "BZ-019",
+      "slug": "api-security-audit",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Audit keamanan & otorisasi REST/GraphQL API",
+      "summary": "Periksa celah BOLA/IDOR, kebocoran data, validasi token, dan rate limiting pada API produksi sebelum dimanfaatkan pihak tak berwenang.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 layanan API (hingga 20 endpoint terdokumentasi).",
+      "turnaround": "5 hari kerja",
+      "keywords": ["api security", "audit api", "idor", "bola", "jwt", "pentest", "keamanan"],
+      "deliverables": [
+        "Pemetaan cakupan endpoint dan matriks hak akses antar role (Tahap 1)",
+        "Pengujian OWASP API Security (BOLA, broken auth, mass assignment, rate limit)",
+        "Laporan temuan terstruktur beserta request/response bukti uji",
+        "Panduan patch kode dan konfigurasi header/CORS yang direkomendasikan",
+        "1x verifikasi ulang temuan prioritas tinggi setelah perbaikan"
+      ],
+      "clientInputs": [
+        "Dokumentasi API (OpenAPI/Swagger/Postman collection) dan izin tertulis",
+        "Minimal 2 akun uji berbeda role pada lingkungan staging atau sandbox"
+      ],
+      "exclusions": [
+        "Load testing/stress testing bervolume besar",
+        "Modifikasi langsung kode backend klien",
+        "Audit endpoint di luar daftar cakupan Tahap 1"
+      ],
+      "acceptanceCriteria": [
+        "Seluruh endpoint dalam cakupan diuji terhadap eskalasi hak akses antar akun",
+        "Temuan diberi prioritas jelas (Critical/High/Medium/Low)",
+        "Laporan teknis final dikirim melalui kanal aman"
+      ]
+    },
+    {
+      "sku": "BZ-020",
+      "slug": "code-dependency-security-audit",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Audit kode, dependensi & rahasia repositori",
+      "summary": "Pindai repositori Anda dari kebocoran API key, paket rentan (CVE), dan pola kode berisiko—disertai rencana perbaikan prioritas.",
+      "priceIdr": 2000000,
+      "priceNote": "Harga awal untuk 1 repositori (hingga 50.000 baris kode).",
+      "turnaround": "3 hari kerja",
+      "keywords": ["code audit", "dependency audit", "cve", "secret scanning", "github security", "sast"],
+      "deliverables": [
+        "Pemindaian riwayat Git untuk kebocoran token, password, dan file .env",
+        "Audit dependensi (npm/pip/composer/go) dengan peta risiko CVE aktual",
+        "Analisis statis (SAST) dan tinjauan manual area rawan (auth, query, upload)",
+        "Daftar prioritas perbaikan cepat vs perbaikan struktural",
+        "Konfigurasi opsional GitHub Actions / pre-commit hook pencegahan di masa depan"
+      ],
+      "clientInputs": [
+        "Akses baca sementara ke repositori Git terkait",
+        "Informasi singkat stack teknologi dan lingkungan produksi aplikasi"
+      ],
+      "exclusions": [
+        "Refactor besar-besaran arsitektur aplikasi",
+        "Upgrade mayor framework yang memecahkan banyak kompatibilitas (dapat dipesan terpisah)",
+        "Pengujian black-box pada server produksi"
+      ],
+      "acceptanceCriteria": [
+        "Seluruh temuan false-positive disaring manual sebelum masuk laporan",
+        "Setiap kebocoran rahasia (jika ditemukan) dilaporkan segera dengan langkah rotasi",
+        "Laporan PDF/Markdown lengkap dikirim ke pemilik repositori"
+      ]
+    },
+    {
+      "sku": "BZ-021",
+      "slug": "server-cloudflare-hardening",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Hardening server Linux, SSL & Cloudflare WAF",
+      "summary": "Kunci permukaan serangan VPS dan domain Anda dengan firewall ketat, SSH aman, proteksi bot Cloudflare, dan header keamanan.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga awal untuk 1 server VPS + 1 domain Cloudflare.",
+      "turnaround": "3 hari kerja",
+      "keywords": ["hardening", "vps", "linux", "cloudflare", "waf", "firewall", "ssh", "security"],
+      "deliverables": [
+        "Audit konfigurasi awal port terbuka, SSH, firewall, dan aturan Cloudflare",
+        "Hardening SSH (key-only, non-root login, fail2ban) dan aturan UFW minimal",
+        "Konfigurasi Cloudflare SSL Full (Strict), WAF rule dasar, dan proteksi rate limit",
+        "Penerapan security headers (HSTS, CSP dasar, X-Frame-Options, Referrer-Policy)",
+        "Dokumentasi baseline konfigurasi dan prosedur akses darurat"
+      ],
+      "clientInputs": [
+        "Akses SSH ke VPS dan akses admin/member zona Cloudflare",
+        "Daftar layanan/port resmi yang harus tetap terbuka"
+      ],
+      "exclusions": [
+        "Biaya paket Cloudflare Pro/Business atau layanan backup eksternal",
+        "Pembersihan server yang sudah terinfeksi malware/ransomware aktif",
+        "Monitoring keamanan 24/7 (Managed SOC)"
+      ],
+      "acceptanceCriteria": [
+        "Hanya port yang disepakati yang terbuka dari publik saat diverifikasi",
+        "Login SSH dengan password dinonaktifkan dan akses kunci klien teruji berhasil",
+        "SSL/TLS aktif mode Full (Strict) tanpa gangguan pada situs utama"
+      ]
+    },
+    {
+      "sku": "BZ-022",
+      "slug": "website-security-health-check",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Pemeriksaan kesehatan keamanan website bisnis",
+      "summary": "Cek cepat risiko paling umum pada situs perusahaan/WordPress: SSL, header keamanan, plugin rentan, eksposur file sensitif, dan DNS.",
+      "priceIdr": 1250000,
+      "priceNote": "Harga awal untuk 1 domain website utama.",
+      "turnaround": "3 hari kerja",
+      "keywords": ["security check", "website security", "ssl", "dns", "wordpress security", "audit keamanan"],
+      "deliverables": [
+        "Pemeriksaan eksternal SSL/TLS, security headers, dan catatan email DNS (SPF/DKIM/DMARC)",
+        "Pengecekan file/direktori sensitif yang terekspos ke publik",
+        "Inventaris versi CMS/plugin/library frontend yang rentan",
+        "Laporan ringkas berbahasa bisnis + checklist perbaikan untuk tim IT",
+        "Sesi klarifikasi singkat hasil temuan via chat/call"
+      ],
+      "clientInputs": [
+        "URL domain website utama dan konfirmasi kepemilikan situs",
+        "Akses baca panel CMS (opsional jika menggunakan WordPress/CMS)"
+      ],
+      "exclusions": [
+        "Penetration testing mendalam pada aplikasi login kompleks (lihat BZ-018)",
+        "Pengerjaan perbaikan langsung di server produksi",
+        "Pemulihan situs yang sedang diretas/defaced"
+      ],
+      "acceptanceCriteria": [
+        "Laporan mencakup status lulus/perlu perbaikan pada seluruh indikator utama",
+        "Rekomendasi perbaikan disusun berdasarkan dampak tertinggi terlebih dahulu",
+        "Diserahkan dalam bentuk dokumen siap dibagikan ke tim teknis"
+      ]
+    },
+    {
+      "sku": "BZ-023",
+      "slug": "ai-whatsapp-support-agent",
+      "category": "ai-agents-automation",
+      "featured": true,
+      "title": "AI Customer Support & Sales Agent (WhatsApp / Web)",
+      "summary": "Agen AI yang menjawab pertanyaan produk, menyaring prospek, dan mengalihkan kasus kompleks ke admin manusia dengan guardrail ketat.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal setup agen + 1 sumber knowledge base. Biaya API LLM & WhatsApp API terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": ["ai agent", "chatbot", "whatsapp bot", "customer support", "sales bot", "ai", "waba"],
+      "deliverables": [
+        "Desain alur percakapan, batas topik (guardrails), dan aturan eskalasi ke manusia (Tahap 1)",
+        "Setup agen AI berbasis knowledge base resmi produk/FAQ bisnis Anda",
+        "Integrasi ke 1 kanal utama (Widget Web atau WhatsApp Business API)",
+        "Pengujian 20 skenario pertanyaan umum & edge case untuk mencegah halusinasi",
+        "Dokumentasi cara memperbarui knowledge base dan panduan operasional"
+      ],
+      "clientInputs": [
+        "Dokumen FAQ, katalog produk/harga, dan SOP layanan pelanggan",
+        "Akun penyedia API LLM dan kanal WhatsApp Business API (jika ke WA)",
+        "Aturan kapan bot wajib berhenti dan meneruskan ke staf manusia"
+      ],
+      "exclusions": [
+        "Biaya pemakaian token LLM bulanan dan biaya percakapan Meta WABA",
+        "Integrasi transaksi pembayaran atau perubahan status pesanan di ERP kustom",
+        "Pembuatan konten FAQ bisnis dari nol tanpa informasi klien"
+      ],
+      "acceptanceCriteria": [
+        "20 skenario uji lulus tanpa jawaban mengarang di luar dokumen sumber",
+        "Mekanisme handoff ke manusia berjalan ketika pertanyaan di luar cakupan",
+        "Log percakapan tersimpan untuk audit kualitas berkala"
+      ]
+    },
+    {
+      "sku": "BZ-024",
+      "slug": "business-workflow-automation",
+      "category": "ai-agents-automation",
+      "featured": true,
+      "title": "Automasi workflow bisnis (n8n / Webhook / CRM)",
+      "summary": "Hilangkan pekerjaan salin-tempel berulang antar formulir, spreadsheet, email, WhatsApp, dan CRM lewat pipeline otomatis yang andal.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk 1 workflow utama (hingga 5 langkah/integrasi). Hosting n8n & API terpisah.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["automation", "n8n", "workflow", "webhook", "crm", "otomasi bisnis", "zapier", "make"],
+      "deliverables": [
+        "Pemetaan alur kerja, struktur data, dan skenario error handling (Tahap 1)",
+        "Implementasi workflow otomatis (n8n, script Node.js/Python, atau Make)",
+        "Notifikasi kegagalan otomatis (alert ke Slack/Telegram/Email) + retry logic",
+        "Pengujian end-to-end dengan data nyata dan skenario data tidak lengkap",
+        "Ekspor file workflow + dokumentasi teknis lengkap"
+      ],
+      "clientInputs": [
+        "Gambaran proses manual saat ini beserta contoh input & output",
+        "API key atau akses akun aplikasi yang akan dihubungkan",
+        "Server/akun n8n atau platform eksekusi pilihan klien"
+      ],
+      "exclusions": [
+        "Biaya server n8n, langganan SaaS pihak ketiga, atau kuota API",
+        "Otomasi sistem tertutup tanpa API yang memerlukan bypass anti-bot/CAPTCHA",
+        "Workflow tambahan di luar 1 proses inti yang disepakati"
+      ],
+      "acceptanceCriteria": [
+        "Workflow berjalan idempoten tanpa membuat data duplikat saat dipicu ulang",
+        "Simulasi error memicu notifikasi alert tanpa menghentikan layanan",
+        "Konfigurasi dapat diekspor dan dipulihkan ulang dengan mudah"
+      ]
+    },
+    {
+      "sku": "BZ-025",
+      "slug": "document-invoice-automation",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Pipeline ekstraksi dokumen & invoice otomatis",
+      "summary": "Ubah PDF/foto invoice, PO, atau formulir menjadi data terstruktur di spreadsheet atau database lengkap dengan validasi dan review.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 jenis dokumen (hingga 15 field data). Biaya API OCR/LLM terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": ["ekstraksi dokumen", "invoice", "ocr", "pdf", "ai automation", "data entry"],
+      "deliverables": [
+        "Skema field data, aturan validasi angka, dan alur review manusia (Tahap 1)",
+        "Pipeline ekstraksi otomatis dari folder/email/upload ke Google Sheets atau DB",
+        "Pemeriksaan konsistensi otomatis (misal subtotal + pajak = total) untuk menandai kasus ragu",
+        "Pengujian akurasi pada 15–20 sampel dokumen asli klien",
+        "Kode/workflow lengkap + panduan operasional tim admin"
+      ],
+      "clientInputs": [
+        "15–20 contoh dokumen asli (boleh disamarkan) yang mewakili variasi format",
+        "Daftar kolom data yang dibutuhkan di tujuan akhir",
+        "Akun penyedia API OCR/LLM milik klien"
+      ],
+      "exclusions": [
+        "Biaya pemakaian API OCR/LLM per halaman dokumen",
+        "Tulisan tangan tidak terbaca atau dokumen rusak parah tanpa review manusia",
+        "Integrasi langsung ke software akuntansi desktop tanpa API"
+      ],
+      "acceptanceCriteria": [
+        "Validasi silang angka otomatis menandai dokumen tidak konsisten ke antrean review",
+        "Hasil ekstraksi pada sampel uji terdokumentasi dengan metrik akurasi nyata",
+        "Pipeline berjalan otomatis dari input hingga tabel tujuan"
+      ]
+    },
+    {
+      "sku": "BZ-026",
+      "slug": "internal-ai-knowledge-base",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI Knowledge Base & asisten SOP internal tim (RAG)",
+      "summary": "Asisten pencarian internal yang menjawab pertanyaan tim berdasarkan SOP, dokumen proyek, dan kebijakan perusahaan lengkap dengan sitasi sumber.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk hingga 100 dokumen teks/PDF. Biaya hosting & API LLM terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": ["rag", "knowledge base", "sop", "ai internal", "chatbot perusahaan", "asisten ai"],
+      "deliverables": [
+        "Desain arsitektur indeksasi dokumen, hak akses, dan format sitasi sumber (Tahap 1)",
+        "Pipeline ingestion & chunking dokumen (PDF/Markdown/Docs) dengan pembaruan mudah",
+        "Antarmuka chat internal berlogin atau integrasi bot Slack/Telegram tim",
+        "Guardrail wajib sitasi: asisten menolak mengarang bila info tidak ada di SOP",
+        "Dokumentasi tambah/hapus dokumen + serah terima kode penuh"
+      ],
+      "clientInputs": [
+        "Kumpulan dokumen SOP/pengetahuan internal yang sudah siap pakai",
+        "Daftar 15–20 pertanyaan nyata tim untuk evaluasi akurasi jawaban",
+        "Akun cloud/hosting dan API LLM milik klien"
+      ],
+      "exclusions": [
+        "Penulisan atau perapihan isi SOP perusahaan dari nol",
+        "Biaya server vector database dan konsumsi token LLM bulanan",
+        "Hak akses granular per-dokumen setingkat enterprise Active Directory"
+      ],
+      "acceptanceCriteria": [
+        "Setiap jawaban menampilkan nama dokumen/bagian rujukan yang dapat diverifikasi",
+        "Pertanyaan di luar isi dokumen dijawab jujur sebagai tidak tersedia",
+        "Tim klien berhasil menguji penambahan 1 dokumen baru secara mandiri"
+      ]
+    },
+    {
+      "sku": "BZ-027",
+      "slug": "lead-enrichment-crm-sync",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Otomasi lead enrichment, scoring & CRM sync",
+      "summary": "Rapikan setiap prospek masuk dari formulir/iklan: dedup otomatis, pengayaan profil perusahaan, skor prioritas, dan distribusi ke tim sales.",
+      "priceIdr": 2250000,
+      "priceNote": "Harga awal untuk 2 sumber lead ke 1 CRM/Spreadsheet. Biaya API eksternal terpisah.",
+      "turnaround": "5 hari kerja",
+      "keywords": ["lead", "crm", "sales automation", "enrichment", "scoring", "list building"],
+      "deliverables": [
+        "Definisi aturan scoring prospek, dedup, dan pemetaan kolom CRM (Tahap 1)",
+        "Integrasi penangkapan lead otomatis dari 2 sumber (web form / Meta Lead Ads / WA)",
+        "Normalisasi nomor telepon, pengecekan duplikat, dan pelabelan prioritas",
+        "Notifikasi instan ke grup sales (WhatsApp/Slack/Telegram) saat lead prioritas masuk",
+        "Dokumentasi alur kerja dan log monitoring"
+      ],
+      "clientInputs": [
+        "Akses CRM/Google Sheets tujuan dan sumber formulir prospek",
+        "Kriteria prospek prioritas (industri, skala, atau kebutuhan layanan)"
+      ],
+      "exclusions": [
+        "Biaya langganan CRM atau kredit API pengayaan data pihak ketiga",
+        "Scraping ilegal data kontak pribadi tanpa dasar kepatuhan",
+        "Pengelolaan kampanye iklan penghasil lead"
+      ],
+      "acceptanceCriteria": [
+        "Lead uji dari kedua sumber masuk ke CRM dalam hitungan detik tanpa duplikasi",
+        "Format nomor telepon dan label skor sesuai aturan Tahap 1",
+        "Notifikasi tim sales terkirim dengan ringkasan data lead yang rapi"
+      ]
+    },
+    {
+      "sku": "BZ-028",
+      "slug": "content-publishing-pipeline",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Automasi pipeline konten & publikasi multi-channel",
+      "summary": "Alur kerja terstruktur dari brief topik → draf berbasis bukti → validasi otomatis → antrean review (Draft PR / CMS) siap terbit.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 kanal publikasi (Blog GitHub/CMS atau jadwal media sosial). Biaya API LLM terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": ["content pipeline", "automasi konten", "blog automation", "publishing", "ai content"],
+      "deliverables": [
+        "Desain alur kerja, aturan gaya bahasa, dan validator kualitas otomatis (Tahap 1)",
+        "Pipeline pembuatan draf dengan sitasi fakta dari halaman/dokumen resmi brand",
+        "Mekanisme Human-in-the-Loop (output berupa Draft PR / status draft, tidak langsung publish tanpa izin)",
+        "Validasi metadata SEO otomatis (panjang judul, deskripsi, format heading)",
+        "Dokumentasi menjalankan job dan menyesuaikan template prompt"
+      ],
+      "clientInputs": [
+        "Akses repositori blog/CMS dan contoh 2–3 artikel referensi gaya tulisan brand",
+        "Akun API LLM dan sumber gambar (misal Unsplash API) milik klien"
+      ],
+      "exclusions": [
+        "Biaya pemakaian API LLM dan hosting worker",
+        "Publikasi otomatis penuh tanpa tahap persetujuan manusia",
+        "Riset wawancara eksklusif atau pembuatan aset video"
+      ],
+      "acceptanceCriteria": [
+        "Minimal 1 draf uji berhasil melalui validasi hingga muncul sebagai Draft PR/CMS",
+        "Pipeline berhenti aman (status needs_review) bila validasi gagal",
+        "Tidak ada push langsung ke branch produksi tanpa review"
+      ]
+    }
+  ]
+}

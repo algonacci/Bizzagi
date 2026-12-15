@@ -1,14 +1,55 @@
 # Bizzagi
 
-> Agensi digital marketing di Jakarta dengan layanan pengelolaan media sosial, content dan email marketing, iklan Facebook dan Instagram, SEO, data analytics, dan pengembangan website.
+> Platform Service-as-a-Software di Jakarta di bawah PT Algonacci Sobat Nusantara. Kami menjual hasil kerja yang selesai (completed work & guaranteed outcomes) lewat katalog SKU terstandar (BZ-001 s.d. BZ-028), ruang lingkup tertulis, harga mulai terbuka dalam IDR, dan quality gate sebelum serah terima.
 
-## Layanan dan halaman penting
+## Halaman utama
 
 - [Beranda](https://bizzagi.com/)
-- [Layanan](https://bizzagi.com/#services)
+- [Katalog 28 SKU Layanan & Harga Terbuka](https://bizzagi.com/services)
+- [Ketentuan Layanan & Batas Ruang Lingkup](https://bizzagi.com/terms)
 - [Portofolio](https://bizzagi.com/#portfolio)
 - [Kontak](https://bizzagi.com/#contact)
 - [Blog](https://bizzagi.com/blog)
+
+## Kategori & SKU layanan utama
+
+### 01. Web & App Engineering
+- [BZ-001 Landing page satu halaman — Mulai Rp 750.000](https://bizzagi.com/services/one-page-landing-page)
+- [BZ-002 Halaman peluncuran produk & waitlist — Mulai Rp 1.250.000](https://bizzagi.com/services/product-launch-page)
+- [BZ-003 Website company profile multi-halaman — Mulai Rp 2.500.000](https://bizzagi.com/services/company-profile-website)
+- [BZ-004 Setup hosting, domain, SSL & CI/CD — Mulai Rp 600.000](https://bizzagi.com/services/hosting-deployment-setup)
+- [BZ-005 Aplikasi web MVP & dashboard internal — Mulai Rp 6.500.000](https://bizzagi.com/services/web-app-mvp)
+- [BZ-006 Optimasi performa & Core Web Vitals — Mulai Rp 1.200.000](https://bizzagi.com/services/web-performance-optimization)
+
+### 02. Growth & Digital Operations
+- [BZ-007 Audit & perbaikan Technical SEO + GEO — Mulai Rp 1.500.000](https://bizzagi.com/services/technical-seo-audit)
+- [BZ-008 Paket artikel SEO & GEO statis (5 artikel) — Mulai Rp 1.750.000](https://bizzagi.com/services/seo-geo-content-pack)
+- [BZ-009 Setup & optimasi iklan Meta (FB & IG Ads) — Mulai Rp 1.500.000](https://bizzagi.com/services/meta-ads-campaign-setup)
+- [BZ-010 Paket produksi & manajemen konten sosial media — Mulai Rp 2.500.000](https://bizzagi.com/services/social-media-content-ops)
+- [BZ-011 Setup automasi email marketing & sequence — Mulai Rp 1.500.000](https://bizzagi.com/services/email-marketing-automation)
+- [BZ-012 Bot Discord atau Telegram operasional & komunitas — Mulai Rp 1.800.000](https://bizzagi.com/services/discord-telegram-bot)
+- [BZ-013 Desain UI/UX halaman produk & kit visual Figma — Mulai Rp 2.000.000](https://bizzagi.com/services/ui-ux-brand-kit)
+
+### 03. Marketplace & E-Commerce Optimization
+- [BZ-014 Audit & optimasi toko Shopee menyeluruh — Mulai Rp 1.500.000](https://bizzagi.com/services/shopee-store-optimization)
+- [BZ-015 Optimasi katalog & SEO produk marketplace (30 SKU) — Mulai Rp 1.200.000](https://bizzagi.com/services/marketplace-catalog-seo)
+- [BZ-016 Setup & optimasi Iklan Shopee / Tokopedia — Mulai Rp 1.500.000](https://bizzagi.com/services/marketplace-ads-optimization)
+- [BZ-017 Dashboard & laporan analitik order marketplace — Mulai Rp 2.000.000](https://bizzagi.com/services/marketplace-analytics-report)
+
+### 04. Security & Technical Audits
+- [BZ-018 Web application penetration test dasar (OWASP) — Mulai Rp 3.500.000](https://bizzagi.com/services/web-pentest-baseline)
+- [BZ-019 Audit keamanan & otorisasi REST/GraphQL API — Mulai Rp 3.000.000](https://bizzagi.com/services/api-security-audit)
+- [BZ-020 Audit kode, dependensi & rahasia repositori — Mulai Rp 2.000.000](https://bizzagi.com/services/code-dependency-security-audit)
+- [BZ-021 Hardening server Linux, SSL & Cloudflare WAF — Mulai Rp 1.500.000](https://bizzagi.com/services/server-cloudflare-hardening)
+- [BZ-022 Pemeriksaan kesehatan keamanan website bisnis — Mulai Rp 1.250.000](https://bizzagi.com/services/website-security-health-check)
+
+### 05. AI Agents & Business Automation
+- [BZ-023 AI Customer Support & Sales Agent (WhatsApp / Web) — Mulai Rp 3.500.000](https://bizzagi.com/services/ai-whatsapp-support-agent)
+- [BZ-024 Automasi workflow bisnis (n8n / Webhook / CRM) — Mulai Rp 2.500.000](https://bizzagi.com/services/business-workflow-automation)
+- [BZ-025 Pipeline ekstraksi dokumen & invoice otomatis — Mulai Rp 3.500.000](https://bizzagi.com/services/document-invoice-automation)
+- [BZ-026 AI Knowledge Base & asisten SOP internal tim (RAG) — Mulai Rp 4.500.000](https://bizzagi.com/services/internal-ai-knowledge-base)
+- [BZ-027 Otomasi lead enrichment, scoring & CRM sync — Mulai Rp 2.250.000](https://bizzagi.com/services/lead-enrichment-crm-sync)
+- [BZ-028 Automasi pipeline konten & publikasi multi-channel — Mulai Rp 3.000.000](https://bizzagi.com/services/content-publishing-pipeline)
 
 ## Artikel blog
 
