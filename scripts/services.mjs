@@ -36,6 +36,21 @@ const escapeHtml = (text) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+function fitText(text, maxLen) {
+  const clean = String(text).replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLen) return clean;
+  const sliced = clean.slice(0, maxLen - 1);
+  const cut = sliced.lastIndexOf(" ");
+  return `${(cut > Math.floor(maxLen * 0.6) ? sliced.slice(0, cut) : sliced).replace(/[,.;:–—-]+$/, "")}…`;
+}
+
+function makeMetaTitle(prefix, name, suffix = " | Bizzagi", maxLen = 62) {
+  const full = `${prefix}${name}${suffix}`;
+  if (full.length <= maxLen) return full;
+  const avail = maxLen - prefix.length - suffix.length;
+  return `${prefix}${fitText(name, avail)}${suffix}`;
+}
+
 function waLink(phone, message) {
   return `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
 }
@@ -105,7 +120,7 @@ const LOCALES = {
       footerChatWa: "Chat WhatsApp",
       catalogTitle: (count) => `Katalog ${count} Layanan & Harga Terbuka | Bizzagi`,
       catalogDesc: (count) =>
-        `Katalog Service-as-a-Software Bizzagi: ${count} SKU terstandar untuk Web & App Engineering, Technical SEO, Marketplace Optimization, Security Audit, dan AI Automation.`,
+        `Katalog ${count} SKU Service-as-a-Software Bizzagi dengan harga mulai IDR: Web & App, Technical SEO, Optimasi Shopee, Security Audit, dan AI Automation.`,
       catalogItemListName: "Katalog Layanan Service-as-a-Software Bizzagi",
       heroEyebrow: "SERVICE-AS-A-SOFTWARE &middot; HARGA TERBUKA",
       heroH1: "Semua layanan Bizzagi, <em>dalam satu daftar harga.</em>",
@@ -142,7 +157,7 @@ const LOCALES = {
       faqPrompt: "Masih ada pertanyaan atau butuh paket khusus?",
       faqWa: "Tanya lewat WhatsApp",
       detailDesc: (svc, price) =>
-        `${svc.summary} Mulai ${price}, estimasi ${svc.turnaround}, ruang lingkup tertulis dan quality gate sebelum serah terima.`.slice(0, 158),
+        fitText(`${svc.summary} Mulai ${price}, estimasi ${svc.turnaround}, scope tertulis & quality gate.`, 155),
       detailWaText: (svc, price) =>
         `Halo Tim Bizzagi, saya tertarik memesan layanan ${svc.sku} — ${svc.title} (Mulai ${price}). Boleh dibantu proses Tahap 1?`,
       secDeliverables: "Apa yang Anda dapatkan",
@@ -173,7 +188,7 @@ const LOCALES = {
       btnSubmit: "Kirim permintaan via WhatsApp &rarr;",
       termsIndexTitle: "Ketentuan Layanan & Batas Ruang Lingkup | Bizzagi",
       termsIndexDesc:
-        "Aturan kerja standar dan ketentuan tertulis per SKU untuk semua layanan Service-as-a-Software Bizzagi di bawah PT Algonacci Sobat Nusantara.",
+        "Aturan kerja standar & ketentuan tertulis per SKU untuk layanan Service-as-a-Software Bizzagi di bawah PT Algonacci Sobat Nusantara.",
       termsEyebrow: (legal) => `KETENTUAN STANDAR &middot; ${legal}`,
       termsIndexH1: "Ketentuan layanan &amp; batas ruang lingkup",
       termsIndexSub:
@@ -181,9 +196,9 @@ const LOCALES = {
       termsPerSkuH2: "Ketentuan spesifik per SKU",
       termsPerSkuSub: "Pilih SKU untuk melihat daftar In-Scope, Out-of-Scope, dan Acceptance Criteria.",
       termsRowPrefix: "Ketentuan —",
-      svcTermsTitle: (svc) => `Ketentuan ${svc.sku}: ${svc.title} | Bizzagi`,
+      svcTermsTitle: (svc) => makeMetaTitle(`Ketentuan ${svc.sku}: `, svc.title),
       svcTermsDesc: (svc) =>
-        `Ruang lingkup tertulis, pengecualian (out-of-scope), aturan revisi, dan syarat serah terima untuk layanan ${svc.sku} ${svc.title} Bizzagi.`,
+        fitText(`Ruang lingkup tertulis, pengecualian out-of-scope, aturan revisi & serah terima untuk ${svc.sku} ${svc.title} Bizzagi.`, 155),
       svcTermsWaText: (svc) =>
         `Halo Tim Bizzagi, saya sudah membaca ketentuan ${svc.sku} (${svc.title}) dan ingin lanjut pemesanan Tahap 1.`,
       svcTermsH1: (title) => `Ketentuan layanan: ${title}`,
@@ -232,9 +247,9 @@ const LOCALES = {
       footerTagline: (legal) =>
         `Service-as-a-Software by ${legal} — engineering, growth operations, security audits, and AI automation delivered with written scopes and transparent starting prices.`,
       footerChatWa: "Chat on WhatsApp",
-      catalogTitle: (count) => `All ${count} Productized Services & Transparent Pricing | Bizzagi`,
+      catalogTitle: (count) => `${count} Productized IT & AI Services (USD) | Bizzagi`,
       catalogDesc: (count) =>
-        `Bizzagi Service-as-a-Software catalog: ${count} standardized SKUs for Web & App Engineering, Technical SEO, Marketplace Optimization, Security Audits, and AI Automation.`,
+        `${count} fixed-scope Service-as-a-Software SKUs with transparent USD pricing: Web & App, Technical SEO, Marketplace Ops, Security Audits & AI Automation.`,
       catalogItemListName: "Bizzagi Service-as-a-Software Catalog",
       heroEyebrow: "SERVICE-AS-A-SOFTWARE &middot; TRANSPARENT PRICING",
       heroH1: "Every Bizzagi service, <em>in one price sheet.</em>",
@@ -271,7 +286,7 @@ const LOCALES = {
       faqPrompt: "Still have questions or need a custom bundle?",
       faqWa: "Ask on WhatsApp",
       detailDesc: (svc, price) =>
-        `${svc.summary} From ${price}, ${svc.turnaround} turnaround, written scope and quality gate before handoff.`.slice(0, 158),
+        fitText(`${svc.summary} From ${price}, ${svc.turnaround}, written scope & quality gate.`, 155),
       detailWaText: (svc, price) =>
         `Hi Bizzagi Team, I'd like to order ${svc.sku} — ${svc.title} (From ${price}). Can we start Stage 1?`,
       secDeliverables: "What you get",
@@ -310,9 +325,9 @@ const LOCALES = {
       termsPerSkuH2: "Per-SKU written terms",
       termsPerSkuSub: "Select any SKU to inspect its exact In-Scope, Out-of-Scope, and Acceptance Criteria.",
       termsRowPrefix: "Terms —",
-      svcTermsTitle: (svc) => `Terms for ${svc.sku}: ${svc.title} | Bizzagi`,
+      svcTermsTitle: (svc) => makeMetaTitle(`Terms ${svc.sku}: `, svc.title),
       svcTermsDesc: (svc) =>
-        `Written scope, exclusions (out-of-scope), revision rules, and handoff terms for Bizzagi ${svc.sku} ${svc.title}.`,
+        fitText(`Written scope, out-of-scope exclusions, revision rules & handoff terms for Bizzagi ${svc.sku} ${svc.title}.`, 155),
       svcTermsWaText: (svc) =>
         `Hi Bizzagi Team, I have read the terms for ${svc.sku} (${svc.title}) and would like to proceed to Stage 1.`,
       svcTermsH1: (title) => `Service terms: ${title}`,
@@ -698,7 +713,7 @@ function renderServiceDetailPage(localeKey, loc, data, svc, category, siblings, 
   const url = `${SITE}${loc.prefix}${pathSuffix}`;
   const priceRaw = svc[loc.priceKey];
   const priceDisplay = loc.formatPrice(priceRaw);
-  const title = `${svc.title} (${svc.sku}) | Bizzagi`;
+  const title = makeMetaTitle(`${svc.sku} – `, svc.title);
   const description = ui.detailDesc(svc, priceDisplay);
   const directWa = waLink(meta.whatsappNumber, ui.detailWaText(svc, priceDisplay));
 
@@ -899,7 +914,21 @@ ${HEAD_FONTS_AND_CSS}
 ${renderHreflang(pathSuffix)}
     <meta name="title" content="${escapeHtml(ui.termsIndexTitle)}" />
     <meta name="description" content="${escapeHtml(ui.termsIndexDesc)}" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="${url}" />
+    <meta property="og:title" content="${escapeHtml(ui.termsIndexTitle)}" />
+    <meta property="og:site_name" content="Bizzagi" />
+    <meta property="og:locale" content="${loc.ogLocale}" />
+    <meta property="og:description" content="${escapeHtml(ui.termsIndexDesc)}" />
+    <meta property="og:image" content="${SITE}/assets/img/BIZZAGI.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="${url}" />
+    <meta name="twitter:title" content="${escapeHtml(ui.termsIndexTitle)}" />
+    <meta name="twitter:description" content="${escapeHtml(ui.termsIndexDesc)}" />
+    <meta name="twitter:image" content="${SITE}/assets/img/BIZZAGI.png" />
     ${orgSchemaHtml}
   </head>
 
@@ -971,7 +1000,21 @@ ${HEAD_FONTS_AND_CSS}
 ${renderHreflang(pathSuffix)}
     <meta name="title" content="${escapeHtml(title)}" />
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="${url}" />
+    <meta property="og:title" content="${escapeHtml(title)}" />
+    <meta property="og:site_name" content="Bizzagi" />
+    <meta property="og:locale" content="${loc.ogLocale}" />
+    <meta property="og:description" content="${escapeHtml(description)}" />
+    <meta property="og:image" content="${SITE}/assets/img/BIZZAGI.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="${url}" />
+    <meta name="twitter:title" content="${escapeHtml(title)}" />
+    <meta name="twitter:description" content="${escapeHtml(description)}" />
+    <meta name="twitter:image" content="${SITE}/assets/img/BIZZAGI.png" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
