@@ -863,7 +863,7 @@
       "slug": "ai-whatsapp-support-agent",
       "category": "ai-agents-automation",
       "featured": true,
-      "title": "AI Customer Support & Sales Agent (WhatsApp / Web)",
+      "title": "Agen AI Customer Support & Sales (WhatsApp / Web)",
       "summary": "Agen AI yang menjawab pertanyaan produk, menyaring prospek, dan mengalihkan kasus kompleks ke admin manusia dengan guardrail ketat.",
       "priceIdr": 3500000,
       "priceNote": "Harga awal setup agen + 1 sumber knowledge base. Biaya API LLM & WhatsApp API terpisah.",
