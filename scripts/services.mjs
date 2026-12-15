@@ -446,6 +446,7 @@ function renderCatalogPage(localeKey, loc, data, orgSchemaHtml) {
   const url = `${SITE}${loc.prefix}${pathSuffix}`;
   const title = ui.catalogTitle(services.length);
   const description = ui.catalogDesc(services.length);
+  const ogImage = `${SITE}/assets/img/og/banner_services-${localeKey}.webp`;
   const fallbackWa = waLink(meta.whatsappNumber, ui.fallbackWaText);
 
   const grouped = categories.map((cat) => ({
@@ -497,13 +498,15 @@ ${renderHreflang(pathSuffix)}
     <meta property="og:site_name" content="Bizzagi" />
     <meta property="og:locale" content="${loc.ogLocale}" />
     <meta property="og:description" content="${escapeHtml(description)}" />
-    <meta property="og:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta property="og:image" content="${ogImage}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="${url}" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
-    <meta name="twitter:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta name="twitter:image" content="${ogImage}" />
 
     <script type="application/ld+json">${JSON.stringify(itemListSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
@@ -715,6 +718,7 @@ function renderServiceDetailPage(localeKey, loc, data, svc, category, siblings, 
   const priceDisplay = loc.formatPrice(priceRaw);
   const title = makeMetaTitle(`${svc.sku} – `, svc.title);
   const description = ui.detailDesc(svc, priceDisplay);
+  const ogImage = `${SITE}/assets/img/og/banner_sku-${localeKey}-${svc.slug}.webp`;
   const directWa = waLink(meta.whatsappNumber, ui.detailWaText(svc, priceDisplay));
 
   const serviceSchema = {
@@ -754,13 +758,15 @@ ${renderHreflang(pathSuffix)}
     <meta property="og:site_name" content="Bizzagi" />
     <meta property="og:locale" content="${loc.ogLocale}" />
     <meta property="og:description" content="${escapeHtml(description)}" />
-    <meta property="og:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta property="og:image" content="${ogImage}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="${url}" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
-    <meta name="twitter:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta name="twitter:image" content="${ogImage}" />
 
     <script type="application/ld+json">${JSON.stringify(serviceSchema)}</script>
     <script type="application/ld+json">
@@ -922,13 +928,15 @@ ${renderHreflang(pathSuffix)}
     <meta property="og:site_name" content="Bizzagi" />
     <meta property="og:locale" content="${loc.ogLocale}" />
     <meta property="og:description" content="${escapeHtml(ui.termsIndexDesc)}" />
-    <meta property="og:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta property="og:image" content="${SITE}/assets/img/og/banner_terms-${localeKey}.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="${url}" />
     <meta name="twitter:title" content="${escapeHtml(ui.termsIndexTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(ui.termsIndexDesc)}" />
-    <meta name="twitter:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta name="twitter:image" content="${SITE}/assets/img/og/banner_terms-${localeKey}.webp" />
     ${orgSchemaHtml}
   </head>
 
@@ -989,6 +997,7 @@ function renderServiceTermsPage(localeKey, loc, data, svc, category, orgSchemaHt
   const priceDisplay = loc.formatPrice(svc[loc.priceKey]);
   const title = ui.svcTermsTitle(svc);
   const description = ui.svcTermsDesc(svc);
+  const ogImage = `${SITE}/assets/img/og/banner_sku-${localeKey}-${svc.slug}.webp`;
   const orderWa = waLink(meta.whatsappNumber, ui.svcTermsWaText(svc));
 
   return `<!DOCTYPE html>
@@ -1008,13 +1017,15 @@ ${renderHreflang(pathSuffix)}
     <meta property="og:site_name" content="Bizzagi" />
     <meta property="og:locale" content="${loc.ogLocale}" />
     <meta property="og:description" content="${escapeHtml(description)}" />
-    <meta property="og:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta property="og:image" content="${ogImage}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="${url}" />
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
-    <meta name="twitter:image" content="${SITE}/assets/img/BIZZAGI.png" />
+    <meta name="twitter:image" content="${ogImage}" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
