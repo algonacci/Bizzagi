@@ -128,29 +128,38 @@
         <div class="bz-wrap">
           <div class="bz-toolbar">
             <div class="bz-search-box">
+              <span class="bz-search-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </span>
               <input
                 type="search"
                 class="bz-search-input"
                 data-catalog-search
-                placeholder="Coba: landing page, pen test, shopee, seo, bot discord, ai agent"
+                placeholder="Cari layanan: landing page, pen test, shopee, seo, bot, ai agent..."
                 aria-label="Cari layanan Bizzagi"
               />
-              <button type="button" class="bz-search-clear" data-catalog-clear aria-label="Hapus pencarian">&times;</button>
+              <div class="bz-search-trailing">
+                <button type="button" class="bz-search-clear" data-catalog-clear aria-label="Hapus pencarian">&times;</button>
+                <span class="bz-match-count" data-catalog-count>28 SKU</span>
+              </div>
             </div>
-            <select class="bz-select" data-catalog-category aria-label="Filter kategori layanan">
-              <option value="all">Semua kategori (5)</option>
-              <option value="web-app-engineering">01 — Web &amp; App Engineering</option>
-              <option value="growth-digital-ops">02 — Growth &amp; Digital Operations</option>
-              <option value="marketplace-commerce">03 — Marketplace &amp; E-Commerce Optimization</option>
-              <option value="security-audits">04 — Security &amp; Technical Audits</option>
-              <option value="ai-agents-automation">05 — AI Agents &amp; Business Automation</option>
-            </select>
-          </div>
 
-          <div class="bz-toolbar-meta">
-            <div class="bz-match-count" data-catalog-count>28 layanan yang cocok</div>
-            <a href="https://api.whatsapp.com/send?phone=6281299851190&text=Halo%20Tim%20Bizzagi%2C%20pekerjaan%20yang%20saya%20cari%20belum%20ada%20di%20katalog%20SKU.%20Saya%20ingin%20ceritakan%20kebutuhan%20saya%3A" target="_blank" rel="noopener noreferrer" class="bz-btn bz-btn-wa bz-btn-sm">
-              Tidak ada di daftar? Ceritakan lewat WhatsApp
+            <div class="bz-select-wrap">
+              <select class="bz-select" data-catalog-category aria-label="Filter kategori layanan">
+                <option value="all">Semua kategori (5)</option>
+                <option value="web-app-engineering">01 — Web &amp; App Engineering</option>
+                <option value="growth-digital-ops">02 — Growth &amp; Digital Operations</option>
+                <option value="marketplace-commerce">03 — Marketplace &amp; E-Commerce Optimization</option>
+                <option value="security-audits">04 — Security &amp; Technical Audits</option>
+                <option value="ai-agents-automation">05 — AI Agents &amp; Business Automation</option>
+              </select>
+              <span class="bz-select-chevron" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </div>
+
+            <a href="https://api.whatsapp.com/send?phone=6281299851190&text=Halo%20Tim%20Bizzagi%2C%20pekerjaan%20yang%20saya%20cari%20belum%20ada%20di%20katalog%20SKU.%20Saya%20ingin%20ceritakan%20kebutuhan%20saya%3A" target="_blank" rel="noopener noreferrer" class="bz-btn bz-btn-wa bz-toolbar-wa">
+              Request custom via WhatsApp
             </a>
           </div>
         </div>
