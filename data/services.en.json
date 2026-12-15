@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "brand": "Bizzagi",
+    "legalEntity": "PT Algonacci Sobat Nusantara",
+    "site": "https://bizzagi.com",
+    "whatsappNumber": "6281299851190",
+    "whatsappDisplay": "+62 812 9985 1190",
+    "email": "bizzagi.id@gmail.com",
+    "address": "Jl. Letjen S. Parman No.28, Grogol Petamburan, West Jakarta, DKI Jakarta 11470, Indonesia",
+    "currency": "USD",
+    "lastUpdated": "2026-12-15"
+  },
+  "process": [
+    {
+      "step": "01",
+      "title": "Pick a service SKU",
+      "description": "Choose directly from the catalog or send a brief on WhatsApp. Scope, acceptance criteria, and starting price are clear upfront."
+    },
+    {
+      "step": "02",
+      "title": "Approve the written outline",
+      "description": "Stage 1 produces a written scope/blueprint. This is the single stage where directional revisions happen so scope stays sharp and creep-free."
+    },
+    {
+      "step": "03",
+      "title": "Build & QA verification",
+      "description": "Bizzagi's team and automated execution pipelines deliver against the approved blueprint, verified through a human-in-the-loop quality gate."
+    },
+    {
+      "step": "04",
+      "title": "Settle & receive full handoff",
+      "description": "Once the invoice is paid in full, all final artifacts—source code, documentation, deployment access, or audit reports—transfer completely to you."
+    }
+  ],
+  "rules": [
+    {
+      "title": "Paid in full before final handoff",
+      "description": "Previews and milestone updates are shared throughout execution. Full transfer of source code, final assets, production access, or live activation happens after 100% settlement."
+    },
+    {
+      "title": "Directional revisions end at Stage 1",
+      "description": "All structural, flow, and specification tweaks happen until the Stage 1 blueprint is approved. Major changes after sign-off are scoped as a separate SKU to protect delivery timelines."
+    },
+    {
+      "title": "Third-party costs stay separate & in your name",
+      "description": "Domains, paid hosting, ad spend, and third-party API credits are excluded from SKU pricing and registered under your company so you retain 100% ownership."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is Bizzagi different from a traditional agency or SaaS subscription?",
+      "a": "Bizzagi operates as Service-as-a-Software. You are not paying for dashboard access that your team still has to operate, nor waiting weeks for opaque agency quotes. You purchase completed, verifiable outcomes with standardized SKUs, written scopes, and transparent starting prices."
+    },
+    {
+      "q": "Are the catalog prices final?",
+      "a": "Listed prices are starting prices for the standard scope written on each SKU and terms page. If your need matches the standard specification, the price stays the same. Any added complexity outside standard scope is confirmed in writing before Stage 1 begins."
+    },
+    {
+      "q": "How do billing and payment terms work?",
+      "a": "For standard SKUs, an upfront deposit is settled upon Stage 1 blueprint approval, with the remaining balance due before final handoff of code, assets, or production deployment. Invoices are issued officially under PT Algonacci Sobat Nusantara."
+    },
+    {
+      "q": "How many revisions are included?",
+      "a": "During Stage 1 (written blueprint/specification), you can adjust structure and scope until approved. Once execution begins, minor polish matching the blueprint is included, while new features or major directional pivots are priced as separate SKUs."
+    },
+    {
+      "q": "Do we own 100% of the source code and deliverables?",
+      "a": "Yes. Upon full payment, every deliverable agreed in the SKU—including custom source code, repositories, automation workflows, or audit reports—belongs exclusively to your organization."
+    },
+    {
+      "q": "How do Security & Penetration Testing engagements work?",
+      "a": "Security testing is strictly performed only on assets you legally own or operate, backed by a signed written authorization (Rules of Engagement) prior to any scanning or active testing."
+    },
+    {
+      "q": "What if the task I need is not listed in the catalog?",
+      "a": "Click the WhatsApp button and describe your desired outcome in a few lines. We will map your request to a combination of existing SKUs or send a fixed-scope written proposal before starting."
+    }
+  ],
+  "categories": [
+    {
+      "id": "web-app-engineering",
+      "index": "01",
+      "name": "Web & App Engineering",
+      "shortName": "Web & App",
+      "icon": "ri-code-s-slash-line",
+      "description": "Landing pages, product launch & waitlist pages, multi-page corporate websites, web app MVPs, CI/CD hosting setup, and speed optimization."
+    },
+    {
+      "id": "growth-digital-ops",
+      "index": "02",
+      "name": "Growth & Digital Operations",
+      "shortName": "Growth & Ops",
+      "icon": "ri-line-chart-line",
+      "description": "Technical SEO & GEO, static SEO content packs, Meta Ads campaigns, monthly social content ops, email automation, UI/UX Figma kits, and Discord/Telegram bots."
+    },
+    {
+      "id": "marketplace-commerce",
+      "index": "03",
+      "name": "Marketplace & E-Commerce Optimization",
+      "shortName": "Marketplace Ops",
+      "icon": "ri-store-2-line",
+      "description": "Shopee store audits and optimization, 30-SKU catalog SEO fixes, marketplace ads optimization, and order/margin analytics dashboards."
+    },
+    {
+      "id": "security-audits",
+      "index": "04",
+      "name": "Security & Technical Audits",
+      "shortName": "Security Audits",
+      "icon": "ri-shield-check-line",
+      "description": "OWASP baseline web penetration testing, REST/GraphQL API security audits, repository code/dependency/secret scanning, and Linux & Cloudflare WAF hardening."
+    },
+    {
+      "id": "ai-agents-automation",
+      "index": "05",
+      "name": "AI Agents & Business Automation",
+      "shortName": "AI & Automation",
+      "icon": "ri-robot-2-line",
+      "description": "AI customer support & sales agents, n8n/CRM business workflow automation, automated invoice/document extraction, internal RAG knowledge bases, and content pipelines."
+    }
+  ],
+  "services": [
+    {
+      "sku": "BZ-001",
+      "slug": "one-page-landing-page",
+      "category": "web-app-engineering",
+      "featured": true,
+      "title": "One-page landing page",
+      "summary": "A conversion-focused single page that clearly explains your offer and drives qualified leads straight to WhatsApp or booking.",
+      "priceUsd": 49,
+      "priceNote": "Starting price (USD estimate). Domain and paid hosting excluded.",
+      "turnaround": "3 business days",
+      "keywords": ["landing page", "one page", "website", "conversion", "promo", "sales page"],
+      "deliverables": [
+        "Written page outline and conversion copy structure (Stage 1)",
+        "Responsive HTML/CSS/JS build optimized for mobile and desktop",
+        "Core on-page SEO tags (title, meta description, Open Graph, canonical)",
+        "WhatsApp CTA or lead form integration",
+        "Deployment guide or initial setup to Vercel / Netlify"
+      ],
+      "clientInputs": [
+        "Product/service summary, target audience, and 1 primary CTA goal",
+        "Logo, brand color preferences, and original imagery (if available)",
+        "Destination WhatsApp number or conversion link"
+      ],
+      "exclusions": [
+        "Domain registration fees and paid hosting subscriptions",
+        "User authentication, database, or custom CMS admin panels",
+        "Product photography, video production, or payment gateway checkout"
+      ],
+      "acceptanceCriteria": [
+        "Clean layout with zero horizontal overflow at 375px and 1440px",
+        "All CTA links, anchor navigation, and SEO metadata validated",
+        "Production-ready static bundle with zero browser console errors"
+      ]
+    },
+    {
+      "sku": "BZ-002",
+      "slug": "product-launch-page",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Product launch & waitlist page",
+      "summary": "Dedicated launch page with feature highlights, pricing comparison, interactive FAQ, and working waitlist capture.",
+      "priceUsd": 79,
+      "priceNote": "Starting price. Domain and third-party email service excluded.",
+      "turnaround": "4 business days",
+      "keywords": ["product launch", "waitlist", "saas", "pre-order", "landing page"],
+      "deliverables": [
+        "Launch narrative blueprint and section layout (Stage 1)",
+        "Responsive page featuring value props, pricing table, and interactive FAQ",
+        "Waitlist form connected to Google Sheets, webhook, or Formspree",
+        "Basic CTA click and submission event tracking setup",
+        "Complete source code + production deployment instructions"
+      ],
+      "clientInputs": [
+        "Core product features, differentiators, and pricing tiers",
+        "Product screenshots or UI mockups to showcase",
+        "Target account for storing waitlist signups"
+      ],
+      "exclusions": [
+        "Payment checkout or automated subscription billing integration",
+        "Custom 3D illustrations or heavy motion graphics production",
+        "Paid analytics or email marketing tool subscriptions"
+      ],
+      "acceptanceCriteria": [
+        "Test waitlist submission lands cleanly in the agreed data destination",
+        "Heading hierarchy, Open Graph tags, and JSON-LD pass validation",
+        "Verified across mobile and desktop viewports with zero broken assets"
+      ]
+    },
+    {
+      "sku": "BZ-003",
+      "slug": "company-profile-website",
+      "category": "web-app-engineering",
+      "featured": true,
+      "title": "Multi-page company profile website",
+      "summary": "Fast, credible corporate website (up to 5 core pages) built to perform on both Google Search and AI answer engines.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for up to 5 core pages. Domain excluded.",
+      "turnaround": "7 business days",
+      "keywords": ["company profile", "corporate website", "multi page", "web development"],
+      "deliverables": [
+        "Information architecture & written blueprint for up to 5 pages (Home, About, Services, Portfolio, Contact)",
+        "Fast, responsive modern static web build",
+        "Baseline SEO & GEO setup: sitemap.xml, robots.txt, llms.txt, and Organization JSON-LD",
+        "WhatsApp contact, map embed, and inquiry form integration",
+        "Git repository handoff and production deployment"
+      ],
+      "clientInputs": [
+        "Company overview, service list, portfolio/clients, and official contact info",
+        "High-resolution logo and brand guidelines (if available)",
+        "DNS or Vercel/Cloudflare account access during deployment"
+      ],
+      "exclusions": [
+        "Additional pages beyond the 5 core pages (addable per page)",
+        "Custom backend portals, logins, or full e-commerce checkout",
+        "Domain registration and paid business email hosting"
+      ],
+      "acceptanceCriteria": [
+        "All pages resolve via clean URLs with valid canonical tags",
+        "Organization schema and sitemap.xml validate with zero errors",
+        "Responsive layout passes mobile, tablet, and desktop QA checks"
+      ]
+    },
+    {
+      "sku": "BZ-004",
+      "slug": "hosting-deployment-setup",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Hosting, domain, SSL & CI/CD setup",
+      "summary": "Clean production setup connecting your repository to your custom domain with automatic HTTPS and push-to-deploy pipelines.",
+      "priceUsd": 39,
+      "priceNote": "Starting price for 1 site/app. Server and domain costs separate.",
+      "turnaround": "2 business days",
+      "keywords": ["hosting", "deploy", "vercel", "cloudflare", "vps", "ssl", "dns", "ci cd"],
+      "deliverables": [
+        "DNS configuration (A/CNAME/TXT), custom domain binding, and www redirect",
+        "Automated HTTPS/SSL provisioning and baseline security headers",
+        "Auto-deploy pipeline from GitHub to Vercel, Cloudflare Pages, or VPS",
+        "Environment variable verification and production health check",
+        "Short operational handoff note for your team"
+      ],
+      "clientInputs": [
+        "Access to a build-ready Git repository",
+        "DNS registrar and hosting platform access owned by client",
+        "Required runtime environment variables"
+      ],
+      "exclusions": [
+        "Domain, VPS, or paid hosting subscription fees",
+        "Major bug fixes on broken application builds",
+        "Multi-region Kubernetes setups or ongoing monthly DevOps retainer"
+      ],
+      "acceptanceCriteria": [
+        "Primary domain resolves over valid HTTPS with zero mixed-content warnings",
+        "Pushing to the main branch triggers a clean automated deployment",
+        "Handoff summary with rollback steps delivered"
+      ]
+    },
+    {
+      "sku": "BZ-005",
+      "slug": "web-app-mvp",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Web application MVP & internal dashboard",
+      "summary": "Ship a working first version of your web app or internal operations tool with authentication, structured database, and core workflows.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 core business workflow (up to 4 CRUD modules + auth).",
+      "turnaround": "14 business days",
+      "keywords": ["web app", "mvp", "dashboard", "crud", "internal tool", "portal"],
+      "deliverables": [
+        "Technical specification, database schema, and core workflow wireframe (Stage 1)",
+        "Full-stack web app with user authentication and basic role permissions",
+        "Up to 4 data management (CRUD) modules, search filtering, and CSV export",
+        "Deployment to staging and production environments",
+        "Clean Git repository + setup and user handoff guide"
+      ],
+      "clientInputs": [
+        "Walkthrough of current manual operational workflow and user roles",
+        "Sample spreadsheets or data structures to migrate",
+        "Client-owned hosting and database accounts for production"
+      ],
+      "exclusions": [
+        "Native iOS/Android apps or full enterprise ERP integrations",
+        "Modules beyond the 4 core views agreed in Stage 1",
+        "Managed cloud, database, or third-party SMTP subscription costs"
+      ],
+      "acceptanceCriteria": [
+        "All authentication and CRUD flows pass end-to-end functional QA",
+        "Database migrations are documented and reproducible from scratch",
+        "Zero hardcoded secrets or credentials in the repository"
+      ]
+    },
+    {
+      "sku": "BZ-006",
+      "slug": "web-performance-optimization",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Web performance & Core Web Vitals optimization",
+      "summary": "Accelerate load times so LCP, CLS, and mobile Lighthouse scores improve measurably without altering your existing design.",
+      "priceUsd": 79,
+      "priceNote": "Starting price for 1 static/frontend site (up to 10 page templates).",
+      "turnaround": "3 business days",
+      "keywords": ["core web vitals", "lighthouse", "lcp", "speed", "performance optimization"],
+      "deliverables": [
+        "Before-baseline mobile & desktop Lighthouse audit report",
+        "Image compression/WebP conversion with explicit width/height attributes",
+        "Deferring/removing render-blocking vendor CSS and JavaScript",
+        "Font loading optimization, lazy loading, and static cache headers",
+        "Before-vs-after performance comparison report"
+      ],
+      "clientInputs": [
+        "Website URL and Git repository access",
+        "CDN/Cloudflare or hosting access if caching rules need tuning"
+      ],
+      "exclusions": [
+        "Full backend rewrites or framework migrations",
+        "Third-party external ad/tracking scripts outside repository control",
+        "Visual redesign of page layouts"
+      ],
+      "acceptanceCriteria": [
+        "Measurable improvement in LCP and total page transfer size vs baseline",
+        "Zero visual regressions or broken interactive features",
+        "Before/after benchmark report delivered in writing"
+      ]
+    },
+    {
+      "sku": "BZ-007",
+      "slug": "technical-seo-audit",
+      "category": "growth-digital-ops",
+      "featured": true,
+      "title": "Technical SEO + GEO audit & implementation",
+      "summary": "Fix technical foundations so Google indexes your money pages cleanly and AI search engines can accurately cite your brand.",
+      "priceUsd": 99,
+      "priceNote": "Starting price for sites up to 50 URLs. Includes hands-on technical fixes.",
+      "turnaround": "4 business days",
+      "keywords": ["seo", "technical seo", "geo", "seo audit", "sitemap", "json-ld", "gsc", "llms.txt"],
+      "deliverables": [
+        "Technical audit report: indexing, canonicals, status codes, headings, and metadata",
+        "Direct implementation of robots.txt, sitemap.xml, canonicals, and meta tags",
+        "JSON-LD structured data (Organization, BreadcrumbList, Service/Article)",
+        "Authored llms.txt file for AI search readability (GEO)",
+        "Google Search Console & Bing Webmaster submission checklist"
+      ],
+      "clientInputs": [
+        "Site URL and repository or CMS access",
+        "Read access to Google Search Console (if already configured)"
+      ],
+      "exclusions": [
+        "Guaranteed #1 rankings on specific search terms",
+        "Link-building purchases or external PR outreach",
+        "New blog article writing (available in SKU BZ-008)"
+      ],
+      "acceptanceCriteria": [
+        "Zero JSON-LD syntax errors and zero broken/conflicting canonicals",
+        "sitemap.xml and robots.txt match live production URLs",
+        "Changes delivered via documented Pull Request or commits"
+      ]
+    },
+    {
+      "sku": "BZ-008",
+      "slug": "seo-geo-content-pack",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Static SEO & GEO article pack (5 articles)",
+      "summary": "Five research-backed, clearly structured articles designed to capture non-brand organic search traffic and AI citations.",
+      "priceUsd": 119,
+      "priceNote": "Starting price for 5 publish-ready articles (800–1,200 words each).",
+      "turnaround": "5 business days",
+      "keywords": ["seo articles", "blog", "content marketing", "copywriting", "geo", "content pack"],
+      "deliverables": [
+        "Topic & search-intent keyword map for 5 articles (Stage 1)",
+        "5 complete articles in Markdown/HTML with strategic internal links",
+        "SEO-compliant meta titles (<=60 chars), meta descriptions (<=155 chars), and clean slugs",
+        "Licensed cover images (Unsplash with attribution) + descriptive alt text",
+        "Delivered via Pull Request or CMS-ready documents"
+      ],
+      "clientInputs": [
+        "Priority services/products and target buyer persona",
+        "Brand tone guidelines and claims to avoid",
+        "Blog repo access or preferred CMS format"
+      ],
+      "exclusions": [
+        "External expert interviews or primary field research",
+        "Custom bespoke infographic illustration per article",
+        "Paid promotion or social distribution management"
+      ],
+      "acceptanceCriteria": [
+        "Each article has a unique H1, clean H2/H3 structure, and zero fabricated claims",
+        "Meta title and description lengths pass SEO truncation checks",
+        "All internal links resolve to live service/blog pages"
+      ]
+    },
+    {
+      "sku": "BZ-009",
+      "slug": "meta-ads-campaign-setup",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Meta Ads (FB & IG) campaign setup & optimization",
+      "summary": "Clean Meta Ads architecture from day one—complete with pixel/event tracking, audience structure, ad copy, and 14-day tuning.",
+      "priceUsd": 99,
+      "priceNote": "Service fee for setup & 14-day initial optimization. Ad spend paid directly by client.",
+      "turnaround": "4 business days",
+      "keywords": ["meta ads", "facebook ads", "instagram ads", "paid ads", "performance marketing"],
+      "deliverables": [
+        "Campaign architecture, audience segmentation, and budget test plan (Stage 1)",
+        "Meta Business Manager, Pixel/event verification, or Click-to-WhatsApp routing",
+        "3 ad copy variations + creative direction brief for initial A/B testing",
+        "Launch-ready campaign setup + 14 days of active monitoring and tuning",
+        "Performance summary report (CTR, CPC, CPL) with scaling recommendations"
+      ],
+      "clientInputs": [
+        "Partner/admin access to Meta Business Portfolio, Ad Account, and Page/IG",
+        "Product visual/video assets and active offer details",
+        "Active billing method inside the client's Ad Account"
+      ],
+      "exclusions": [
+        "Media ad spend billed by Meta",
+        "On-site commercial video shoots or talent fees",
+        "Appealing pre-existing restricted or disabled ad accounts"
+      ],
+      "acceptanceCriteria": [
+        "Conversion events or WhatsApp routing tested live before launch",
+        "All ad sets and copy comply with Meta advertising policies",
+        "14-day metrics report delivered with verified account figures"
+      ]
+    },
+    {
+      "sku": "BZ-010",
+      "slug": "social-media-content-ops",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Monthly social media content production & ops",
+      "summary": "Structured monthly execution (12 feed/carousel visuals + captions & scheduling) to keep your brand channels consistently active.",
+      "priceUsd": 159,
+      "priceNote": "Monthly batch fee (12 designed posts + scheduling). Paid boost spend separate.",
+      "turnaround": "5 business days for initial batch",
+      "keywords": ["social media", "instagram", "content ops", "carousel", "social media management"],
+      "deliverables": [
+        "Content pillars & 1-month editorial calendar (Stage 1)",
+        "12 ready-to-publish feed/carousel visual assets in optimal aspect ratios",
+        "Structured captions, clear CTAs, and relevant hashtag sets per post",
+        "Scheduled publishing across Instagram/LinkedIn per the approved calendar",
+        "Monthly performance digest (reach, engagement, top posts)"
+      ],
+      "clientInputs": [
+        "Brand guidelines (logo, fonts, colors) and latest product photos/updates",
+        "Monthly promotions, launches, or company milestones",
+        "Publishing/scheduling access to brand accounts"
+      ],
+      "exclusions": [
+        "On-site video shoots, hired talent, or heavy animated Reels",
+        "24/7 real-time DM customer service replies",
+        "Paid post boosting or ad spend budgets"
+      ],
+      "acceptanceCriteria": [
+        "Editorial calendar approved before visual production starts",
+        "All 12 assets match dimensions and pass typo/brand QA checks",
+        "Publishing schedule verified inside the client's planner"
+      ]
+    },
+    {
+      "sku": "BZ-011",
+      "slug": "email-marketing-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Email marketing automation & sequence setup",
+      "summary": "Build automated welcome, nurturing, or lead follow-up sequences with proper domain authentication so emails land in primary inboxes.",
+      "priceUsd": 99,
+      "priceNote": "Starting price for 1 automation flow (up to 5 emails). ESP subscription separate.",
+      "turnaround": "4 business days",
+      "keywords": ["email marketing", "newsletter", "automation", "sequence", "deliverability"],
+      "deliverables": [
+        "Automation flowchart and 5-email messaging outline (Stage 1)",
+        "Sender domain DNS deliverability setup (SPF, DKIM, DMARC)",
+        "Responsive branded email templates",
+        "Automated trigger logic, basic segmentation, and unsubscribe handling",
+        "End-to-end inbox test (Gmail/Outlook) + operator guide"
+      ],
+      "clientInputs": [
+        "Email service provider account (Brevo, Mailchimp, Resend, Loops, etc.)",
+        "Domain DNS access for sender verification",
+        "Offer details or lead magnet content"
+      ],
+      "exclusions": [
+        "Monthly ESP platform subscription fees",
+        "Sourcing or purchasing third-party scraped cold email lists",
+        "Custom API integrations outside built-in ESP connectors"
+      ],
+      "acceptanceCriteria": [
+        "SPF and DKIM verification show passing status in the ESP",
+        "Trigger simulation delivers the full sequence on configured delays",
+        "Templates render cleanly across mobile and desktop email clients"
+      ]
+    },
+    {
+      "sku": "BZ-012",
+      "slug": "discord-telegram-bot",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Operational & community Discord / Telegram bot",
+      "summary": "Deterministic chat bot with slash commands, webhook alerts, member verification, or automated team status reporting.",
+      "priceUsd": 119,
+      "priceNote": "Starting price for 1 bot with up to 5 core commands/triggers. Server hosting separate.",
+      "turnaround": "5 business days",
+      "keywords": ["discord bot", "telegram bot", "chatbot", "community", "webhook", "alerts"],
+      "deliverables": [
+        "Command specification, role permissions, and message flows (Stage 1)",
+        "Clean bot codebase (Node.js/Python) supporting up to 5 commands or triggers",
+        "Integration with 1 external data source (webhook, Google Sheets, or REST API)",
+        "Graceful error handling and structured operational logging",
+        "Environment variable setup docs & deployment guide"
+      ],
+      "clientInputs": [
+        "Bot token from Discord Developer Portal or Telegram BotFather",
+        "Desired command list and sample message formats",
+        "API/webhook docs if integrating internal systems"
+      ],
+      "exclusions": [
+        "24/7 cloud/VPS hosting fees for running the bot",
+        "In-chat payment gateways or enterprise AI moderation suites",
+        "Extra commands beyond the 5 core flows agreed in Stage 1"
+      ],
+      "acceptanceCriteria": [
+        "All commands respond accurately and handle invalid input gracefully",
+        "Bot runs stably without unhandled crashes across test scenarios",
+        "Complete source code and deployment README handed over"
+      ]
+    },
+    {
+      "sku": "BZ-013",
+      "slug": "ui-ux-brand-kit",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Product UI/UX design & Figma component kit",
+      "summary": "Developer-ready Figma screens complete with color tokens, typography scale, reusable components, and responsive mobile frames.",
+      "priceUsd": 129,
+      "priceNote": "Starting price for up to 5 core screens (desktop + mobile) in Figma.",
+      "turnaround": "5 business days",
+      "keywords": ["ui ux", "figma", "graphic design", "web design", "wireframe", "design system"],
+      "deliverables": [
+        "User-flow wireframes and layout blueprint (Stage 1)",
+        "High-fidelity UI design for up to 5 core screens (desktop & mobile)",
+        "Mini style guide: color palette, type scale, buttons, and card components",
+        "Organized Figma file using Auto Layout and clean layer naming",
+        "Export-ready icons and visual assets for frontend handoff"
+      ],
+      "clientInputs": [
+        "Page/feature brief, visual references, and brand logo",
+        "Primary copy to place inside key UI sections"
+      ],
+      "exclusions": [
+        "Frontend code implementation (available under Web & App Engineering)",
+        "Full brand logo creation from scratch or custom character illustrations",
+        "Screens beyond the 5 core views agreed in Stage 1"
+      ],
+      "acceptanceCriteria": [
+        "All frames use consistent Auto Layout and pass readable contrast checks",
+        "Spacing tokens and interactive states clearly documented for developers",
+        "Full Figma file ownership/access transferred to client"
+      ]
+    },
+    {
+      "sku": "BZ-014",
+      "slug": "shopee-store-optimization",
+      "category": "marketplace-commerce",
+      "featured": true,
+      "title": "End-to-end Shopee store audit & optimization",
+      "summary": "Restructure your Shopee storefront—from layout decoration and categories to promo mechanics—to lift buyer conversion.",
+      "priceUsd": 99,
+      "priceNote": "Starting price for 1 Shopee store (includes up to 20 priority product listings).",
+      "turnaround": "4 business days",
+      "keywords": ["shopee", "optimize shopee", "marketplace", "ecommerce", "conversion"],
+      "deliverables": [
+        "Store health audit: traffic, conversion rate, ratings, and storefront structure",
+        "Redesigned mobile storefront decoration and product category shelves",
+        "Title, attribute, and description optimization for up to 20 hero products",
+        "Core promotional mechanics setup (follow prize, bundle deals, add-on deals)",
+        "30-day action plan to sustain sales momentum"
+      ],
+      "clientInputs": [
+        "Shopee Seller Centre sub-account with product & decoration permissions",
+        "List of 20 priority products, margins, and discount guardrails",
+        "Product photography and banner assets (if available)"
+      ],
+      "exclusions": [
+        "Shopee Ads top-up balance or flash sale voucher subsidies",
+        "Physical studio product photography",
+        "Daily buyer chat support and order fulfillment operations"
+      ],
+      "acceptanceCriteria": [
+        "Updated store decoration renders cleanly inside Shopee mobile app",
+        "All 20 hero products have updated titles, categories, and mandatory attributes",
+        "Audit report and changelog handed over to client"
+      ]
+    },
+    {
+      "sku": "BZ-015",
+      "slug": "marketplace-catalog-seo",
+      "category": "marketplace-commerce",
+      "featured": false,
+      "title": "Marketplace catalog & product SEO (30 SKUs)",
+      "summary": "Upgrade product titles with buyer search terms, mandatory attributes, variations, and structured descriptions across 30 listings.",
+      "priceUsd": 79,
+      "priceNote": "Starting price for 30 product SKUs on 1 marketplace platform.",
+      "turnaround": "4 business days",
+      "keywords": ["catalog", "product seo", "shopee", "tokopedia", "marketplace", "listings"],
+      "deliverables": [
+        "Marketplace buyer-intent keyword research for your product category",
+        "Master revision spreadsheet for 30 product titles, attributes, and copy (Stage 1)",
+        "Direct listing updates implemented inside Seller Centre for all 30 SKUs",
+        "Verification of variants, shipping dimensions/weights, and pricing display",
+        "Naming convention playbook so your internal team can repeat it"
+      ],
+      "clientInputs": [
+        "List of 30 target products with specs and key selling points",
+        "Seller Centre sub-account access for catalog updates"
+      ],
+      "exclusions": [
+        "Bulk studio photo retouching or custom watermark design",
+        "Listings beyond 30 SKUs (expandable in blocks of 30)",
+        "Paid marketplace advertising management"
+      ],
+      "acceptanceCriteria": [
+        "All 30 listings pass Seller Centre listing-quality checks with zero mandatory warnings",
+        "Before-and-after backup spreadsheet delivered to client",
+        "Zero selling-price modifications without explicit written approval"
+      ]
+    },
+    {
+      "sku": "BZ-016",
+      "slug": "marketplace-ads-optimization",
+      "category": "marketplace-commerce",
+      "featured": false,
+      "title": "Shopee / Tokopedia Ads setup & optimization",
+      "summary": "Restructure search and discovery ads so budget concentrates on high-converting SKUs with controlled daily caps and measurable ROAS.",
+      "priceUsd": 99,
+      "priceNote": "Service fee for setup & 14-day initial optimization. Ad balance paid directly by client.",
+      "turnaround": "4 business days",
+      "keywords": ["shopee ads", "tokopedia ads", "roas", "marketplace ads"],
+      "deliverables": [
+        "Historical ads audit flagging wasted keywords and low-ROAS spend",
+        "Winning SKU selection and structured campaign plan (Stage 1)",
+        "Search & discovery ad setup with strict daily budget caps",
+        "14 days of active bid tuning and negative/ineffective keyword pruning",
+        "ROAS/ACOS performance report and next-month allocation plan"
+      ],
+      "clientInputs": [
+        "Seller Centre sub-account with Ads management permissions",
+        "Target net margin / minimum ROAS thresholds per product category",
+        "Active ads credit matching planned daily caps"
+      ],
+      "exclusions": [
+        "Marketplace ads credit top-ups",
+        "Pricing changes or new product photography/video shoots",
+        "Guaranteed revenue figures independent of stock availability and market pricing"
+      ],
+      "acceptanceCriteria": [
+        "Daily spend limits active so ad spend never exceeds client caps",
+        "14-day log of bid & keyword adjustments documented",
+        "Final report compares baseline vs end-of-period metrics"
+      ]
+    },
+    {
+      "sku": "BZ-017",
+      "slug": "marketplace-analytics-report",
+      "category": "marketplace-commerce",
+      "featured": false,
+      "title": "Marketplace order & margin analytics dashboard",
+      "summary": "Turn messy Shopee/Tokopedia order exports into an automated dashboard tracking net revenue, SKU Pareto, cancellations, and repeat buyers.",
+      "priceUsd": 129,
+      "priceNote": "Starting price for 1 store/channel with self-service monthly refresh.",
+      "turnaround": "5 business days",
+      "keywords": ["analytics", "shopee analytics", "dashboard", "data analytics", "sales report"],
+      "deliverables": [
+        "KPI definition: net revenue, SKU Pareto contribution, cancellations, and repeat buyers",
+        "Automated cleanup pipeline/script for raw Seller Centre order exports",
+        "Interactive dashboard (Looker Studio / Web / structured Spreadsheet)",
+        "Executive findings digest from 3–6 months of historical order data",
+        "Step-by-step monthly refresh guide for your operations team"
+      ],
+      "clientInputs": [
+        "Raw Seller Centre order/income export files (CSV/Excel)",
+        "Optional COGS/margin table per SKU for gross profit calculation"
+      ],
+      "exclusions": [
+        "Unauthorized scraping or unofficial private marketplace API hooks",
+        "Real-time bi-directional ERP/accounting system integration",
+        "Manual data entry for unstructured offline transactions"
+      ],
+      "acceptanceCriteria": [
+        "Dashboard totals reconcile 100% against source export files",
+        "New-month data upload workflow tested end-to-end",
+        "Full dashboard ownership and processing scripts handed over"
+      ]
+    },
+    {
+      "sku": "BZ-018",
+      "slug": "web-pentest-baseline",
+      "category": "security-audits",
+      "featured": true,
+      "title": "Baseline web application penetration test (OWASP)",
+      "summary": "Authorized OWASP Top 10 security testing on your web application with reproducible proof-of-concept findings and remediation steps.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 web app (up to 15 core pages/endpoints). Written authorization required.",
+      "turnaround": "5 business days",
+      "keywords": ["pentest", "pen test", "penetration testing", "owasp", "web security", "security audit"],
+      "deliverables": [
+        "Rules of Engagement (RoE) and scoped target definition (Stage 1)",
+        "Manual + automated testing covering auth, access control, injection, XSS, and misconfigurations",
+        "Executive & technical report with CVSS severity ratings and reproduction steps",
+        "Actionable developer remediation guidance per finding",
+        "1x verification re-test for Critical/High findings within 14 days"
+      ],
+      "clientInputs": [
+        "Signed written authorization to test the target domain/environment",
+        "Staging or production URL plus role-based test accounts",
+        "Emergency technical contact during the testing window"
+      ],
+      "exclusions": [
+        "Denial of Service (DoS/DDoS) attacks or employee social engineering",
+        "Direct code patching inside client repositories",
+        "Third-party infrastructure outside signed authorization scope"
+      ],
+      "acceptanceCriteria": [
+        "All scoped OWASP checks executed and documented cleanly",
+        "Every finding includes reproducible evidence and concrete remediation steps",
+        "Report delivered privately exclusively to authorized client stakeholders"
+      ]
+    },
+    {
+      "sku": "BZ-019",
+      "slug": "api-security-audit",
+      "category": "security-audits",
+      "featured": false,
+      "title": "REST / GraphQL API security & authorization audit",
+      "summary": "Detect BOLA/IDOR flaws, data leaks, token validation issues, and missing rate limits before attackers exploit your production API.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 API service (up to 20 documented endpoints).",
+      "turnaround": "5 business days",
+      "keywords": ["api security", "api audit", "idor", "bola", "jwt", "pentest", "security"],
+      "deliverables": [
+        "Endpoint scope map and role-permission access matrix (Stage 1)",
+        "OWASP API Security testing (BOLA, broken auth, mass assignment, rate limiting)",
+        "Structured findings report with raw request/response proof",
+        "Code patch recommendations and CORS/security header hardening guide",
+        "1x verification re-test for High/Critical issues after remediation"
+      ],
+      "clientInputs": [
+        "API specification (OpenAPI/Swagger/Postman collection) and written authorization",
+        "At least 2 test accounts with distinct roles in staging or sandbox"
+      ],
+      "exclusions": [
+        "High-volume load or stress testing",
+        "Direct modification of client backend source code",
+        "Endpoints outside the Stage 1 agreed list"
+      ],
+      "acceptanceCriteria": [
+        "All scoped endpoints tested for cross-account privilege escalation",
+        "Findings prioritized clearly (Critical/High/Medium/Low)",
+        "Final technical report delivered over a secure channel"
+      ]
+    },
+    {
+      "sku": "BZ-020",
+      "slug": "code-dependency-security-audit",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Repository code, dependency & secret security audit",
+      "summary": "Scan your codebase and Git history for leaked API keys, vulnerable CVE packages, and risky code patterns—with a prioritized fix roadmap.",
+      "priceUsd": 129,
+      "priceNote": "Starting price for 1 repository (up to 50,000 lines of code).",
+      "turnaround": "3 business days",
+      "keywords": ["code audit", "dependency audit", "cve", "secret scanning", "github security", "sast"],
+      "deliverables": [
+        "Git history scan for exposed API tokens, passwords, and committed .env files",
+        "Dependency CVE audit (npm/pip/composer/go) mapped to real exploit risk",
+        "Static analysis (SAST) plus manual review of auth, query, and file-upload paths",
+        "Prioritized remediation list separating quick wins from structural fixes",
+        "Optional GitHub Actions / pre-commit guard setup to prevent regressions"
+      ],
+      "clientInputs": [
+        "Temporary read access to the target Git repository",
+        "Brief overview of runtime stack and deployment environment"
+      ],
+      "exclusions": [
+        "Large-scale architectural refactoring",
+        "Breaking major framework upgrades (can be scoped separately)",
+        "Black-box penetration testing against production servers"
+      ],
+      "acceptanceCriteria": [
+        "All automated false positives manually triaged before reporting",
+        "Any exposed secrets immediately flagged with key-rotation guidance",
+        "Complete PDF/Markdown audit report delivered to repo owners"
+      ]
+    },
+    {
+      "sku": "BZ-021",
+      "slug": "server-cloudflare-hardening",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Linux VPS, SSL & Cloudflare WAF hardening",
+      "summary": "Lock down your server and domain attack surface with strict UFW firewall rules, key-only SSH, Cloudflare WAF, and security headers.",
+      "priceUsd": 99,
+      "priceNote": "Starting price for 1 Linux VPS + 1 Cloudflare domain zone.",
+      "turnaround": "3 business days",
+      "keywords": ["hardening", "vps", "linux", "cloudflare", "waf", "firewall", "ssh", "security"],
+      "deliverables": [
+        "Baseline audit of open ports, SSH config, firewall rules, and Cloudflare settings",
+        "SSH hardening (key-only, non-root login, fail2ban) and minimal UFW rules",
+        "Cloudflare SSL Full (Strict), baseline WAF rules, and rate-limiting protection",
+        "Security headers setup (HSTS, baseline CSP, X-Frame-Options, Referrer-Policy)",
+        "Baseline configuration documentation and emergency access guide"
+      ],
+      "clientInputs": [
+        "SSH access to target VPS and Cloudflare zone member/admin access",
+        "List of legitimate services/ports that must remain reachable"
+      ],
+      "exclusions": [
+        "Paid Cloudflare Pro/Business plans or external backup storage costs",
+        "Incident response/cleanup on actively compromised malware-infected servers",
+        "24/7 Managed SOC monitoring"
+      ],
+      "acceptanceCriteria": [
+        "External port scan confirms only approved ports remain exposed",
+        "Password SSH disabled and client key login verified working",
+        "SSL/TLS runs in Full (Strict) mode with zero site downtime"
+      ]
+    },
+    {
+      "sku": "BZ-022",
+      "slug": "website-security-health-check",
+      "category": "security-audits",
+      "featured": false,
+      "title": "Business website security health check",
+      "summary": "Rapid external assessment of common business/WordPress risks: SSL, security headers, vulnerable plugins, exposed sensitive files, and DNS.",
+      "priceUsd": 79,
+      "priceNote": "Starting price for 1 primary website domain.",
+      "turnaround": "3 business days",
+      "keywords": ["security check", "website security", "ssl", "dns", "wordpress security"],
+      "deliverables": [
+        "External check of SSL/TLS, HTTP security headers, and email DNS (SPF/DKIM/DMARC)",
+        "Check for publicly exposed backups, config files, or sensitive directories",
+        "Inventory of outdated/vulnerable CMS, plugins, and frontend libraries",
+        "Plain-English executive summary + developer fix checklist",
+        "Brief walkthrough call/chat to clarify findings"
+      ],
+      "clientInputs": [
+        "Primary website domain URL and ownership confirmation",
+        "Optional read-only CMS access (if running WordPress/CMS)"
+      ],
+      "exclusions": [
+        "Deep authenticated web application pentesting (see BZ-018)",
+        "Direct hands-on remediation on production servers",
+        "Recovery of currently hacked or defaced sites"
+      ],
+      "acceptanceCriteria": [
+        "Report scores pass/needs-action across every core security indicator",
+        "Remediation checklist ranked by highest practical risk reduction",
+        "Delivered in a shareable document ready for your IT team"
+      ]
+    },
+    {
+      "sku": "BZ-023",
+      "slug": "ai-whatsapp-support-agent",
+      "category": "ai-agents-automation",
+      "featured": true,
+      "title": "AI Customer Support & Sales Agent (WhatsApp / Web)",
+      "summary": "AI worker that answers product questions, qualifies leads, and escalates complex inquiries to humans under strict anti-hallucination guardrails.",
+      "priceUsd": 229,
+      "priceNote": "Starting setup fee + 1 knowledge base source. LLM & WhatsApp API usage separate.",
+      "turnaround": "7 business days",
+      "keywords": ["ai agent", "chatbot", "whatsapp bot", "customer support", "sales bot", "ai", "waba"],
+      "deliverables": [
+        "Conversation design, topic guardrails, and human-handoff rules (Stage 1)",
+        "AI agent grounded strictly in your official product/FAQ knowledge base",
+        "Integration with 1 primary channel (Web Widget or WhatsApp Business API)",
+        "Evaluation across 20 real & edge-case prompts to prevent hallucinations",
+        "Documentation for updating knowledge docs and daily operations"
+      ],
+      "clientInputs": [
+        "Official FAQ documents, product/pricing catalog, and support SOPs",
+        "Client-owned LLM API account and WhatsApp Business API (if using WA)",
+        "Rules defining when the agent must stop and escalate to human staff"
+      ],
+      "exclusions": [
+        "Monthly LLM token consumption and Meta WABA conversation charges",
+        "Direct payment checkout or custom ERP order mutations inside chat",
+        "Authoring company support policies from scratch without client input"
+      ],
+      "acceptanceCriteria": [
+        "All 20 evaluation scenarios pass without fabricating out-of-doc claims",
+        "Human escalation triggers reliably on out-of-scope questions",
+        "Conversation logs captured cleanly for periodic QA audits"
+      ]
+    },
+    {
+      "sku": "BZ-024",
+      "slug": "business-workflow-automation",
+      "category": "ai-agents-automation",
+      "featured": true,
+      "title": "Business workflow automation (n8n / Webhook / CRM)",
+      "summary": "Eliminate repetitive copy-paste work across forms, spreadsheets, email, WhatsApp, and CRM with reliable automated pipelines.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for 1 core workflow (up to 5 steps/integrations). Hosting & API fees separate.",
+      "turnaround": "5 business days",
+      "keywords": ["automation", "n8n", "workflow", "webhook", "crm", "zapier", "make"],
+      "deliverables": [
+        "Process map, data schema, and failure-handling design (Stage 1)",
+        "Automated workflow build (n8n, Node.js/Python script, or Make)",
+        "Failure alerting (Slack/Telegram/Email) + safe retry & idempotency logic",
+        "End-to-end testing with realistic and incomplete edge-case payloads",
+        "Exported workflow definition + full technical documentation"
+      ],
+      "clientInputs": [
+        "Walkthrough of current manual workflow with sample inputs and outputs",
+        "API keys or integration access to connected tools",
+        "Client-owned n8n instance or preferred execution runtime"
+      ],
+      "exclusions": [
+        "n8n server hosting, SaaS subscriptions, or third-party API fees",
+        "Scraping closed platforms lacking APIs or bypassing CAPTCHAs/anti-bot checks",
+        "Additional independent workflows beyond the 1 core process agreed"
+      ],
+      "acceptanceCriteria": [
+        "Workflow runs idempotently without creating duplicate records on retry",
+        "Simulated failure triggers clean alert notifications without crashing",
+        "Workflow definition is cleanly exportable and reproducible"
+      ]
+    },
+    {
+      "sku": "BZ-025",
+      "slug": "document-invoice-automation",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Automated document & invoice extraction pipeline",
+      "summary": "Convert PDF/image invoices, POs, or forms into structured spreadsheet or database rows with automated math validation and review queues.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 document type (up to 15 fields). OCR/LLM API usage separate.",
+      "turnaround": "7 business days",
+      "keywords": ["document extraction", "invoice automation", "ocr", "pdf", "ai automation", "data entry"],
+      "deliverables": [
+        "Target field schema, numeric validation rules, and human-review workflow (Stage 1)",
+        "Automated extraction pipeline from folder/email/upload into Google Sheets or DB",
+        "Deterministic cross-checks (e.g., subtotal + tax = total) flagging ambiguous files",
+        "Accuracy benchmark across 15–20 real client sample documents",
+        "Complete source/workflow + operations guide for admin staff"
+      ],
+      "clientInputs": [
+        "15–20 representative sample documents (redacted if needed)",
+        "Target column/field definitions for final storage",
+        "Client-owned OCR/LLM API account"
+      ],
+      "exclusions": [
+        "Per-page OCR/LLM API usage charges",
+        "Illegible handwritten or heavily damaged documents without human review",
+        "Direct integration into legacy desktop accounting software lacking APIs"
+      ],
+      "acceptanceCriteria": [
+        "Arithmetic cross-checks automatically route mismatched documents to review",
+        "Measured extraction accuracy on client test set documented clearly",
+        "End-to-end pipeline runs automatically from ingestion to target table"
+      ]
+    },
+    {
+      "sku": "BZ-026",
+      "slug": "internal-ai-knowledge-base",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Internal AI knowledge base & SOP assistant (RAG)",
+      "summary": "Private team assistant that answers questions from company SOPs, project docs, and policies—always backed by verifiable source citations.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for up to 100 text/PDF documents. Hosting & LLM API usage separate.",
+      "turnaround": "10 business days",
+      "keywords": ["rag", "knowledge base", "sop", "internal ai", "company chatbot", "ai assistant"],
+      "deliverables": [
+        "Document indexing architecture, access boundaries, and citation format (Stage 1)",
+        "Document ingestion & chunking pipeline (PDF/Markdown/Docs) with easy re-indexing",
+        "Authenticated internal chat UI or Slack/Telegram team bot interface",
+        "Strict citation guardrail: assistant declines to guess when info is absent from SOPs",
+        "Document update playbook + full codebase handoff"
+      ],
+      "clientInputs": [
+        "Curated set of internal SOP/policy documents ready for indexing",
+        "15–20 real team questions for retrieval & answer accuracy testing",
+        "Client-owned cloud hosting and LLM API accounts"
+      ],
+      "exclusions": [
+        "Writing or cleaning company SOP documents from scratch",
+        "Vector database hosting and monthly LLM token charges",
+        "Enterprise Active Directory per-document ACL synchronization"
+      ],
+      "acceptanceCriteria": [
+        "Every answer cites exact source document names/sections for verification",
+        "Out-of-corpus queries return honest 'not found in SOP' responses",
+        "Client team successfully tests adding 1 new document independently"
+      ]
+    },
+    {
+      "sku": "BZ-027",
+      "slug": "lead-enrichment-crm-sync",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Lead enrichment, scoring & CRM sync automation",
+      "summary": "Automatically clean incoming leads from forms/ads: deduplicate, normalize contacts, score priority, sync to CRM, and alert sales instantly.",
+      "priceUsd": 149,
+      "priceNote": "Starting price for 2 lead sources into 1 CRM/Spreadsheet. External API fees separate.",
+      "turnaround": "5 business days",
+      "keywords": ["lead enrichment", "crm sync", "sales automation", "lead scoring", "list building"],
+      "deliverables": [
+        "Lead scoring rubric, deduplication rules, and CRM field mapping (Stage 1)",
+        "Automated capture from 2 sources (web form / Meta Lead Ads / WhatsApp)",
+        "Phone normalization, duplicate detection, and priority tier tagging",
+        "Instant sales team alert (WhatsApp/Slack/Telegram) for high-priority leads",
+        "Workflow documentation and execution logging"
+      ],
+      "clientInputs": [
+        "Target CRM or Google Sheets access plus lead source connections",
+        "Ideal customer criteria for lead priority scoring"
+      ],
+      "exclusions": [
+        "CRM subscriptions or third-party enrichment API credits",
+        "Unauthorized scraping of personal contact data",
+        "Paid ad campaign management generating the leads"
+      ],
+      "acceptanceCriteria": [
+        "Test leads from both sources land in CRM within seconds without duplicates",
+        "Phone formatting and priority tags match Stage 1 rules",
+        "Sales alerts deliver clean structured summaries"
+      ]
+    },
+    {
+      "sku": "BZ-028",
+      "slug": "content-publishing-pipeline",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Automated multi-channel content publishing pipeline",
+      "summary": "Structured workflow from topic brief -> evidence-grounded draft -> automated QA validator -> human-review queue (Draft PR / CMS) ready to publish.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 publishing channel (GitHub blog/CMS or social queue). LLM API separate.",
+      "turnaround": "7 business days",
+      "keywords": ["content pipeline", "blog automation", "publishing", "ai content", "hitl"],
+      "deliverables": [
+        "Pipeline workflow design, brand style rules, and automated QA validator (Stage 1)",
+        "Evidence-grounded drafting pipeline citing official brand URLs/docs",
+        "Human-in-the-Loop gate (outputs Draft PR or CMS draft—never blind auto-publish)",
+        "Automated SEO metadata validation (title length, description, heading hierarchy)",
+        "Job execution guide and prompt customization documentation"
+      ],
+      "clientInputs": [
+        "Blog repo or CMS access plus 2–3 reference articles showing brand voice",
+        "Client-owned LLM API and licensed image source API (e.g., Unsplash)"
+      ],
+      "exclusions": [
+        "LLM API usage and background worker hosting costs",
+        "Unreviewed full auto-publishing directly to production",
+        "Original interview journalism or video asset creation"
+      ],
+      "acceptanceCriteria": [
+        "At least 1 test draft passes all validators and opens cleanly as a Draft PR/CMS entry",
+        "Pipeline halts safely into needs_review when validation fails",
+        "Zero direct pushes to production branches without human approval"
+      ]
+    }
+  ]
+}

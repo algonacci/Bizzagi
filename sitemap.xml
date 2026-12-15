@@ -1,354 +1,1062 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://bizzagi.com/</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.00</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/one-page-landing-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/one-page-landing-page" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/one-page-landing-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/one-page-landing-page" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/product-launch-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/product-launch-page" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/product-launch-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/product-launch-page" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/company-profile-website</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/company-profile-website" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/company-profile-website</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/company-profile-website" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/hosting-deployment-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/hosting-deployment-setup" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/hosting-deployment-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/hosting-deployment-setup" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/web-app-mvp</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/web-app-mvp" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/web-app-mvp</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/web-app-mvp" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/web-performance-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/web-performance-optimization" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/web-performance-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/web-performance-optimization" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/technical-seo-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/technical-seo-audit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/technical-seo-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/technical-seo-audit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/seo-geo-content-pack</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/seo-geo-content-pack" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/seo-geo-content-pack</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/seo-geo-content-pack" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/meta-ads-campaign-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/meta-ads-campaign-setup" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/meta-ads-campaign-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/meta-ads-campaign-setup" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/social-media-content-ops</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/social-media-content-ops" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/social-media-content-ops</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/social-media-content-ops" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/email-marketing-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/email-marketing-automation" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/email-marketing-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/email-marketing-automation" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/discord-telegram-bot</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/discord-telegram-bot" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/discord-telegram-bot</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/discord-telegram-bot" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/ui-ux-brand-kit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/ui-ux-brand-kit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/ui-ux-brand-kit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/ui-ux-brand-kit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/shopee-store-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/shopee-store-optimization" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/shopee-store-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/shopee-store-optimization" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/marketplace-catalog-seo</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/marketplace-catalog-seo" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/marketplace-catalog-seo</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/marketplace-catalog-seo" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/marketplace-ads-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/marketplace-ads-optimization" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/marketplace-ads-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/marketplace-ads-optimization" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/marketplace-analytics-report</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/marketplace-analytics-report" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/marketplace-analytics-report</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/marketplace-analytics-report" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/web-pentest-baseline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/web-pentest-baseline" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/web-pentest-baseline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/web-pentest-baseline" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/api-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/api-security-audit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/api-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/api-security-audit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/code-dependency-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/code-dependency-security-audit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/code-dependency-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/code-dependency-security-audit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/server-cloudflare-hardening</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/server-cloudflare-hardening" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/server-cloudflare-hardening</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/server-cloudflare-hardening" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/website-security-health-check</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/website-security-health-check" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/website-security-health-check</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/website-security-health-check" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/ai-whatsapp-support-agent</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/ai-whatsapp-support-agent" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/ai-whatsapp-support-agent</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/ai-whatsapp-support-agent" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/business-workflow-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/business-workflow-automation" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/business-workflow-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/business-workflow-automation" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/document-invoice-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/document-invoice-automation" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/document-invoice-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/document-invoice-automation" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/internal-ai-knowledge-base</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/internal-ai-knowledge-base" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/internal-ai-knowledge-base</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/internal-ai-knowledge-base" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/lead-enrichment-crm-sync</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/lead-enrichment-crm-sync" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/lead-enrichment-crm-sync</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/lead-enrichment-crm-sync" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/services/content-publishing-pipeline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/content-publishing-pipeline" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/services/content-publishing-pipeline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/services/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/services/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/services/content-publishing-pipeline" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.50</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.50</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/one-page-landing-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/one-page-landing-page" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/one-page-landing-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/one-page-landing-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/one-page-landing-page" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/product-launch-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/product-launch-page" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/product-launch-page</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/product-launch-page" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/product-launch-page" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/company-profile-website</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/company-profile-website" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/company-profile-website</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/company-profile-website" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/company-profile-website" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/hosting-deployment-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/hosting-deployment-setup" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/hosting-deployment-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/hosting-deployment-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/hosting-deployment-setup" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/web-app-mvp</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/web-app-mvp" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/web-app-mvp</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/web-app-mvp" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/web-app-mvp" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/web-performance-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/web-performance-optimization" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/web-performance-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/web-performance-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/web-performance-optimization" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/technical-seo-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/technical-seo-audit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/technical-seo-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/technical-seo-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/technical-seo-audit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/seo-geo-content-pack</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/seo-geo-content-pack" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/seo-geo-content-pack</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/seo-geo-content-pack" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/seo-geo-content-pack" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/meta-ads-campaign-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/meta-ads-campaign-setup" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/meta-ads-campaign-setup</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/meta-ads-campaign-setup" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/meta-ads-campaign-setup" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/social-media-content-ops</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/social-media-content-ops" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/social-media-content-ops</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/social-media-content-ops" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/social-media-content-ops" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/email-marketing-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/email-marketing-automation" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/email-marketing-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/email-marketing-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/email-marketing-automation" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/discord-telegram-bot</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/discord-telegram-bot" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/discord-telegram-bot</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/discord-telegram-bot" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/discord-telegram-bot" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/ui-ux-brand-kit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/ui-ux-brand-kit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/ui-ux-brand-kit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/ui-ux-brand-kit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/ui-ux-brand-kit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/shopee-store-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/shopee-store-optimization" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/shopee-store-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/shopee-store-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/shopee-store-optimization" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/marketplace-catalog-seo</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/marketplace-catalog-seo" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/marketplace-catalog-seo</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/marketplace-catalog-seo" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/marketplace-catalog-seo" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/marketplace-ads-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/marketplace-ads-optimization" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/marketplace-ads-optimization</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/marketplace-ads-optimization" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/marketplace-ads-optimization" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/marketplace-analytics-report</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/marketplace-analytics-report" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/marketplace-analytics-report</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/marketplace-analytics-report" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/marketplace-analytics-report" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/web-pentest-baseline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/web-pentest-baseline" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/web-pentest-baseline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/web-pentest-baseline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/web-pentest-baseline" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/api-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/api-security-audit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/api-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/api-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/api-security-audit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/code-dependency-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/code-dependency-security-audit" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/code-dependency-security-audit</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/code-dependency-security-audit" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/code-dependency-security-audit" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/server-cloudflare-hardening</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/server-cloudflare-hardening" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/server-cloudflare-hardening</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/server-cloudflare-hardening" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/server-cloudflare-hardening" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/website-security-health-check</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/website-security-health-check" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/website-security-health-check</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/website-security-health-check" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/website-security-health-check" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/ai-whatsapp-support-agent</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/ai-whatsapp-support-agent" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/ai-whatsapp-support-agent</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/ai-whatsapp-support-agent" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/ai-whatsapp-support-agent" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/business-workflow-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/business-workflow-automation" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/business-workflow-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/business-workflow-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/business-workflow-automation" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/document-invoice-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/document-invoice-automation" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/document-invoice-automation</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/document-invoice-automation" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/document-invoice-automation" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/internal-ai-knowledge-base</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/internal-ai-knowledge-base" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/internal-ai-knowledge-base</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/internal-ai-knowledge-base" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/internal-ai-knowledge-base" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/lead-enrichment-crm-sync</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/lead-enrichment-crm-sync" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/lead-enrichment-crm-sync</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/lead-enrichment-crm-sync" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/lead-enrichment-crm-sync" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/terms/content-publishing-pipeline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/content-publishing-pipeline" />
+        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.45</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/en/terms/content-publishing-pipeline</loc>
+        <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/terms/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en/terms/content-publishing-pipeline" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/terms/content-publishing-pipeline" />
         <lastmod>2026-12-15T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.45</priority>

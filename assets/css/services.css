@@ -231,6 +231,40 @@ img {
   gap: 10px;
 }
 
+.bz-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 3px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-panel);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.bz-lang-switch a,
+.bz-lang-switch span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 9px;
+  border-radius: 4px;
+  color: var(--text-muted);
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+.bz-lang-switch a:hover {
+  color: var(--text);
+}
+
+.bz-lang-switch .is-current {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
 .bz-icon-btn {
   display: inline-flex;
   align-items: center;
@@ -473,11 +507,17 @@ img {
   align-items: center;
 }
 
-.bz-select {
+select.bz-select {
   -webkit-appearance: none;
+  -moz-appearance: none;
   appearance: none;
+  background-image: none;
   padding-right: 38px;
   cursor: pointer;
+}
+
+select.bz-select::-ms-expand {
+  display: none;
 }
 
 .bz-select-chevron {

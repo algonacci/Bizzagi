@@ -181,6 +181,46 @@ h6 {
   color: #343a40;
 }
 
+.header-cta-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 3px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(15, 18, 15, 0.65);
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lang-switch a,
+.lang-switch span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 9px;
+  border-radius: 3px;
+  color: rgba(255, 255, 255, 0.78);
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.lang-switch a:hover {
+  color: #ffffff;
+}
+
+.lang-switch .is-current {
+  background: #6FFF63;
+  color: #0b0e0b;
+}
+
 @media (max-width: 992px) {
   .get-started-btn {
     padding: 7px 20px 8px 20px;
