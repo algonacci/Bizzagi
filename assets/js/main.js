@@ -167,7 +167,7 @@
   /**
    * Clients Slider
    */
-  new Swiper('.clients-slider', {
+  if (select('.clients-slider')) new Swiper('.clients-slider', {
     speed: 400,
     loop: true,
     autoplay: {
@@ -233,14 +233,12 @@
   /**
    * Initiate portfolio lightbox 
    */
-  const portfolioLightbox = GLightbox({
-    selector: '.portfolio-lightbox'
-  });
+  if (select(".portfolio-lightbox")) GLightbox({ selector: ".portfolio-lightbox" });
 
   /**
    * Portfolio details slider
    */
-  new Swiper('.portfolio-details-slider', {
+  if (select('.portfolio-details-slider')) new Swiper('.portfolio-details-slider', {
     speed: 400,
     loop: true,
     autoplay: {
@@ -257,7 +255,7 @@
   /**
    * Testimonials slider
    */
-  new Swiper('.testimonials-slider', {
+  if (select('.testimonials-slider')) new Swiper('.testimonials-slider', {
     speed: 600,
     loop: true,
     autoplay: {
@@ -276,6 +274,7 @@
    * Animation on scroll
    */
   window.addEventListener('load', () => {
+    if (!select("[data-aos]")) return;
     AOS.init({
       duration: 1000,
       easing: "ease-in-out",
@@ -287,6 +286,6 @@
   /**
    * Initiate Pure Counter 
    */
-  new PureCounter();
+  if (select(".purecounter")) new PureCounter();
 
 })()
