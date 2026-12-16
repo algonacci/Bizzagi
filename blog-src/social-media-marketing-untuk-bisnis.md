@@ -43,4 +43,4 @@ Social media marketing yang baik selalu kembali ke data: reach, engagement, klik
 
 ## Butuh bantuan mengelolanya?
 
-Mengelola media sosial secara konsisten — dari content creation, penjadwalan, iklan, sampai pelaporan — memakan waktu yang tidak sedikit. Bizzagi menyediakan [jasa kelola akun sosial media](/#services) beserta ads management dan data analytics, sehingga Anda bisa fokus ke operasional bisnis. Diskusikan kebutuhan Anda lewat halaman [kontak](/#contact).
+Mengelola media sosial secara konsisten — dari content creation, penjadwalan, iklan, sampai pelaporan — memakan waktu yang tidak sedikit. Bizzagi menyediakan [jasa kelola akun sosial media](/services/social-media-content-ops) beserta [setup iklan Meta Ads](/services/meta-ads-campaign-setup) dan data analytics, sehingga Anda bisa fokus ke operasional bisnis. Diskusikan kebutuhan Anda lewat halaman [kontak](/#contact).
