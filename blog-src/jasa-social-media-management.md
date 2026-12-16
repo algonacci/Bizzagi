@@ -67,7 +67,7 @@ Buka [portofolio pemasaran digital Bizzagi](/#portfolio) atau contoh kerja calon
 
 Tanyakan keputusan di balik materi tersebut. Mengapa adegan tertentu muncul di awal? Informasi apa yang sengaja ditempatkan di keterangan unggahan? Jika materi itu harus diadaptasi untuk pemula, bagian mana yang perlu dijelaskan ulang?
 
-Bizzagi mencantumkan pengelolaan media sosial dan pemasaran konten dalam [layanan digital marketing](/#services). Saat membahas penawaran, periksa pembagian tugas untuk pengambilan gambar, penyuntingan, persetujuan, penerbitan, dan balasan kepada pelanggan. Gunakan daftar yang sama saat mengevaluasi calon lain.
+Di Bizzagi, pekerjaan ini tersedia sebagai [produksi konten dan operasional media sosial bulanan](/services/social-media-content-ops), dengan ruang lingkup tertulis yang bisa Anda baca sebelum memesan. Saat membahas penawaran, periksa pembagian tugas untuk pengambilan gambar, penyuntingan, persetujuan, penerbitan, dan balasan kepada pelanggan. Gunakan daftar yang sama saat mengevaluasi calon lain.
 
 ## Sepakati apa yang ingin dipelajari dari laporan
 

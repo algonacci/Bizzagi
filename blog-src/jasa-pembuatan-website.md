@@ -68,7 +68,7 @@ Bahas juga bagaimana halaman itu ditemukan melalui pencarian. Materi pengantar t
 
 ## Bandingkan penawaran dengan daftar uji yang sama
 
-Bizzagi mencantumkan pengembangan website dan pengelolaan iklan di antara [layanan pemasaran digitalnya](/#services). Bila Anda ingin membahas pekerjaan tersebut bersama, bawa contoh kartu pameran, halaman produk yang sekarang, dan satu permintaan pelanggan yang sudah disamarkan.
+Di katalog Bizzagi, halaman kampanye seperti ini tersedia sebagai [landing page satu halaman](/services/one-page-landing-page), situs baru sebagai [website company profile](/services/company-profile-website), dan iklannya sebagai [setup kampanye Meta Ads](/services/meta-ads-campaign-setup). Bila Anda ingin membahas pekerjaan tersebut bersama, bawa contoh kartu pameran, halaman produk yang sekarang, dan satu permintaan pelanggan yang sudah disamarkan.
 
 Minta rincian siapa yang menulis materi, menyiapkan foto, menghubungkan formulir, memeriksa tampilan ponsel, dan memperbarui promosi setelah selesai. Tandai bagian yang memerlukan biaya atau persetujuan tambahan. Pastikan tim Anda tahu bagaimana mengubah informasi produk setelah halaman diserahkan.
 
