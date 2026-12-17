@@ -4,7 +4,7 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
-        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
@@ -13,7 +13,7 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
-        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
@@ -1063,9 +1063,33 @@
     </url>
     <url>
         <loc>https://bizzagi.com/blog</loc>
-        <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/chatbot-whatsapp-ke-admin</loc>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/email-selamat-datang</loc>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/iklan-shopee-banyak-klik</loc>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/judul-produk-marketplace</loc>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/blog/jasa-iklan-facebook-instagram</loc>
