@@ -83,7 +83,7 @@
       "name": "Web & App Engineering",
       "shortName": "Web & App",
       "icon": "ri-code-s-slash-line",
-      "description": "Landing page, halaman peluncuran produk, website company profile, aplikasi web MVP, hingga setup hosting dan optimasi kecepatan."
+      "description": "Landing page, website company profile, aplikasi web MVP, panel admin, integrasi pembayaran, generator sertifikat, hingga setup hosting dan optimasi kecepatan."
     },
     {
       "id": "growth-digital-ops",
@@ -132,6 +132,22 @@
       "shortName": "AI Consulting",
       "icon": "ri-lightbulb-line",
       "description": "Konsultasi AI, penyusunan PRD, pelatihan korporat, mentoring privat, dan webinar untuk adopsi AI yang praktis."
+    },
+    {
+      "id": "infrastructure-devops",
+      "index": "08",
+      "name": "Infrastructure & DevOps",
+      "shortName": "Infra & DevOps",
+      "icon": "ri-server-line",
+      "description": "Automasi VM Proxmox, RabbitMQ, cache Redis, ScyllaDB, load balancer, monitoring, API edge, dan konsultasi arsitektur sistem."
+    },
+    {
+      "id": "tech-training-workshops",
+      "index": "09",
+      "name": "Tech Training & Workshops",
+      "shortName": "Tech Training",
+      "icon": "ri-graduation-cap-line",
+      "description": "Pelatihan Kubernetes, web dan backend modern, mentoring teknis, serta workshop in-house untuk tim engineering atau komunitas."
     }
   ],
   "services": [
@@ -145,7 +161,16 @@
       "priceIdr": 750000,
       "priceNote": "Harga awal. Domain dan hosting berbayar tidak termasuk.",
       "turnaround": "3 hari kerja",
-      "keywords": ["jasa landing page", "landing page", "landing page satu halaman", "one page", "website", "konversi", "promosi", "halaman jualan"],
+      "keywords": [
+        "jasa landing page",
+        "landing page",
+        "landing page satu halaman",
+        "one page",
+        "website",
+        "konversi",
+        "promosi",
+        "halaman jualan"
+      ],
       "deliverables": [
         "Kerangka tertulis struktur landing page dan alur pesan (Tahap 1)",
         "Desain dan kode landing page HTML/CSS/JS responsif untuk ponsel dan desktop",
@@ -179,7 +204,14 @@
       "priceIdr": 1250000,
       "priceNote": "Harga awal. Biaya domain dan layanan email pihak ketiga tidak termasuk.",
       "turnaround": "4 hari kerja",
-      "keywords": ["product launch", "waitlist", "saas", "peluncuran produk", "pre-order", "landing page"],
+      "keywords": [
+        "product launch",
+        "waitlist",
+        "saas",
+        "peluncuran produk",
+        "pre-order",
+        "landing page"
+      ],
       "deliverables": [
         "Kerangka copywriting peluncuran produk dan struktur section",
         "Halaman responsif dengan bagian fitur, tabel harga, dan FAQ interaktif",
@@ -213,7 +245,16 @@
       "priceIdr": 2500000,
       "priceNote": "Harga awal untuk hingga 5 halaman inti. Domain tidak termasuk.",
       "turnaround": "7 hari kerja",
-      "keywords": ["jasa pembuatan website company profile", "jasa pembuatan company profile", "website company profile", "company profile", "compro", "website perusahaan", "multi halaman", "web development"],
+      "keywords": [
+        "jasa pembuatan website company profile",
+        "jasa pembuatan company profile",
+        "website company profile",
+        "company profile",
+        "compro",
+        "website perusahaan",
+        "multi halaman",
+        "web development"
+      ],
       "deliverables": [
         "Arsitektur informasi & kerangka tertulis hingga 5 halaman untuk website company profile Anda (Beranda, Tentang, Layanan, Portofolio, Kontak)",
         "Build web statis/modern responsif dengan kecepatan tinggi",
@@ -247,7 +288,16 @@
       "priceIdr": 600000,
       "priceNote": "Harga awal untuk 1 aplikasi/situs. Biaya server dan domain terpisah.",
       "turnaround": "2 hari kerja",
-      "keywords": ["hosting", "deploy", "vercel", "cloudflare", "vps", "ssl", "dns", "ci cd"],
+      "keywords": [
+        "hosting",
+        "deploy",
+        "vercel",
+        "cloudflare",
+        "vps",
+        "ssl",
+        "dns",
+        "ci cd"
+      ],
       "deliverables": [
         "Konfigurasi DNS (A/CNAME/TXT), domain utama, dan redirect www/non-www",
         "Aktivasi HTTPS/SSL otomatis dan header keamanan dasar",
@@ -281,7 +331,15 @@
       "priceIdr": 6500000,
       "priceNote": "Harga awal untuk 1 alur bisnis inti (hingga 4 modul CRUD + login).",
       "turnaround": "14 hari kerja",
-      "keywords": ["web app", "mvp", "dashboard", "aplikasi web", "crud", "internal tool", "portal"],
+      "keywords": [
+        "web app",
+        "mvp",
+        "dashboard",
+        "aplikasi web",
+        "crud",
+        "internal tool",
+        "portal"
+      ],
       "partnerRef": {
         "title": "Butuh aplikasi web dinamis dengan CRUD dan database?",
         "text": "Megalogic mengerjakan aplikasi web dinamis dengan CRUD dan database. Bizzagi dapat meneruskan kebutuhan Anda ke unit tersebut.",
@@ -321,7 +379,14 @@
       "priceIdr": 1200000,
       "priceNote": "Harga awal untuk 1 website statis atau frontend (hingga 10 template halaman).",
       "turnaround": "3 hari kerja",
-      "keywords": ["core web vitals", "lighthouse", "lcp", "speed", "performa website", "optimasi kecepatan"],
+      "keywords": [
+        "core web vitals",
+        "lighthouse",
+        "lcp",
+        "speed",
+        "performa website",
+        "optimasi kecepatan"
+      ],
       "deliverables": [
         "Audit baseline Lighthouse mobile & desktop (sebelum perbaikan)",
         "Kompresi & konversi gambar ke WebP/AVIF beserta ukuran eksplisit",
@@ -354,7 +419,18 @@
       "priceIdr": 1500000,
       "priceNote": "Harga awal untuk situs hingga 50 URL. Sudah termasuk implementasi perbaikan teknis dasar.",
       "turnaround": "4 hari kerja",
-      "keywords": ["jasa seo", "jasa seo website", "seo", "technical seo", "geo", "audit seo", "sitemap", "json-ld", "gsc", "llms.txt"],
+      "keywords": [
+        "jasa seo",
+        "jasa seo website",
+        "seo",
+        "technical seo",
+        "geo",
+        "audit seo",
+        "sitemap",
+        "json-ld",
+        "gsc",
+        "llms.txt"
+      ],
       "deliverables": [
         "Laporan audit teknis: indexing, canonical, status code, heading, dan meta tag",
         "Perbaikan langsung pada robots.txt, sitemap.xml, canonical, dan title/description",
@@ -387,7 +463,15 @@
       "priceIdr": 1750000,
       "priceNote": "Harga awal untuk 5 artikel (800–1.200 kata per artikel) siap tayang.",
       "turnaround": "5 hari kerja",
-      "keywords": ["jasa seo", "artikel seo", "blog", "content marketing", "copywriting", "geo", "konten website"],
+      "keywords": [
+        "jasa seo",
+        "artikel seo",
+        "blog",
+        "content marketing",
+        "copywriting",
+        "geo",
+        "konten website"
+      ],
       "deliverables": [
         "Riset 5 topik & kata kunci target sesuai intent calon klien Anda (Tahap 1)",
         "5 artikel lengkap dalam format Markdown/HTML dengan internal link terukur",
@@ -421,7 +505,14 @@
       "priceIdr": 1500000,
       "priceNote": "Harga jasa setup & 14 hari optimasi awal. Saldo iklan (ad spend) dibayar langsung oleh klien.",
       "turnaround": "4 hari kerja",
-      "keywords": ["meta ads", "facebook ads", "instagram ads", "iklan", "performance marketing", "ads management"],
+      "keywords": [
+        "meta ads",
+        "facebook ads",
+        "instagram ads",
+        "iklan",
+        "performance marketing",
+        "ads management"
+      ],
       "deliverables": [
         "Kerangka struktur kampanye, segmentasi audiens, dan pembagian budget (Tahap 1)",
         "Verifikasi Meta Business Manager, Pixel/event konversi, atau integrasi Click-to-WhatsApp",
@@ -455,7 +546,14 @@
       "priceIdr": 2500000,
       "priceNote": "Harga per batch bulanan (12 konten visual + penjadwalan). Ad spend terpisah.",
       "turnaround": "5 hari kerja untuk batch pertama",
-      "keywords": ["social media", "instagram", "konten", "desain feed", "carousel", "social media management"],
+      "keywords": [
+        "social media",
+        "instagram",
+        "konten",
+        "desain feed",
+        "carousel",
+        "social media management"
+      ],
       "deliverables": [
         "Content pillar & kalender editorial 1 bulan (Tahap 1)",
         "12 aset desain feed/carousel siap tayang dalam format rasio optimal",
@@ -489,7 +587,14 @@
       "priceIdr": 1500000,
       "priceNote": "Harga awal untuk 1 alur automasi (hingga 5 email). Langganan ESP terpisah.",
       "turnaround": "4 hari kerja",
-      "keywords": ["email marketing", "newsletter", "automation", "sequence", "list building", "deliverability"],
+      "keywords": [
+        "email marketing",
+        "newsletter",
+        "automation",
+        "sequence",
+        "list building",
+        "deliverability"
+      ],
       "deliverables": [
         "Peta alur automasi dan kerangka pesan 5 email (Tahap 1)",
         "Konfigurasi DNS deliverability (SPF, DKIM, DMARC) pada domain pengirim",
@@ -523,7 +628,14 @@
       "priceIdr": 1800000,
       "priceNote": "Harga awal untuk 1 bot dengan hingga 5 perintah/fitur inti. Hosting server terpisah.",
       "turnaround": "5 hari kerja",
-      "keywords": ["bot discord", "bot telegram", "chatbot", "komunitas", "webhook", "notifikasi"],
+      "keywords": [
+        "bot discord",
+        "bot telegram",
+        "chatbot",
+        "komunitas",
+        "webhook",
+        "notifikasi"
+      ],
       "deliverables": [
         "Spesifikasi daftar command, hak akses role, dan alur pesan bot (Tahap 1)",
         "Kode bot bersih (Node.js/Python) dengan hingga 5 command atau event trigger",
@@ -557,7 +669,14 @@
       "priceIdr": 2000000,
       "priceNote": "Harga awal untuk hingga 5 layar utama (desktop + mobile) di Figma.",
       "turnaround": "5 hari kerja",
-      "keywords": ["ui ux", "figma", "graphic design", "desain web", "wireframe", "design system"],
+      "keywords": [
+        "ui ux",
+        "figma",
+        "graphic design",
+        "desain web",
+        "wireframe",
+        "design system"
+      ],
       "deliverables": [
         "Wireframe alur pengguna dan struktur tata letak (Tahap 1)",
         "Desain high-fidelity hingga 5 layar (desktop dan mobile responsive)",
@@ -590,7 +709,14 @@
       "priceIdr": 1500000,
       "priceNote": "Harga awal untuk 1 toko Shopee (termasuk pembenahan hingga 20 produk prioritas).",
       "turnaround": "4 hari kerja",
-      "keywords": ["shopee", "optimize shopee", "marketplace", "toko online", "e-commerce", "konversi"],
+      "keywords": [
+        "shopee",
+        "optimize shopee",
+        "marketplace",
+        "toko online",
+        "e-commerce",
+        "konversi"
+      ],
       "deliverables": [
         "Laporan audit kesehatan toko: trafik, rasio konversi, rating, dan struktur etalase",
         "Penataan ulang dekorasi halaman toko dan kategori etalase produk",
@@ -624,7 +750,14 @@
       "priceIdr": 1200000,
       "priceNote": "Harga awal untuk 30 SKU produk pada 1 platform marketplace.",
       "turnaround": "4 hari kerja",
-      "keywords": ["katalog", "seo produk", "shopee", "tokopedia", "marketplace", "judul produk"],
+      "keywords": [
+        "katalog",
+        "seo produk",
+        "shopee",
+        "tokopedia",
+        "marketplace",
+        "judul produk"
+      ],
       "deliverables": [
         "Riset kata kunci pencarian marketplace untuk kategori produk Anda",
         "Spreadsheet master revisi judul, deskripsi, dan atribut untuk 30 produk (Tahap 1)",
@@ -657,7 +790,13 @@
       "priceIdr": 1500000,
       "priceNote": "Harga jasa setup & 14 hari optimasi awal. Saldo iklan dibayar langsung oleh klien.",
       "turnaround": "4 hari kerja",
-      "keywords": ["iklan shopee", "iklan tokopedia", "roas", "marketplace ads", "shopee ads"],
+      "keywords": [
+        "iklan shopee",
+        "iklan tokopedia",
+        "roas",
+        "marketplace ads",
+        "shopee ads"
+      ],
       "deliverables": [
         "Audit performa iklan historis untuk mendeteksi kata kunci boros",
         "Pemilihan SKU pemenang dan struktur kampanye iklan (Tahap 1)",
@@ -691,7 +830,14 @@
       "priceIdr": 2000000,
       "priceNote": "Harga awal untuk 1 toko/kanal dengan template update mandiri.",
       "turnaround": "5 hari kerja",
-      "keywords": ["analitik", "shopee analytics", "dashboard", "data analytics", "laporan penjualan", "order"],
+      "keywords": [
+        "analitik",
+        "shopee analytics",
+        "dashboard",
+        "data analytics",
+        "laporan penjualan",
+        "order"
+      ],
       "deliverables": [
         "Definisi KPI utama: omzet bersih, kontribusi SKU (Pareto), pembatalan, dan repeat buyer",
         "Script/pipeline pembersihan data ekspor order marketplace secara otomatis",
@@ -724,7 +870,14 @@
       "priceIdr": 3500000,
       "priceNote": "Harga awal untuk 1 aplikasi web (hingga 15 endpoint/halaman utama). Wajib surat otorisasi.",
       "turnaround": "5 hari kerja",
-      "keywords": ["pentest", "pen test", "penetration testing", "owasp", "keamanan web", "security audit"],
+      "keywords": [
+        "pentest",
+        "pen test",
+        "penetration testing",
+        "owasp",
+        "keamanan web",
+        "security audit"
+      ],
       "deliverables": [
         "Dokumen Rules of Engagement (RoE) dan cakupan target pengujian (Tahap 1)",
         "Pengujian manual & terotomasi mencakup autentikasi, akses kontrol, injeksi, XSS, dan konfigurasi",
@@ -758,7 +911,15 @@
       "priceIdr": 3000000,
       "priceNote": "Harga awal untuk 1 layanan API (hingga 20 endpoint terdokumentasi).",
       "turnaround": "5 hari kerja",
-      "keywords": ["api security", "audit api", "idor", "bola", "jwt", "pentest", "keamanan"],
+      "keywords": [
+        "api security",
+        "audit api",
+        "idor",
+        "bola",
+        "jwt",
+        "pentest",
+        "keamanan"
+      ],
       "deliverables": [
         "Pemetaan cakupan endpoint dan matriks hak akses antar role (Tahap 1)",
         "Pengujian OWASP API Security (BOLA, broken auth, mass assignment, rate limit)",
@@ -791,7 +952,14 @@
       "priceIdr": 2000000,
       "priceNote": "Harga awal untuk 1 repositori (hingga 50.000 baris kode).",
       "turnaround": "3 hari kerja",
-      "keywords": ["code audit", "dependency audit", "cve", "secret scanning", "github security", "sast"],
+      "keywords": [
+        "code audit",
+        "dependency audit",
+        "cve",
+        "secret scanning",
+        "github security",
+        "sast"
+      ],
       "deliverables": [
         "Pemindaian riwayat Git untuk kebocoran token, password, dan file .env",
         "Audit dependensi (npm/pip/composer/go) dengan peta risiko CVE aktual",
@@ -824,7 +992,16 @@
       "priceIdr": 1500000,
       "priceNote": "Harga awal untuk 1 server VPS + 1 domain Cloudflare.",
       "turnaround": "3 hari kerja",
-      "keywords": ["hardening", "vps", "linux", "cloudflare", "waf", "firewall", "ssh", "security"],
+      "keywords": [
+        "hardening",
+        "vps",
+        "linux",
+        "cloudflare",
+        "waf",
+        "firewall",
+        "ssh",
+        "security"
+      ],
       "deliverables": [
         "Audit konfigurasi awal port terbuka, SSH, firewall, dan aturan Cloudflare",
         "Hardening SSH (key-only, non-root login, fail2ban) dan aturan UFW minimal",
@@ -857,7 +1034,14 @@
       "priceIdr": 1250000,
       "priceNote": "Harga awal untuk 1 domain website utama.",
       "turnaround": "3 hari kerja",
-      "keywords": ["security check", "website security", "ssl", "dns", "wordpress security", "audit keamanan"],
+      "keywords": [
+        "security check",
+        "website security",
+        "ssl",
+        "dns",
+        "wordpress security",
+        "audit keamanan"
+      ],
       "deliverables": [
         "Pemeriksaan eksternal SSL/TLS, security headers, dan catatan email DNS (SPF/DKIM/DMARC)",
         "Pengecekan file/direktori sensitif yang terekspos ke publik",
@@ -890,7 +1074,15 @@
       "priceIdr": 3500000,
       "priceNote": "Harga awal setup agen + 1 sumber knowledge base. Biaya API LLM & WhatsApp API terpisah.",
       "turnaround": "7 hari kerja",
-      "keywords": ["ai agent", "chatbot", "whatsapp bot", "customer support", "sales bot", "ai", "waba"],
+      "keywords": [
+        "ai agent",
+        "chatbot",
+        "whatsapp bot",
+        "customer support",
+        "sales bot",
+        "ai",
+        "waba"
+      ],
       "deliverables": [
         "Desain alur percakapan, batas topik (guardrails), dan aturan eskalasi ke manusia (Tahap 1)",
         "Setup agen AI berbasis knowledge base resmi produk/FAQ bisnis Anda",
@@ -924,7 +1116,16 @@
       "priceIdr": 2500000,
       "priceNote": "Harga awal untuk 1 workflow utama (hingga 5 langkah/integrasi). Hosting n8n & API terpisah.",
       "turnaround": "5 hari kerja",
-      "keywords": ["automation", "n8n", "workflow", "webhook", "crm", "otomasi bisnis", "zapier", "make"],
+      "keywords": [
+        "automation",
+        "n8n",
+        "workflow",
+        "webhook",
+        "crm",
+        "otomasi bisnis",
+        "zapier",
+        "make"
+      ],
       "deliverables": [
         "Pemetaan alur kerja, struktur data, dan skenario error handling (Tahap 1)",
         "Implementasi workflow otomatis (n8n, script Node.js/Python, atau Make)",
@@ -958,7 +1159,14 @@
       "priceIdr": 3500000,
       "priceNote": "Harga awal untuk 1 jenis dokumen (hingga 15 field data). Biaya API OCR/LLM terpisah.",
       "turnaround": "7 hari kerja",
-      "keywords": ["ekstraksi dokumen", "invoice", "ocr", "pdf", "ai automation", "data entry"],
+      "keywords": [
+        "ekstraksi dokumen",
+        "invoice",
+        "ocr",
+        "pdf",
+        "ai automation",
+        "data entry"
+      ],
       "deliverables": [
         "Skema field data, aturan validasi angka, dan alur review manusia (Tahap 1)",
         "Pipeline ekstraksi otomatis dari folder/email/upload ke Google Sheets atau DB",
@@ -992,7 +1200,14 @@
       "priceIdr": 4500000,
       "priceNote": "Harga awal untuk hingga 100 dokumen teks/PDF. Biaya hosting & API LLM terpisah.",
       "turnaround": "10 hari kerja",
-      "keywords": ["rag", "knowledge base", "sop", "ai internal", "chatbot perusahaan", "asisten ai"],
+      "keywords": [
+        "rag",
+        "knowledge base",
+        "sop",
+        "ai internal",
+        "chatbot perusahaan",
+        "asisten ai"
+      ],
       "deliverables": [
         "Desain arsitektur indeksasi dokumen, hak akses, dan format sitasi sumber (Tahap 1)",
         "Pipeline ingestion & chunking dokumen (PDF/Markdown/Docs) dengan pembaruan mudah",
@@ -1026,7 +1241,14 @@
       "priceIdr": 2250000,
       "priceNote": "Harga awal untuk 2 sumber lead ke 1 CRM/Spreadsheet. Biaya API eksternal terpisah.",
       "turnaround": "5 hari kerja",
-      "keywords": ["lead", "crm", "sales automation", "enrichment", "scoring", "list building"],
+      "keywords": [
+        "lead",
+        "crm",
+        "sales automation",
+        "enrichment",
+        "scoring",
+        "list building"
+      ],
       "deliverables": [
         "Definisi aturan scoring prospek, dedup, dan pemetaan kolom CRM (Tahap 1)",
         "Integrasi penangkapan lead otomatis dari 2 sumber (web form / Meta Lead Ads / WA)",
@@ -1059,7 +1281,13 @@
       "priceIdr": 3000000,
       "priceNote": "Harga awal untuk 1 kanal publikasi (Blog GitHub/CMS atau jadwal media sosial). Biaya API LLM terpisah.",
       "turnaround": "7 hari kerja",
-      "keywords": ["content pipeline", "automasi konten", "blog automation", "publishing", "ai content"],
+      "keywords": [
+        "content pipeline",
+        "automasi konten",
+        "blog automation",
+        "publishing",
+        "ai content"
+      ],
       "deliverables": [
         "Desain alur kerja, aturan gaya bahasa, dan validator kualitas otomatis (Tahap 1)",
         "Pipeline pembuatan draf dengan sitasi fakta dari halaman/dokumen resmi brand",
@@ -3639,6 +3867,567 @@
         "Node uji dapat terhubung dalam jaringan privat",
         "Kebijakan akses yang disepakati berlaku",
         "Dokumentasi instalasi dan operasi tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-093",
+      "slug": "rabbitmq-setup-integration",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Setup & integrasi RabbitMQ",
+      "summary": "Siapkan RabbitMQ untuk aplikasi dan worker: exchange, antrean, retry, dead-letter queue, dan integrasi publish atau consume.",
+      "priceIdr": 6500000,
+      "priceNote": "Harga awal untuk 1 aplikasi, 1 vhost, dan 1 alur antrean. Cluster HA multi-node dihitung terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "setup RabbitMQ",
+        "message queue",
+        "antrean kerja",
+        "retry queue",
+        "dead letter queue",
+        "integrasi worker"
+      ],
+      "deliverables": [
+        "Pemetaan event, routing, dan payload antrean (Tahap 1)",
+        "Konfigurasi RabbitMQ: pengguna, vhost, exchange, queue, dan durable message",
+        "Implementasi publisher, consumer, atau worker dengan retry dan dead-letter queue",
+        "Integrasi ke aplikasi, penanganan gagal, dokumentasi, dan uji alur antrean"
+      ],
+      "clientInputs": [
+        "Daftar tugas async atau event yang akan diproses",
+        "Akses server atau layanan RabbitMQ dan kredensial",
+        "Stack aplikasi, contoh payload, dan aturan retry"
+      ],
+      "exclusions": [
+        "Biaya server, hosting, atau layanan RabbitMQ terkelola",
+        "Cluster high availability multi-node tanpa SKU terpisah",
+        "Pemeliharaan operasional dan on-call"
+      ],
+      "acceptanceCriteria": [
+        "Pesan uji diterima dan diproses oleh consumer",
+        "Pesan gagal masuk retry lalu dead-letter queue sesuai aturan",
+        "Dokumentasi konfigurasi dan alur diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-094",
+      "slug": "proxmox-vm-provisioning",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Automasi provisioning VM Proxmox",
+      "summary": "Otomatiskan pembuatan dan pengelolaan VM Proxmox lewat API: clone template, cloud-init, cek IP, guest agent, dan laporan kapasitas.",
+      "priceIdr": 8500000,
+      "priceNote": "Harga awal untuk 1 node Proxmox dan 1 alur provisioning. Integrasi multi-node atau cluster dihitung terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "provisioning VM",
+        "Proxmox API",
+        "otomasi VM",
+        "cloud-init",
+        "VM template",
+        "guest agent"
+      ],
+      "deliverables": [
+        "Pemetaan template, jaringan, storage, dan hak akses (Tahap 1)",
+        "Script atau layanan untuk daftar, buat, clone, dan hapus VM lewat API",
+        "Konfigurasi cloud-init, pemeriksaan guest agent, dan pengambilan IP",
+        "Laporan kapasitas read-only, dokumentasi, dan uji provisioning VM"
+      ],
+      "clientInputs": [
+        "URL dan token API Proxmox dengan izin terbatas",
+        "Template VM, storage, bridge jaringan, serta ukuran VM",
+        "Contoh penamaan, akun awal, dan aturan akses VM"
+      ],
+      "exclusions": [
+        "Biaya server, lisensi, jaringan, atau perangkat keras Proxmox",
+        "Pembuatan OS image atau template golden dari nol",
+        "Dukungan semua versi Proxmox atau custom storage driver"
+      ],
+      "acceptanceCriteria": [
+        "VM uji berhasil dibuat atau di-clone lewat API",
+        "Cloud-init dan guest agent berjalan serta IP VM terbaca",
+        "Laporan kapasitas dan dokumentasi provisioning diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-095",
+      "slug": "redis-cache-session-setup",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Setup Redis cache & session",
+      "summary": "Tambahkan Redis untuk caching, session, atau rate limit aplikasi dengan konfigurasi TTL, invalidasi, dan fallback yang jelas.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 aplikasi dan 1 Redis instance. Cluster atau beberapa layanan dihitung terpisah.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "setup Redis",
+        "cache aplikasi",
+        "session store",
+        "rate limit",
+        "TTL cache",
+        "invalidasi cache"
+      ],
+      "deliverables": [
+        "Pemetaan data yang di-cache, TTL, dan pola invalidasi (Tahap 1)",
+        "Konfigurasi Redis: akses, memori, persistence, dan health check",
+        "Integrasi cache atau session ke aplikasi dengan fallback ke database",
+        "Pengujian cache hit dan miss, pemantauan, serta dokumentasi"
+      ],
+      "clientInputs": [
+        "Akses Redis atau server untuk instalasi",
+        "Endpoint atau fungsi aplikasi yang ingin dipercepat",
+        "Aturan TTL, invalidasi, dan session yang dibutuhkan"
+      ],
+      "exclusions": [
+        "Biaya Redis terkelola, server, atau memori",
+        "Migrasi database utama",
+        "Cluster Redis multi-node tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Cache atau session bekerja untuk skenario uji yang disepakati",
+        "Fallback ke database berjalan saat cache tidak tersedia",
+        "Konfigurasi dan panduan perawatan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-096",
+      "slug": "scylladb-setup",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Setup ScyllaDB & akses data",
+      "summary": "Siapkan ScyllaDB untuk beban baca atau tulis tinggi, lengkap dengan model tabel, koneksi aplikasi, dan pengujian dasar.",
+      "priceIdr": 7500000,
+      "priceNote": "Harga awal untuk 1 cluster pengembangan dengan 1 node dan 1 keyspace.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "ScyllaDB",
+        "database terdistribusi",
+        "NoSQL",
+        "time series",
+        "skema tabel",
+        "koneksi aplikasi"
+      ],
+      "deliverables": [
+        "Pemetaan use case, query utama, dan model tabel (Tahap 1)",
+        "Deployment ScyllaDB dan konfigurasi penyimpanan pengembangan",
+        "Pembuatan keyspace, tabel, dan helper akses dari aplikasi",
+        "Uji baca tulis, panduan tuning dasar, dan catatan operasional"
+      ],
+      "clientInputs": [
+        "Akses server atau container untuk deployment",
+        "Contoh data dan pola query utama",
+        "Bahasa atau driver aplikasi yang dipakai"
+      ],
+      "exclusions": [
+        "Biaya server, penyimpanan, atau cluster terkelola",
+        "Cluster multi-node atau multi-region tanpa SKU terpisah",
+        "Migrasi penuh dari database lama"
+      ],
+      "acceptanceCriteria": [
+        "Cluster uji berjalan dan aplikasi dapat terhubung",
+        "Operasi baca tulis berhasil pada tabel yang disepakati",
+        "Panduan instalasi dan operasional dasar diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-097",
+      "slug": "app-monitoring-error-tracking",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Monitoring & error tracking aplikasi",
+      "summary": "Pasang pelacakan error, tracing, dan profiling untuk aplikasi agar gangguan terlihat lebih awal dan akar masalahnya lebih cepat ditemukan.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 aplikasi dan 1 lingkungan. Layanan monitoring berbayar dan on-call dihitung terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "error tracking",
+        "monitoring aplikasi",
+        "distributed tracing",
+        "profiling",
+        "alert",
+        "observability"
+      ],
+      "deliverables": [
+        "Pemetaan layanan, indikator kunci, dan kebijakan alert (Tahap 1)",
+        "Instrumentasi error tracking, trace, dan profiling dasar",
+        "Dashboard error rate, latency, dan pemakaian resource",
+        "Uji notifikasi, panduan triase, dan catatan retensi data"
+      ],
+      "clientInputs": [
+        "Repositori atau akses deployment aplikasi",
+        "Daftar layanan, endpoint, dan kontak penerima alert",
+        "Kebijakan data dan biaya monitoring yang disetujui"
+      ],
+      "exclusions": [
+        "Biaya langganan platform monitoring atau penyimpanan log",
+        "Dukungan on-call 24 jam",
+        "Audit keamanan atau pembersihan seluruh bug"
+      ],
+      "acceptanceCriteria": [
+        "Error uji tercatat dan terhubung ke trace",
+        "Alert terkirim ke kanal yang disepakati",
+        "Dashboard dan panduan triase diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-098",
+      "slug": "load-balancer-high-availability",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Load balancer & high availability",
+      "summary": "Sebarkan trafik ke beberapa instance aplikasi dengan health check, TLS, dan uji failover dasar.",
+      "priceIdr": 6000000,
+      "priceNote": "Harga awal untuk 1 lingkungan, 1 domain, dan maksimal 3 backend. Konfigurasi multi-region terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "load balancer",
+        "high availability",
+        "reverse proxy",
+        "health check",
+        "failover",
+        "distribusi trafik"
+      ],
+      "deliverables": [
+        "Inventaris backend, domain, TLS, dan health check (Tahap 1)",
+        "Konfigurasi load balancer atau reverse proxy untuk beberapa instance",
+        "Health check, forward header, TLS, dan aturan failover",
+        "Uji distribusi trafik, skenario backend gagal, dan dokumentasi pemulihan"
+      ],
+      "clientInputs": [
+        "Daftar server atau instance dan endpoint aplikasi",
+        "Domain, sertifikat TLS, serta kebijakan akses",
+        "Contoh endpoint health check dan port layanan"
+      ],
+      "exclusions": [
+        "Biaya server, bandwidth, CDN, atau load balancer terkelola",
+        "Migrasi aplikasi atau perubahan kode backend",
+        "Perancangan multi-region atau disaster recovery penuh"
+      ],
+      "acceptanceCriteria": [
+        "Trafik uji terdistribusi ke backend sehat",
+        "Health check dan failover dasar berfungsi",
+        "Dokumentasi topologi dan pemulihan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-099",
+      "slug": "cloudflare-edge-api",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "API edge & serverless Cloudflare",
+      "summary": "Bangun endpoint API ringan di Cloudflare Workers dengan validasi, secret yang aman, dan deployment dekat pengguna.",
+      "priceIdr": 5500000,
+      "priceNote": "Harga awal untuk 1 API, 1 lingkungan, dan maksimal 5 endpoint.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "Cloudflare Workers",
+        "edge API",
+        "serverless API",
+        "API edge",
+        "deploy serverless",
+        "WAF edge"
+      ],
+      "deliverables": [
+        "Rancangan endpoint, runtime, dan batas eksekusi (Tahap 1)",
+        "Implementasi API di Cloudflare Workers dengan validasi dan error handling",
+        "Konfigurasi environment, secret, domain, dan observability dasar",
+        "Pengujian endpoint, dokumentasi, dan panduan deployment"
+      ],
+      "clientInputs": [
+        "Spesifikasi endpoint atau alur yang akan dibuat",
+        "Akun Cloudflare dan domain yang diizinkan",
+        "Sumber data atau API yang akan dipanggil"
+      ],
+      "exclusions": [
+        "Biaya paket Cloudflare atau kuota di luar paket",
+        "Migrasi database atau aplikasi penuh ke edge",
+        "Pengelolaan domain dan DNS untuk banyak zona"
+      ],
+      "acceptanceCriteria": [
+        "Endpoint uji memberi respons sesuai kontrak",
+        "Secret dan konfigurasi tidak terekspos ke klien",
+        "Dokumentasi deployment dan endpoint diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-100",
+      "slug": "system-design-consulting",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Konsultasi system design & arsitektur",
+      "summary": "Tinjau atau rancang arsitektur sistem Anda: komponen, data, skala, keamanan, biaya, dan risiko, dengan rekomendasi yang bisa langsung dipakai tim.",
+      "priceIdr": 6500000,
+      "priceNote": "Harga awal untuk 1 sistem atau produk dan 1 siklus konsultasi. Implementasi dihitung sebagai SKU terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "system design",
+        "konsultasi arsitektur",
+        "architecture review",
+        "technical due diligence",
+        "scalability",
+        "microservices"
+      ],
+      "deliverables": [
+        "Workshop kebutuhan, batasan, dan risiko (Tahap 1)",
+        "Rancangan komponen, alur data, integrasi, dan deployment",
+        "Analisis trade-off skala, keamanan, keandalan, dan biaya",
+        "Roadmap implementasi dengan prioritas dan asumsi"
+      ],
+      "clientInputs": [
+        "Tujuan bisnis, pengguna, dan batasan proyek",
+        "Diagram atau deskripsi sistem saat ini",
+        "Perkiraan trafik, tim, dan biaya yang relevan"
+      ],
+      "exclusions": [
+        "Implementasi kode atau provisioning infrastruktur",
+        "Penetration test dan audit keamanan formal",
+        "Jaminan performa tanpa benchmark atau pengujian"
+      ],
+      "acceptanceCriteria": [
+        "Dokumen arsitektur dan diagram komponen diserahkan",
+        "Trade-off utama dan risiko dibahas bersama tim",
+        "Roadmap berisi prioritas dan asumsi yang jelas"
+      ]
+    },
+    {
+      "sku": "BZ-101",
+      "slug": "payment-gateway-integration",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Integrasi payment gateway & billing",
+      "summary": "Hubungkan aplikasi ke payment gateway pilihan Anda: QRIS, VA, e-wallet, atau kartu sesuai kanal penyedia, termasuk callback dan rekonsiliasi.",
+      "priceIdr": 7500000,
+      "priceNote": "Harga awal untuk 1 penyedia dan 1 alur pembayaran utama. Banyak penyedia atau langganan berulang dihitung terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "payment gateway",
+        "integrasi pembayaran",
+        "QRIS",
+        "virtual account",
+        "callback pembayaran",
+        "rekonsiliasi transaksi"
+      ],
+      "deliverables": [
+        "Peta alur pembayaran, metode, dan aturan status (Tahap 1)",
+        "Integrasi pembuatan transaksi, halaman pembayaran, atau tautan bayar",
+        "Penanganan callback atau webhook dengan verifikasi dan idempotensi",
+        "Rekonsiliasi status transaksi, pengujian, dan dokumentasi"
+      ],
+      "clientInputs": [
+        "Kredensial sandbox dan production dari penyedia yang dipilih",
+        "Daftar metode pembayaran dan aturan biaya atau kedaluwarsa",
+        "Alur order, invoice, dan pencatatan status di aplikasi"
+      ],
+      "exclusions": [
+        "Biaya gateway, settlement, dan pajak transaksi",
+        "Pemenuhan sertifikasi PCI penuh",
+        "Sengketa dana atau refund di luar alur aplikasi"
+      ],
+      "acceptanceCriteria": [
+        "Transaksi uji berhasil sampai status final",
+        "Callback terverifikasi dan pembayaran ganda tertangani",
+        "Laporan status atau rekonsiliasi dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-102",
+      "slug": "admin-panel-rbac",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Panel admin & hak akses",
+      "summary": "Bangun panel admin yang rapi dan sistem peran atau izin yang jelas, agar setiap pengguna hanya bisa mengakses menu dan aksi yang tepat.",
+      "priceIdr": 5500000,
+      "priceNote": "Harga awal untuk 1 area admin dengan maksimal 5 peran dan 3 modul data.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "panel admin",
+        "role based access control",
+        "RBAC",
+        "hak akses pengguna",
+        "manajemen peran",
+        "admin dashboard"
+      ],
+      "deliverables": [
+        "Pemetaan peran, izin, menu, dan alur kerja (Tahap 1)",
+        "Implementasi panel admin untuk 3 modul data yang disepakati",
+        "Manajemen pengguna, peran, dan izin akses",
+        "Pengujian hak akses, dokumentasi, dan panduan penggunaan"
+      ],
+      "clientInputs": [
+        "Daftar pengguna, peran, dan izin yang diinginkan",
+        "Daftar modul atau data yang akan dikelola",
+        "Akses ke aplikasi atau basis data yang sudah ada"
+      ],
+      "exclusions": [
+        "Aplikasi bisnis lengkap di luar panel admin",
+        "Migrasi pengguna atau data historis",
+        "Single sign-on enterprise tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Setiap peran hanya dapat mengakses menu dan aksi yang diizinkan",
+        "Operasi tambah, ubah, dan hapus berfungsi pada modul uji",
+        "Dokumentasi peran dan panduan admin diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-103",
+      "slug": "bulk-certificate-generator",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Generator sertifikat massal",
+      "summary": "Buat sertifikat PDF konsisten untuk ratusan peserta dari satu template dan data spreadsheet, lengkap dengan penomoran dan arsip yang rapi.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk 1 template dan 1 batch data. Template desain dari nol dihitung terpisah.",
+      "turnaround": "3 hari kerja",
+      "keywords": [
+        "generator sertifikat",
+        "sertifikat massal",
+        "bulk certificate",
+        "sertifikat PDF",
+        "mail merge",
+        "otomasi dokumen"
+      ],
+      "deliverables": [
+        "Template sertifikat, field data, dan aturan penomoran (Tahap 1)",
+        "Impor data peserta dari spreadsheet dan validasi nama atau nomor",
+        "Generate PDF batch dengan nama file yang terstruktur",
+        "Pemeriksaan data, arsip ZIP, dan panduan penggunaan"
+      ],
+      "clientInputs": [
+        "Desain template atau logo, tanda tangan, dan warna yang dipakai",
+        "Data peserta dalam spreadsheet dengan kolom yang jelas",
+        "Aturan nomor dan urutan nama file"
+      ],
+      "exclusions": [
+        "Sertifikasi resmi atau legalitas isi sertifikat",
+        "Hosting galeri verifikasi atau QR publik",
+        "Desain template baru dari nol"
+      ],
+      "acceptanceCriteria": [
+        "Jumlah PDF yang dihasilkan sesuai jumlah data valid",
+        "Field nama, nomor, dan tanggal tampil benar pada sampel",
+        "Arsip ZIP dan panduan penggunaan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-104",
+      "slug": "kubernetes-training",
+      "category": "tech-training-workshops",
+      "featured": false,
+      "title": "Pelatihan Kubernetes & cloud native",
+      "summary": "Latih tim mengoperasikan Kubernetes dari arsitektur, instalasi, workload, volume, service, ingress, Helm, sampai troubleshooting dasar.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal per peserta untuk 3 hari per topik. Kelas in-house dan lab cloud dihitung terpisah.",
+      "turnaround": "3 hari per topik",
+      "keywords": [
+        "pelatihan Kubernetes",
+        "Kubernetes bootcamp",
+        "cloud native",
+        "Helm",
+        "container orchestration",
+        "DevOps training"
+      ],
+      "deliverables": [
+        "Asesmen level dan rencana sesi (Tahap 1)",
+        "Materi arsitektur, instalasi, API object, workload, volume, service, ingress, dan scheduling",
+        "Lab praktik cluster, Helm, serta troubleshooting dasar",
+        "Evaluasi pemahaman, materi, dan panduan belajar lanjutan"
+      ],
+      "clientInputs": [
+        "Daftar peserta dan level pengalaman",
+        "Lingkungan lab Kubernetes atau persetujuan penggunaan cloud",
+        "Prioritas topik dan studi kasus yang ingin dibahas"
+      ],
+      "exclusions": [
+        "Biaya sertifikasi CKA, CKAD, atau ujian resmi",
+        "Biaya cluster cloud dan konsumsi lab",
+        "Jaminan lulus sertifikasi"
+      ],
+      "acceptanceCriteria": [
+        "Peserta menyelesaikan lab yang disepakati",
+        "Materi dan contoh deployment tersedia",
+        "Evaluasi pemahaman dan rekomendasi lanjutan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-105",
+      "slug": "modern-web-development-training",
+      "category": "tech-training-workshops",
+      "featured": false,
+      "title": "Pelatihan web & backend modern",
+      "summary": "Pelatihan praktis untuk tim software: pilih satu topik dari frontend modern, backend API, Laravel, Phoenix, Hono, sampai arsitektur micro-frontend.",
+      "priceIdr": 2000000,
+      "priceNote": "Harga awal per peserta untuk 2 hari per topik. Topik dan proyek praktik disepakati sebelum sesi.",
+      "turnaround": "2 hari per topik",
+      "keywords": [
+        "pelatihan web",
+        "pelatihan backend",
+        "mentoring developer",
+        "React",
+        "Laravel",
+        "FastAPI",
+        "Elixir Phoenix"
+      ],
+      "deliverables": [
+        "Pemilihan topik, level peserta, dan proyek praktik (Tahap 1)",
+        "Sesi pelatihan 2 hari per topik dengan materi dan contoh kode",
+        "Latihan membangun fitur atau API yang relevan dengan pekerjaan tim",
+        "Review kode, ringkasan materi, dan arahan belajar lanjutan"
+      ],
+      "clientInputs": [
+        "Daftar peserta, level, dan stack yang digunakan",
+        "Topik atau masalah teknis yang ingin dikuasai",
+        "Contoh kode atau proyek yang boleh dipakai untuk latihan"
+      ],
+      "exclusions": [
+        "Sertifikasi resmi vendor atau framework",
+        "Biaya akun, server, atau layanan pihak ketiga",
+        "Pengembangan fitur produksi di luar sesi pelatihan"
+      ],
+      "acceptanceCriteria": [
+        "Proyek praktik berjalan sesuai skenario yang disepakati",
+        "Peserta menerima review dan ringkasan materi",
+        "Rekomendasi belajar lanjutan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-106",
+      "slug": "technology-workshop",
+      "category": "tech-training-workshops",
+      "featured": false,
+      "title": "Workshop teknologi in-house",
+      "summary": "Sesi workshop praktis untuk tim, komunitas, atau kampus: satu topik engineering yang dipilih, materi ringkas, latihan langsung, dan diskusi kasus.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 sesi 3 jam, 1 topik, dan maksimal 20 peserta. Akomodasi dan lab berbayar terpisah.",
+      "turnaround": "1 sesi 3 jam",
+      "keywords": [
+        "workshop teknologi",
+        "workshop in-house",
+        "technical workshop",
+        "pelatihan tim engineering",
+        "workshop developer",
+        "community workshop"
+      ],
+      "deliverables": [
+        "Pemetaan tujuan, peserta, dan topik (Tahap 1)",
+        "Materi presentasi dan lembar latihan praktis",
+        "Fasilitasi sesi workshop 3 jam termasuk tanya jawab",
+        "Ringkasan materi dan catatan tindak lanjut"
+      ],
+      "clientInputs": [
+        "Topik, tujuan sesi, dan profil peserta",
+        "Contoh masalah atau kode yang boleh dibahas",
+        "Lingkungan latihan atau akun yang diperlukan"
+      ],
+      "exclusions": [
+        "Akomodasi, konsumsi, dan perjalanan fasilitator",
+        "Sertifikasi atau kredit akademik resmi",
+        "Pengembangan proyek produksi setelah workshop"
+      ],
+      "acceptanceCriteria": [
+        "Materi sesuai topik yang disepakati",
+        "Sesi berlangsung sesuai jadwal",
+        "Peserta menerima ringkasan materi dan catatan tindak lanjut"
       ]
     }
   ]
