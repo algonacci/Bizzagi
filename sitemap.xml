@@ -1068,6 +1068,24 @@
         <priority>0.80</priority>
     </url>
     <url>
+        <loc>https://bizzagi.com/blog/nama-toko-online</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/repeat-order</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/roas-iklan-shopee</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
         <loc>https://bizzagi.com/blog/template-auto-reply-shopee</loc>
         <lastmod>2026-12-20T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
@@ -1075,6 +1093,12 @@
     </url>
     <url>
         <loc>https://bizzagi.com/blog/template-balasan-ulasan-shopee</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/winning-produk</loc>
         <lastmod>2026-12-20T00:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>

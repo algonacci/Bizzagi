@@ -4,6 +4,11 @@ description: Contoh balasan ulasan positif Shopee yang singkat dan sopan, lengka
 date: 2026-12-20
 keyword: contoh balasan ulasan positif shopee
 cover_query: online seller checking customer reviews phone
+cover: https://images.unsplash.com/photo-1758520388212-04b4d36e1364?crop=entropy
+cover_alt: "Dua wanita tertawa sambil melihat ponsel di area belanja"
+cover_author: "Vitaly Gariev"
+cover_author_url: https://unsplash.com/@silverkblack?utm_source=bizzagi&utm_medium=referral
+cover_source_url: https://unsplash.com/photos/two-women-laughing-while-looking-at-a-smartphone-Evszshc7XWg?utm_source=bizzagi&utm_medium=referral
 ---
 
 Setelah pembeli menulis ulasan, tugas penjual belum selesai. Balasan penjual tampil di halaman produk dan bisa dibaca calon pembeli lain. Balasan yang baik menyebut hal yang dipuji pembeli secara spesifik, mengucapkan terima kasih, dan membuka pintu bila ia masih punya pertanyaan.

@@ -39,4 +39,4 @@ Beberapa tandanya:
 
 ## Mulai dari mana?
 
-Langkah pertama biasanya audit: memeriksa kondisi teknis website, kata kunci yang relevan, dan posisi kompetitor. Dari situ baru disusun prioritas perbaikan. Di Bizzagi, tahap ini tersedia sebagai [audit dan implementasi SEO teknis](/services/technical-seo-audit), sedangkan eksekusi kontennya tersedia sebagai [paket lima artikel SEO](/services/seo-geo-content-pack). Untuk mendiskusikan kebutuhan bisnis Anda, [hubungi tim kami](/#contact).
+Langkah pertama biasanya audit: memeriksa kondisi teknis website, kata kunci yang relevan, dan posisi kompetitor. Dari situ baru disusun prioritas perbaikan. Di Bizzagi, tahap ini tersedia sebagai [jasa SEO website: audit dan implementasi teknis](/services/technical-seo-audit), sedangkan eksekusi kontennya tersedia sebagai [jasa SEO konten: paket lima artikel](/services/seo-geo-content-pack). Untuk mendiskusikan kebutuhan bisnis Anda, [hubungi tim kami](/#contact).
