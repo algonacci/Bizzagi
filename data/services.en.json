@@ -83,7 +83,7 @@
       "name": "Web & App Engineering",
       "shortName": "Web & App",
       "icon": "ri-code-s-slash-line",
-      "description": "Landing page design, product launch & waitlist pages, B2B website design, web app MVPs, CI/CD hosting setup, and speed optimization."
+      "description": "Landing pages, company profile websites, web app MVPs, admin panels, payment integrations, certificate generators, through hosting setup and speed optimization."
     },
     {
       "id": "growth-digital-ops",
@@ -132,6 +132,22 @@
       "shortName": "AI Consulting",
       "icon": "ri-lightbulb-line",
       "description": "AI consulting, PRD development, corporate training, private mentoring, and webinars for practical AI adoption."
+    },
+    {
+      "id": "infrastructure-devops",
+      "index": "08",
+      "name": "Infrastructure & DevOps",
+      "shortName": "Infra & DevOps",
+      "icon": "ri-server-line",
+      "description": "Proxmox VM automation, RabbitMQ, Redis cache, ScyllaDB, load balancing, monitoring, edge APIs, and system architecture consulting."
+    },
+    {
+      "id": "tech-training-workshops",
+      "index": "09",
+      "name": "Tech Training & Workshops",
+      "shortName": "Tech Training",
+      "icon": "ri-graduation-cap-line",
+      "description": "Kubernetes training, modern web and backend mentoring, and in-house technical workshops for engineering teams or communities."
     }
   ],
   "services": [
@@ -145,7 +161,14 @@
       "priceUsd": 49,
       "priceNote": "Starting price (USD estimate). Domain and paid hosting excluded.",
       "turnaround": "3 business days",
-      "keywords": ["landing page design service", "landing page design", "landing page", "landing page designer", "conversion", "sales page"],
+      "keywords": [
+        "landing page design service",
+        "landing page design",
+        "landing page",
+        "landing page designer",
+        "conversion",
+        "sales page"
+      ],
       "deliverables": [
         "Written landing page outline and conversion copy structure (Stage 1)",
         "Responsive landing page build in HTML/CSS/JS for mobile and desktop",
@@ -179,7 +202,13 @@
       "priceUsd": 79,
       "priceNote": "Starting price. Domain and third-party email service excluded.",
       "turnaround": "4 business days",
-      "keywords": ["product launch", "waitlist", "saas", "pre-order", "landing page"],
+      "keywords": [
+        "product launch",
+        "waitlist",
+        "saas",
+        "pre-order",
+        "landing page"
+      ],
       "deliverables": [
         "Launch narrative blueprint and section layout (Stage 1)",
         "Responsive page featuring value props, pricing table, and interactive FAQ",
@@ -213,7 +242,13 @@
       "priceUsd": 159,
       "priceNote": "Starting price for up to 5 core pages. Domain excluded.",
       "turnaround": "7 business days",
-      "keywords": ["b2b website design agency", "b2b website design", "b2b website", "website design", "web development"],
+      "keywords": [
+        "b2b website design agency",
+        "b2b website design",
+        "b2b website",
+        "website design",
+        "web development"
+      ],
       "deliverables": [
         "Information architecture & written blueprint for up to 5 pages (Home, About, Services, Portfolio, Contact)",
         "Fast, responsive B2B website build",
@@ -247,7 +282,16 @@
       "priceUsd": 39,
       "priceNote": "Starting price for 1 site/app. Server and domain costs separate.",
       "turnaround": "2 business days",
-      "keywords": ["hosting", "deploy", "vercel", "cloudflare", "vps", "ssl", "dns", "ci cd"],
+      "keywords": [
+        "hosting",
+        "deploy",
+        "vercel",
+        "cloudflare",
+        "vps",
+        "ssl",
+        "dns",
+        "ci cd"
+      ],
       "deliverables": [
         "DNS configuration (A/CNAME/TXT), custom domain binding, and www redirect",
         "Automated HTTPS/SSL provisioning and baseline security headers",
@@ -281,7 +325,14 @@
       "priceUsd": 399,
       "priceNote": "Starting price for 1 core business workflow (up to 4 CRUD modules + auth).",
       "turnaround": "14 business days",
-      "keywords": ["web app", "mvp", "dashboard", "crud", "internal tool", "portal"],
+      "keywords": [
+        "web app",
+        "mvp",
+        "dashboard",
+        "crud",
+        "internal tool",
+        "portal"
+      ],
       "partnerRef": {
         "title": "Need a dynamic web app with CRUD and a database?",
         "text": "Megalogic builds dynamic web apps with CRUD and databases. Bizzagi can route your request to that team.",
@@ -321,7 +372,13 @@
       "priceUsd": 79,
       "priceNote": "Starting price for 1 static/frontend site (up to 10 page templates).",
       "turnaround": "3 business days",
-      "keywords": ["core web vitals", "lighthouse", "lcp", "speed", "performance optimization"],
+      "keywords": [
+        "core web vitals",
+        "lighthouse",
+        "lcp",
+        "speed",
+        "performance optimization"
+      ],
       "deliverables": [
         "Before-baseline mobile & desktop Lighthouse audit report",
         "Image compression/WebP conversion with explicit width/height attributes",
@@ -354,7 +411,16 @@
       "priceUsd": 99,
       "priceNote": "Starting price for sites up to 50 URLs. Includes hands-on technical fixes.",
       "turnaround": "4 business days",
-      "keywords": ["seo", "technical seo", "geo", "seo audit", "sitemap", "json-ld", "gsc", "llms.txt"],
+      "keywords": [
+        "seo",
+        "technical seo",
+        "geo",
+        "seo audit",
+        "sitemap",
+        "json-ld",
+        "gsc",
+        "llms.txt"
+      ],
       "deliverables": [
         "Technical audit report: indexing, canonicals, status codes, headings, and metadata",
         "Direct implementation of robots.txt, sitemap.xml, canonicals, and meta tags",
@@ -387,7 +453,14 @@
       "priceUsd": 119,
       "priceNote": "Starting price for 5 publish-ready articles (800–1,200 words each).",
       "turnaround": "5 business days",
-      "keywords": ["seo articles", "blog", "content marketing", "copywriting", "geo", "content pack"],
+      "keywords": [
+        "seo articles",
+        "blog",
+        "content marketing",
+        "copywriting",
+        "geo",
+        "content pack"
+      ],
       "deliverables": [
         "Topic & search-intent keyword map for 5 articles (Stage 1)",
         "5 complete articles in Markdown/HTML with strategic internal links",
@@ -421,7 +494,13 @@
       "priceUsd": 99,
       "priceNote": "Service fee for setup & 14-day initial optimization. Ad spend paid directly by client.",
       "turnaround": "4 business days",
-      "keywords": ["meta ads", "facebook ads", "instagram ads", "paid ads", "performance marketing"],
+      "keywords": [
+        "meta ads",
+        "facebook ads",
+        "instagram ads",
+        "paid ads",
+        "performance marketing"
+      ],
       "deliverables": [
         "Campaign architecture, audience segmentation, and budget test plan (Stage 1)",
         "Meta Business Manager, Pixel/event verification, or Click-to-WhatsApp routing",
@@ -455,7 +534,13 @@
       "priceUsd": 159,
       "priceNote": "Monthly batch fee (12 designed posts + scheduling). Paid boost spend separate.",
       "turnaround": "5 business days for initial batch",
-      "keywords": ["social media", "instagram", "content ops", "carousel", "social media management"],
+      "keywords": [
+        "social media",
+        "instagram",
+        "content ops",
+        "carousel",
+        "social media management"
+      ],
       "deliverables": [
         "Content pillars & 1-month editorial calendar (Stage 1)",
         "12 ready-to-publish feed/carousel visual assets in optimal aspect ratios",
@@ -489,7 +574,13 @@
       "priceUsd": 99,
       "priceNote": "Starting price for 1 automation flow (up to 5 emails). ESP subscription separate.",
       "turnaround": "4 business days",
-      "keywords": ["email marketing", "newsletter", "automation", "sequence", "deliverability"],
+      "keywords": [
+        "email marketing",
+        "newsletter",
+        "automation",
+        "sequence",
+        "deliverability"
+      ],
       "deliverables": [
         "Automation flowchart and 5-email messaging outline (Stage 1)",
         "Sender domain DNS deliverability setup (SPF, DKIM, DMARC)",
@@ -523,7 +614,14 @@
       "priceUsd": 119,
       "priceNote": "Starting price for 1 bot with up to 5 core commands/triggers. Server hosting separate.",
       "turnaround": "5 business days",
-      "keywords": ["discord bot", "telegram bot", "chatbot", "community", "webhook", "alerts"],
+      "keywords": [
+        "discord bot",
+        "telegram bot",
+        "chatbot",
+        "community",
+        "webhook",
+        "alerts"
+      ],
       "deliverables": [
         "Command specification, role permissions, and message flows (Stage 1)",
         "Clean bot codebase (Node.js/Python) supporting up to 5 commands or triggers",
@@ -557,7 +655,14 @@
       "priceUsd": 129,
       "priceNote": "Starting price for up to 5 core screens (desktop + mobile) in Figma.",
       "turnaround": "5 business days",
-      "keywords": ["ui ux", "figma", "graphic design", "web design", "wireframe", "design system"],
+      "keywords": [
+        "ui ux",
+        "figma",
+        "graphic design",
+        "web design",
+        "wireframe",
+        "design system"
+      ],
       "deliverables": [
         "User-flow wireframes and layout blueprint (Stage 1)",
         "High-fidelity UI design for up to 5 core screens (desktop & mobile)",
@@ -590,7 +695,13 @@
       "priceUsd": 99,
       "priceNote": "Starting price for 1 Shopee store (includes up to 20 priority product listings).",
       "turnaround": "4 business days",
-      "keywords": ["shopee", "optimize shopee", "marketplace", "ecommerce", "conversion"],
+      "keywords": [
+        "shopee",
+        "optimize shopee",
+        "marketplace",
+        "ecommerce",
+        "conversion"
+      ],
       "deliverables": [
         "Store health audit: traffic, conversion rate, ratings, and storefront structure",
         "Redesigned mobile storefront decoration and product category shelves",
@@ -624,7 +735,14 @@
       "priceUsd": 79,
       "priceNote": "Starting price for 30 product SKUs on 1 marketplace platform.",
       "turnaround": "4 business days",
-      "keywords": ["catalog", "product seo", "shopee", "tokopedia", "marketplace", "listings"],
+      "keywords": [
+        "catalog",
+        "product seo",
+        "shopee",
+        "tokopedia",
+        "marketplace",
+        "listings"
+      ],
       "deliverables": [
         "Marketplace buyer-intent keyword research for your product category",
         "Master revision spreadsheet for 30 product titles, attributes, and copy (Stage 1)",
@@ -657,7 +775,12 @@
       "priceUsd": 99,
       "priceNote": "Service fee for setup & 14-day initial optimization. Ad balance paid directly by client.",
       "turnaround": "4 business days",
-      "keywords": ["shopee ads", "tokopedia ads", "roas", "marketplace ads"],
+      "keywords": [
+        "shopee ads",
+        "tokopedia ads",
+        "roas",
+        "marketplace ads"
+      ],
       "deliverables": [
         "Historical ads audit flagging wasted keywords and low-ROAS spend",
         "Winning SKU selection and structured campaign plan (Stage 1)",
@@ -691,7 +814,13 @@
       "priceUsd": 129,
       "priceNote": "Starting price for 1 store/channel with self-service monthly refresh.",
       "turnaround": "5 business days",
-      "keywords": ["analytics", "shopee analytics", "dashboard", "data analytics", "sales report"],
+      "keywords": [
+        "analytics",
+        "shopee analytics",
+        "dashboard",
+        "data analytics",
+        "sales report"
+      ],
       "deliverables": [
         "KPI definition: net revenue, SKU Pareto contribution, cancellations, and repeat buyers",
         "Automated cleanup pipeline/script for raw Seller Centre order exports",
@@ -724,7 +853,14 @@
       "priceUsd": 229,
       "priceNote": "Starting price for 1 web app (up to 15 core pages/endpoints). Written authorization required.",
       "turnaround": "5 business days",
-      "keywords": ["pentest", "pen test", "penetration testing", "owasp", "web security", "security audit"],
+      "keywords": [
+        "pentest",
+        "pen test",
+        "penetration testing",
+        "owasp",
+        "web security",
+        "security audit"
+      ],
       "deliverables": [
         "Rules of Engagement (RoE) and scoped target definition (Stage 1)",
         "Manual + automated testing covering auth, access control, injection, XSS, and misconfigurations",
@@ -758,7 +894,15 @@
       "priceUsd": 199,
       "priceNote": "Starting price for 1 API service (up to 20 documented endpoints).",
       "turnaround": "5 business days",
-      "keywords": ["api security", "api audit", "idor", "bola", "jwt", "pentest", "security"],
+      "keywords": [
+        "api security",
+        "api audit",
+        "idor",
+        "bola",
+        "jwt",
+        "pentest",
+        "security"
+      ],
       "deliverables": [
         "Endpoint scope map and role-permission access matrix (Stage 1)",
         "OWASP API Security testing (BOLA, broken auth, mass assignment, rate limiting)",
@@ -791,7 +935,14 @@
       "priceUsd": 129,
       "priceNote": "Starting price for 1 repository (up to 50,000 lines of code).",
       "turnaround": "3 business days",
-      "keywords": ["code audit", "dependency audit", "cve", "secret scanning", "github security", "sast"],
+      "keywords": [
+        "code audit",
+        "dependency audit",
+        "cve",
+        "secret scanning",
+        "github security",
+        "sast"
+      ],
       "deliverables": [
         "Git history scan for exposed API tokens, passwords, and committed .env files",
         "Dependency CVE audit (npm/pip/composer/go) mapped to real exploit risk",
@@ -824,7 +975,16 @@
       "priceUsd": 99,
       "priceNote": "Starting price for 1 Linux VPS + 1 Cloudflare domain zone.",
       "turnaround": "3 business days",
-      "keywords": ["hardening", "vps", "linux", "cloudflare", "waf", "firewall", "ssh", "security"],
+      "keywords": [
+        "hardening",
+        "vps",
+        "linux",
+        "cloudflare",
+        "waf",
+        "firewall",
+        "ssh",
+        "security"
+      ],
       "deliverables": [
         "Baseline audit of open ports, SSH config, firewall rules, and Cloudflare settings",
         "SSH hardening (key-only, non-root login, fail2ban) and minimal UFW rules",
@@ -857,7 +1017,13 @@
       "priceUsd": 79,
       "priceNote": "Starting price for 1 primary website domain.",
       "turnaround": "3 business days",
-      "keywords": ["security check", "website security", "ssl", "dns", "wordpress security"],
+      "keywords": [
+        "security check",
+        "website security",
+        "ssl",
+        "dns",
+        "wordpress security"
+      ],
       "deliverables": [
         "External check of SSL/TLS, HTTP security headers, and email DNS (SPF/DKIM/DMARC)",
         "Check for publicly exposed backups, config files, or sensitive directories",
@@ -890,7 +1056,15 @@
       "priceUsd": 229,
       "priceNote": "Starting setup fee + 1 knowledge base source. LLM & WhatsApp API usage separate.",
       "turnaround": "7 business days",
-      "keywords": ["ai agent", "chatbot", "whatsapp bot", "customer support", "sales bot", "ai", "waba"],
+      "keywords": [
+        "ai agent",
+        "chatbot",
+        "whatsapp bot",
+        "customer support",
+        "sales bot",
+        "ai",
+        "waba"
+      ],
       "deliverables": [
         "Conversation design, topic guardrails, and human-handoff rules (Stage 1)",
         "AI agent grounded strictly in your official product/FAQ knowledge base",
@@ -924,7 +1098,15 @@
       "priceUsd": 159,
       "priceNote": "Starting price for 1 core workflow (up to 5 steps/integrations). Hosting & API fees separate.",
       "turnaround": "5 business days",
-      "keywords": ["automation", "n8n", "workflow", "webhook", "crm", "zapier", "make"],
+      "keywords": [
+        "automation",
+        "n8n",
+        "workflow",
+        "webhook",
+        "crm",
+        "zapier",
+        "make"
+      ],
       "deliverables": [
         "Process map, data schema, and failure-handling design (Stage 1)",
         "Automated workflow build (n8n, Node.js/Python script, or Make)",
@@ -958,7 +1140,14 @@
       "priceUsd": 229,
       "priceNote": "Starting price for 1 document type (up to 15 fields). OCR/LLM API usage separate.",
       "turnaround": "7 business days",
-      "keywords": ["document extraction", "invoice automation", "ocr", "pdf", "ai automation", "data entry"],
+      "keywords": [
+        "document extraction",
+        "invoice automation",
+        "ocr",
+        "pdf",
+        "ai automation",
+        "data entry"
+      ],
       "deliverables": [
         "Target field schema, numeric validation rules, and human-review workflow (Stage 1)",
         "Automated extraction pipeline from folder/email/upload into Google Sheets or DB",
@@ -992,7 +1181,14 @@
       "priceUsd": 299,
       "priceNote": "Starting price for up to 100 text/PDF documents. Hosting & LLM API usage separate.",
       "turnaround": "10 business days",
-      "keywords": ["rag", "knowledge base", "sop", "internal ai", "company chatbot", "ai assistant"],
+      "keywords": [
+        "rag",
+        "knowledge base",
+        "sop",
+        "internal ai",
+        "company chatbot",
+        "ai assistant"
+      ],
       "deliverables": [
         "Document indexing architecture, access boundaries, and citation format (Stage 1)",
         "Document ingestion & chunking pipeline (PDF/Markdown/Docs) with easy re-indexing",
@@ -1026,7 +1222,13 @@
       "priceUsd": 149,
       "priceNote": "Starting price for 2 lead sources into 1 CRM/Spreadsheet. External API fees separate.",
       "turnaround": "5 business days",
-      "keywords": ["lead enrichment", "crm sync", "sales automation", "lead scoring", "list building"],
+      "keywords": [
+        "lead enrichment",
+        "crm sync",
+        "sales automation",
+        "lead scoring",
+        "list building"
+      ],
       "deliverables": [
         "Lead scoring rubric, deduplication rules, and CRM field mapping (Stage 1)",
         "Automated capture from 2 sources (web form / Meta Lead Ads / WhatsApp)",
@@ -1059,7 +1261,13 @@
       "priceUsd": 199,
       "priceNote": "Starting price for 1 publishing channel (GitHub blog/CMS or social queue). LLM API separate.",
       "turnaround": "7 business days",
-      "keywords": ["content pipeline", "blog automation", "publishing", "ai content", "hitl"],
+      "keywords": [
+        "content pipeline",
+        "blog automation",
+        "publishing",
+        "ai content",
+        "hitl"
+      ],
       "deliverables": [
         "Pipeline workflow design, brand style rules, and automated QA validator (Stage 1)",
         "Evidence-grounded drafting pipeline citing official brand URLs/docs",
@@ -3639,6 +3847,567 @@
         "Test nodes connect within the private network",
         "The agreed access policy is enforced",
         "Installation and operations documentation are available"
+      ]
+    },
+    {
+      "sku": "BZ-093",
+      "slug": "rabbitmq-setup-integration",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "RabbitMQ setup & integration",
+      "summary": "Set up RabbitMQ for your application and workers: exchanges, queues, retries, dead-letter queues, and publish or consume integration.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 application, 1 vhost, and 1 queue flow. Multi-node HA clusters are scoped separately.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "RabbitMQ setup",
+        "message queue",
+        "background jobs",
+        "retry queue",
+        "dead-letter queue",
+        "worker integration"
+      ],
+      "deliverables": [
+        "Event, routing, and queue payload mapping (Stage 1)",
+        "RabbitMQ configuration: users, vhost, exchanges, queues, and durable messages",
+        "Publisher, consumer, or worker implementation with retries and dead-letter queue",
+        "Application integration, failure handling, documentation, and queue flow testing"
+      ],
+      "clientInputs": [
+        "List of async jobs or events to process",
+        "RabbitMQ server or service access and credentials",
+        "Application stack, sample payloads, and retry rules"
+      ],
+      "exclusions": [
+        "Server, hosting, or managed RabbitMQ costs",
+        "Multi-node high availability clusters without a separate SKU",
+        "Operations maintenance and on-call"
+      ],
+      "acceptanceCriteria": [
+        "Test message is received and processed by the consumer",
+        "Failed messages enter retry then dead-letter queue per the agreed rules",
+        "Configuration and flow documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-094",
+      "slug": "proxmox-vm-provisioning",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Proxmox VM provisioning automation",
+      "summary": "Automate Proxmox VM creation and management via API: template clone, cloud-init, IP discovery, guest agent checks, and capacity reporting.",
+      "priceUsd": 529,
+      "priceNote": "Starting price for 1 Proxmox node and 1 provisioning flow. Multi-node or cluster integration is scoped separately.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "VM provisioning",
+        "Proxmox API",
+        "VM automation",
+        "cloud-init",
+        "VM template",
+        "guest agent"
+      ],
+      "deliverables": [
+        "Template, network, storage, and access mapping (Stage 1)",
+        "Script or service to list, create, clone, and delete VMs through the API",
+        "Cloud-init configuration, guest agent checks, and IP discovery",
+        "Read-only capacity report, documentation, and VM provisioning test"
+      ],
+      "clientInputs": [
+        "Proxmox API URL and a token with limited permissions",
+        "VM template, storage, network bridge, and VM sizing",
+        "Naming examples, initial account, and VM access rules"
+      ],
+      "exclusions": [
+        "Proxmox server, license, network, or hardware costs",
+        "Building OS images or golden templates from scratch",
+        "Support for every Proxmox version or custom storage driver"
+      ],
+      "acceptanceCriteria": [
+        "Test VM is created or cloned through the API",
+        "Cloud-init and guest agent work and the VM IP is readable",
+        "Capacity report and provisioning documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-095",
+      "slug": "redis-cache-session-setup",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Redis cache & session setup",
+      "summary": "Add Redis for application caching, sessions, or rate limits with clear TTL, invalidation, and fallback configuration.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 application and 1 Redis instance. Clusters or multiple services are scoped separately.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "Redis setup",
+        "application cache",
+        "session store",
+        "rate limit",
+        "cache TTL",
+        "cache invalidation"
+      ],
+      "deliverables": [
+        "Cached data, TTL, and invalidation pattern mapping (Stage 1)",
+        "Redis configuration: access, memory, persistence, and health check",
+        "Cache or session integration with a database fallback",
+        "Cache hit and miss testing, monitoring, and documentation"
+      ],
+      "clientInputs": [
+        "Redis or server access for installation",
+        "Application endpoints or functions to speed up",
+        "Required TTL, invalidation, and session rules"
+      ],
+      "exclusions": [
+        "Managed Redis, server, or memory costs",
+        "Main database migration",
+        "Multi-node Redis cluster without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Cache or session works on the agreed test scenario",
+        "Database fallback works when cache is unavailable",
+        "Configuration and maintenance guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-096",
+      "slug": "scylladb-setup",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "ScyllaDB setup & data access",
+      "summary": "Set up ScyllaDB for high read or write workloads, including table modeling, application connection, and basic testing.",
+      "priceUsd": 449,
+      "priceNote": "Starting price for 1 development cluster with 1 node and 1 keyspace.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "ScyllaDB",
+        "distributed database",
+        "NoSQL",
+        "time series",
+        "table schema",
+        "application driver"
+      ],
+      "deliverables": [
+        "Use case, key query, and table model mapping (Stage 1)",
+        "ScyllaDB deployment and development storage configuration",
+        "Keyspace, table, and application access helper setup",
+        "Read-write tests, basic tuning guide, and operations notes"
+      ],
+      "clientInputs": [
+        "Server or container access for deployment",
+        "Sample data and primary query patterns",
+        "Application language or driver used"
+      ],
+      "exclusions": [
+        "Server, storage, or managed cluster costs",
+        "Multi-node or multi-region clusters without a separate SKU",
+        "Full migration from an existing database"
+      ],
+      "acceptanceCriteria": [
+        "Test cluster runs and the application can connect",
+        "Read-write operations work on the agreed tables",
+        "Installation and basic operations guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-097",
+      "slug": "app-monitoring-error-tracking",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Application monitoring & error tracking",
+      "summary": "Add error tracking, tracing, and profiling so application incidents surface earlier and root causes are faster to find.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 application and 1 environment. Paid monitoring services and on-call are separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "error tracking",
+        "application monitoring",
+        "distributed tracing",
+        "profiling",
+        "alerting",
+        "observability"
+      ],
+      "deliverables": [
+        "Service, key indicator, and alert policy mapping (Stage 1)",
+        "Error tracking, tracing, and basic profiling instrumentation",
+        "Error rate, latency, and resource usage dashboard",
+        "Notification test, triage guide, and data retention notes"
+      ],
+      "clientInputs": [
+        "Repository or deployment access for the application",
+        "List of services, endpoints, and alert recipients",
+        "Approved data policy and monitoring budget"
+      ],
+      "exclusions": [
+        "Monitoring platform subscription or log storage costs",
+        "24-hour on-call support",
+        "Security audit or fixing all application bugs"
+      ],
+      "acceptanceCriteria": [
+        "Test error is recorded and linked to a trace",
+        "Alert reaches the agreed channel",
+        "Dashboard and triage guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-098",
+      "slug": "load-balancer-high-availability",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Load balancer & high availability",
+      "summary": "Distribute traffic across multiple application instances with health checks, TLS, and basic failover testing.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 environment, 1 domain, and up to 3 backends. Multi-region configuration is separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "load balancer",
+        "high availability",
+        "reverse proxy",
+        "health check",
+        "failover",
+        "traffic distribution"
+      ],
+      "deliverables": [
+        "Backend, domain, TLS, and health check inventory (Stage 1)",
+        "Load balancer or reverse proxy configuration for multiple instances",
+        "Health checks, forwarded headers, TLS, and failover rules",
+        "Traffic distribution test, backend failure scenario, and recovery documentation"
+      ],
+      "clientInputs": [
+        "List of servers or instances and application endpoints",
+        "Domain, TLS certificates, and access policy",
+        "Sample health check endpoint and service ports"
+      ],
+      "exclusions": [
+        "Server, bandwidth, CDN, or managed load balancer costs",
+        "Application migration or backend code changes",
+        "Full multi-region or disaster recovery design"
+      ],
+      "acceptanceCriteria": [
+        "Test traffic is distributed to healthy backends",
+        "Health check and basic failover work",
+        "Topology and recovery documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-099",
+      "slug": "cloudflare-edge-api",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Edge API on Cloudflare Workers",
+      "summary": "Build lightweight API endpoints on Cloudflare Workers with validation, secure secrets, and deployment close to users.",
+      "priceUsd": 349,
+      "priceNote": "Starting price for 1 API, 1 environment, and up to 5 endpoints.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "Cloudflare Workers",
+        "edge API",
+        "serverless API",
+        "edge endpoint",
+        "serverless deploy",
+        "edge security"
+      ],
+      "deliverables": [
+        "Endpoint, runtime, and execution limit design (Stage 1)",
+        "Cloudflare Workers API implementation with validation and error handling",
+        "Environment, secret, domain, and basic observability setup",
+        "Endpoint testing, documentation, and deployment guide"
+      ],
+      "clientInputs": [
+        "Endpoint specification or flow to build",
+        "Cloudflare account and allowed domain",
+        "Data sources or APIs to call"
+      ],
+      "exclusions": [
+        "Cloudflare plan costs or usage beyond the plan",
+        "Full database or application migration to the edge",
+        "Domain and DNS management for many zones"
+      ],
+      "acceptanceCriteria": [
+        "Test endpoint returns responses that match the contract",
+        "Secrets and configuration are not exposed to clients",
+        "Deployment and endpoint documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-100",
+      "slug": "system-design-consulting",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "System design & architecture consulting",
+      "summary": "Review or design your system architecture: components, data, scale, security, cost, and risks, with recommendations your team can act on.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 system or product and 1 consulting cycle. Implementation is scoped as a separate SKU.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "system design",
+        "architecture consulting",
+        "architecture review",
+        "technical due diligence",
+        "scalability",
+        "microservices"
+      ],
+      "deliverables": [
+        "Requirements, constraints, and risk workshop (Stage 1)",
+        "Component, data flow, integration, and deployment design",
+        "Scale, security, reliability, and cost trade-off analysis",
+        "Implementation roadmap with priorities and assumptions"
+      ],
+      "clientInputs": [
+        "Business goals, users, and project constraints",
+        "Current system diagram or description",
+        "Relevant traffic, team, and cost estimates"
+      ],
+      "exclusions": [
+        "Code implementation or infrastructure provisioning",
+        "Penetration testing and formal security audit",
+        "Performance guarantee without benchmarks or testing"
+      ],
+      "acceptanceCriteria": [
+        "Architecture document and component diagram are delivered",
+        "Key trade-offs and risks are discussed with the team",
+        "Roadmap includes clear priorities and assumptions"
+      ]
+    },
+    {
+      "sku": "BZ-101",
+      "slug": "payment-gateway-integration",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Payment gateway & billing integration",
+      "summary": "Connect your application to a payment gateway: QRIS, virtual accounts, e-wallets, or cards through the provider channels, including callbacks and reconciliation.",
+      "priceUsd": 449,
+      "priceNote": "Starting price for 1 provider and 1 main payment flow. Multiple providers or recurring billing are scoped separately.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "payment gateway",
+        "payment integration",
+        "QRIS",
+        "virtual account",
+        "payment callback",
+        "transaction reconciliation"
+      ],
+      "deliverables": [
+        "Payment flow, methods, and status rules mapping (Stage 1)",
+        "Transaction creation, payment page, or payment link integration",
+        "Callback or webhook handling with verification and idempotency",
+        "Transaction status reconciliation, testing, and documentation"
+      ],
+      "clientInputs": [
+        "Sandbox and production credentials from the selected provider",
+        "Payment method list and fee or expiry rules",
+        "Order, invoice, and status tracking flow in the application"
+      ],
+      "exclusions": [
+        "Gateway fees, settlement, and transaction taxes",
+        "Full PCI certification compliance",
+        "Fund disputes or refunds outside the application flow"
+      ],
+      "acceptanceCriteria": [
+        "Test transaction succeeds through to its final status",
+        "Callback is verified and duplicate payments are handled",
+        "Status or reconciliation report and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-102",
+      "slug": "admin-panel-rbac",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Admin panel & role-based access",
+      "summary": "Build a clear admin panel and role or permission system so every user can only access the right menus and actions.",
+      "priceUsd": 349,
+      "priceNote": "Starting price for 1 admin area with up to 5 roles and 3 data modules.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "admin panel",
+        "role-based access control",
+        "RBAC",
+        "user permissions",
+        "role management",
+        "admin dashboard"
+      ],
+      "deliverables": [
+        "Role, permission, menu, and workflow mapping (Stage 1)",
+        "Admin panel implementation for 3 agreed data modules",
+        "User, role, and permission management",
+        "Access testing, documentation, and usage guide"
+      ],
+      "clientInputs": [
+        "User, role, and permission list",
+        "Modules or data to manage",
+        "Access to the existing application or database"
+      ],
+      "exclusions": [
+        "A complete business application beyond the admin panel",
+        "User or historical data migration",
+        "Enterprise single sign-on without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Each role can only access its permitted menus and actions",
+        "Create, update, and delete work on the test modules",
+        "Role documentation and admin guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-103",
+      "slug": "bulk-certificate-generator",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Bulk certificate generator",
+      "summary": "Generate consistent PDF certificates for hundreds of participants from one template and spreadsheet data, with numbering and tidy archives.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for 1 template and 1 data batch. Designing a new template from scratch is scoped separately.",
+      "turnaround": "3 business days",
+      "keywords": [
+        "certificate generator",
+        "bulk certificates",
+        "bulk certificate",
+        "PDF certificates",
+        "mail merge",
+        "document automation"
+      ],
+      "deliverables": [
+        "Certificate template, data fields, and numbering rules (Stage 1)",
+        "Participant data import from spreadsheet with name or number validation",
+        "Batch PDF generation with structured file names",
+        "Data checks, ZIP archive, and usage guide"
+      ],
+      "clientInputs": [
+        "Template design or logo, signature, and colors to use",
+        "Participant data in a spreadsheet with clear columns",
+        "Numbering rules and file name order"
+      ],
+      "exclusions": [
+        "Official certification or legal validity of certificate content",
+        "Public verification gallery or QR hosting",
+        "New template design from scratch"
+      ],
+      "acceptanceCriteria": [
+        "Number of PDFs matches the valid data count",
+        "Name, number, and date fields appear correctly on samples",
+        "ZIP archive and usage guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-104",
+      "slug": "kubernetes-training",
+      "category": "tech-training-workshops",
+      "featured": false,
+      "title": "Kubernetes & cloud native training",
+      "summary": "Train your team to operate Kubernetes from architecture and installation through workloads, volumes, services, ingress, Helm, and basic troubleshooting.",
+      "priceUsd": 199,
+      "priceNote": "Starting price per participant for 3 days per topic. In-house classes and cloud labs are scoped separately.",
+      "turnaround": "3 days per topic",
+      "keywords": [
+        "Kubernetes training",
+        "Kubernetes bootcamp",
+        "cloud native",
+        "Helm",
+        "container orchestration",
+        "DevOps training"
+      ],
+      "deliverables": [
+        "Level assessment and session plan (Stage 1)",
+        "Architecture, installation, API objects, workloads, volumes, services, ingress, and scheduling material",
+        "Hands-on cluster lab, Helm, and basic troubleshooting",
+        "Knowledge evaluation, materials, and next-step learning guide"
+      ],
+      "clientInputs": [
+        "Participant list and experience levels",
+        "Kubernetes lab environment or approval to use cloud",
+        "Topic priorities and case studies to discuss"
+      ],
+      "exclusions": [
+        "CKA, CKAD, or official exam fees",
+        "Cloud cluster and lab consumption costs",
+        "Certification pass guarantee"
+      ],
+      "acceptanceCriteria": [
+        "Participants complete the agreed lab",
+        "Materials and deployment examples are available",
+        "Evaluation and follow-up recommendations are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-105",
+      "slug": "modern-web-development-training",
+      "category": "tech-training-workshops",
+      "featured": false,
+      "title": "Modern web & backend training",
+      "summary": "Hands-on training for software teams: choose a topic from modern frontend, backend APIs, Laravel, Phoenix, Hono, through micro-frontend architecture.",
+      "priceUsd": 129,
+      "priceNote": "Starting price per participant for 2 days per topic. Topic and practice project are agreed before the session.",
+      "turnaround": "2 days per topic",
+      "keywords": [
+        "web training",
+        "backend training",
+        "developer mentoring",
+        "React",
+        "Laravel",
+        "FastAPI",
+        "Elixir Phoenix"
+      ],
+      "deliverables": [
+        "Topic, participant level, and practice project selection (Stage 1)",
+        "2-day training session per topic with materials and code examples",
+        "Exercise to build a feature or API relevant to the team",
+        "Code review, material summary, and next-step learning guidance"
+      ],
+      "clientInputs": [
+        "Participant list, levels, and current stack",
+        "Technical topic or problem the team wants to master",
+        "Code or projects permitted for practice"
+      ],
+      "exclusions": [
+        "Official vendor or framework certification",
+        "Third-party accounts, servers, or services",
+        "Production feature development beyond the training session"
+      ],
+      "acceptanceCriteria": [
+        "Practice project runs on the agreed scenario",
+        "Participants receive code review and material summary",
+        "Follow-up learning recommendations are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-106",
+      "slug": "technology-workshop",
+      "category": "tech-training-workshops",
+      "featured": false,
+      "title": "In-house technology workshop",
+      "summary": "Hands-on workshop for a team, community, or campus: one chosen engineering topic, concise materials, live exercises, and case discussion.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 three-hour session, 1 topic, and up to 20 participants. Accommodation and paid labs are separate.",
+      "turnaround": "1 three-hour session",
+      "keywords": [
+        "technology workshop",
+        "in-house workshop",
+        "technical workshop",
+        "engineering team training",
+        "developer workshop",
+        "community workshop"
+      ],
+      "deliverables": [
+        "Goal, participant, and topic mapping (Stage 1)",
+        "Presentation material and practical exercise sheet",
+        "Three-hour workshop facilitation including Q&A",
+        "Material summary and follow-up notes"
+      ],
+      "clientInputs": [
+        "Topic, session goals, and participant profiles",
+        "Problem examples or code permitted for discussion",
+        "Practice environment or required accounts"
+      ],
+      "exclusions": [
+        "Facilitator accommodation, meals, and travel",
+        "Official certification or academic credit",
+        "Production project development after the workshop"
+      ],
+      "acceptanceCriteria": [
+        "Material matches the agreed topic",
+        "Session runs on schedule",
+        "Participants receive material summary and follow-up notes"
       ]
     }
   ]

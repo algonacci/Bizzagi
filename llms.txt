@@ -1,6 +1,6 @@
 # Bizzagi
 
-> Bizzagi is a Service-as-a-Software platform based in Jakarta under PT Algonacci Sobat Nusantara (Algo Network). Instead of selling software tools clients must operate themselves, Bizzagi sells completed, verifiable deliverables through 92 standardized SKUs (BZ-001 to BZ-092) with explicit written scopes, transparent starting prices (IDR & USD), deterministic workflows, and human-in-the-loop (HITL) quality gates.
+> Bizzagi is a Service-as-a-Software platform based in Jakarta under PT Algonacci Sobat Nusantara (Algo Network). Instead of selling software tools clients must operate themselves, Bizzagi sells completed, verifiable deliverables through 106 standardized SKUs (BZ-001 to BZ-106) with explicit written scopes, transparent starting prices (IDR & USD), deterministic workflows, and human-in-the-loop (HITL) quality gates.
 
 ## Operating Model & Guardrails
 
@@ -15,15 +15,15 @@
 
 - [Beranda (ID)](https://bizzagi.com/)
 - [Home (EN)](https://bizzagi.com/en)
-- [Katalog 92 SKU Layanan & Harga Terbuka — IDR (ID)](https://bizzagi.com/services)
-- [All 92 Productized Service SKUs & Pricing — USD (EN)](https://bizzagi.com/en/services)
+- [Katalog 106 SKU Layanan & Harga Terbuka — IDR (ID)](https://bizzagi.com/services)
+- [All 106 Productized Service SKUs & Pricing — USD (EN)](https://bizzagi.com/en/services)
 - [Ketentuan Layanan & Batas Ruang Lingkup (ID)](https://bizzagi.com/terms)
 - [Service Terms & Scope Boundaries (EN)](https://bizzagi.com/en/terms)
 - [Portofolio / Portfolio](https://bizzagi.com/#portfolio)
 - [Kontak / Contact](https://bizzagi.com/#contact)
 - [Blog (ID)](https://bizzagi.com/blog)
 
-## Productized Service Catalog (92 SKUs — IDR & USD)
+## Productized Service Catalog (106 SKUs — IDR & USD)
 
 ### 01. Web & App Engineering
 - BZ-001 Landing page design service (`3 days`): [ID — Mulai Rp 750.000](https://bizzagi.com/services/one-page-landing-page) | [EN — From $49](https://bizzagi.com/en/services/one-page-landing-page)
@@ -47,6 +47,9 @@
 - BZ-086 Event & conference microsite (`7 days`): [ID: Mulai Rp 4.000.000](https://bizzagi.com/services/event-microsite) | [EN: From $259](https://bizzagi.com/en/services/event-microsite)
 - BZ-087 Mobile POS & thermal printer app (`15 days`): [ID: Mulai Rp 9.500.000](https://bizzagi.com/services/pos-mobile-thermal-printer) | [EN: From $599](https://bizzagi.com/en/services/pos-mobile-thermal-printer)
 - BZ-092 Secure mesh network across sites (`7 days`): [ID: Mulai Rp 4.500.000](https://bizzagi.com/services/secure-mesh-network) | [EN: From $299](https://bizzagi.com/en/services/secure-mesh-network)
+- BZ-101 Payment gateway & billing integration (`10 days`): [ID: Mulai Rp 7.500.000](https://bizzagi.com/services/payment-gateway-integration) | [EN: From $449](https://bizzagi.com/en/services/payment-gateway-integration)
+- BZ-102 Admin panel & role-based access (`7 days`): [ID: Mulai Rp 5.500.000](https://bizzagi.com/services/admin-panel-rbac) | [EN: From $349](https://bizzagi.com/en/services/admin-panel-rbac)
+- BZ-103 Bulk certificate generator (`3 days`): [ID: Mulai Rp 2.500.000](https://bizzagi.com/services/bulk-certificate-generator) | [EN: From $159](https://bizzagi.com/en/services/bulk-certificate-generator)
 
 ### 02. Growth & Digital Operations
 - BZ-007 Technical SEO + GEO audit & implementation (`4 days`): [ID — Mulai Rp 1.500.000](https://bizzagi.com/services/technical-seo-audit) | [EN — From $99](https://bizzagi.com/en/services/technical-seo-audit)
@@ -132,6 +135,21 @@
 - BZ-066 Private AI & data mentoring (`8 sessions`): [ID: Mulai Rp 1.000.000](https://bizzagi.com/services/private-ai-data-mentoring) | [EN: From $69](https://bizzagi.com/en/services/private-ai-data-mentoring)
 - BZ-067 AI webinar for teams (`1 session of 60-90 minutes`): [ID: Mulai Rp 2.000.000](https://bizzagi.com/services/ai-webinar) | [EN: From $129](https://bizzagi.com/en/services/ai-webinar)
 - BZ-068 AI consulting & PRD (`7 days`): [ID: Mulai Rp 5.000.000](https://bizzagi.com/services/ai-consulting-prd) | [EN: From $329](https://bizzagi.com/en/services/ai-consulting-prd)
+### 08. Infrastructure & DevOps
+- BZ-093 RabbitMQ setup & integration (`10 days`): [ID: Mulai Rp 6.500.000](https://bizzagi.com/services/rabbitmq-setup-integration) | [EN: From $399](https://bizzagi.com/en/services/rabbitmq-setup-integration)
+- BZ-094 Proxmox VM provisioning automation (`10 days`): [ID: Mulai Rp 8.500.000](https://bizzagi.com/services/proxmox-vm-provisioning) | [EN: From $529](https://bizzagi.com/en/services/proxmox-vm-provisioning)
+- BZ-095 Redis cache & session setup (`5 days`): [ID: Mulai Rp 3.500.000](https://bizzagi.com/services/redis-cache-session-setup) | [EN: From $229](https://bizzagi.com/en/services/redis-cache-session-setup)
+- BZ-096 ScyllaDB setup & data access (`10 days`): [ID: Mulai Rp 7.500.000](https://bizzagi.com/services/scylladb-setup) | [EN: From $449](https://bizzagi.com/en/services/scylladb-setup)
+- BZ-097 Application monitoring & error tracking (`7 days`): [ID: Mulai Rp 4.500.000](https://bizzagi.com/services/app-monitoring-error-tracking) | [EN: From $299](https://bizzagi.com/en/services/app-monitoring-error-tracking)
+- BZ-098 Load balancer & high availability (`7 days`): [ID: Mulai Rp 6.000.000](https://bizzagi.com/services/load-balancer-high-availability) | [EN: From $399](https://bizzagi.com/en/services/load-balancer-high-availability)
+- BZ-099 Edge API on Cloudflare Workers (`7 days`): [ID: Mulai Rp 5.500.000](https://bizzagi.com/services/cloudflare-edge-api) | [EN: From $349](https://bizzagi.com/en/services/cloudflare-edge-api)
+- BZ-100 System design & architecture consulting (`10 days`): [ID: Mulai Rp 6.500.000](https://bizzagi.com/services/system-design-consulting) | [EN: From $399](https://bizzagi.com/en/services/system-design-consulting)
+
+### 09. Tech Training & Workshops
+- BZ-104 Kubernetes & cloud native training (`3 days per topic`): [ID: Mulai Rp 3.000.000](https://bizzagi.com/services/kubernetes-training) | [EN: From $199](https://bizzagi.com/en/services/kubernetes-training)
+- BZ-105 Modern web & backend training (`2 days per topic`): [ID: Mulai Rp 2.000.000](https://bizzagi.com/services/modern-web-development-training) | [EN: From $129](https://bizzagi.com/en/services/modern-web-development-training)
+- BZ-106 In-house technology workshop (`1 three-hour session`): [ID: Mulai Rp 4.000.000](https://bizzagi.com/services/technology-workshop) | [EN: From $259](https://bizzagi.com/en/services/technology-workshop)
+
 
 ## Blog Articles (ID)
 
