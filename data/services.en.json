@@ -83,7 +83,7 @@
       "name": "Web & App Engineering",
       "shortName": "Web & App",
       "icon": "ri-code-s-slash-line",
-      "description": "Landing pages, company profile websites, web app MVPs, admin panels, payment integrations, certificate generators, through hosting setup and speed optimization."
+      "description": "Landing pages, company profiles, web app MVPs, localization, CMS/e-commerce, no-code apps, browser extensions, admin panels, payment integration, and certificate generators."
     },
     {
       "id": "growth-digital-ops",
@@ -91,7 +91,7 @@
       "name": "Growth & Digital Operations",
       "shortName": "Growth & Ops",
       "icon": "ri-line-chart-line",
-      "description": "Technical SEO & GEO, static SEO content packs, Meta Ads campaigns, monthly social content ops, email automation, UI/UX Figma kits, and Discord/Telegram bots."
+      "description": "Technical SEO, SEO/GEO articles, Meta ads, social media content operations, email automation, product reviews, pitch decks, UI/UX design, and community bots."
     },
     {
       "id": "marketplace-commerce",
@@ -107,7 +107,7 @@
       "name": "Security & Technical Audits",
       "shortName": "Security Audits",
       "icon": "ri-shield-check-line",
-      "description": "OWASP baseline web penetration testing, REST/GraphQL API security audits, repository code/dependency/secret scanning, and Linux & Cloudflare WAF hardening."
+      "description": "Basic penetration testing, API security audits, dependency and secret checks, server hardening, and IT compliance and governance readiness."
     },
     {
       "id": "ai-agents-automation",
@@ -115,7 +115,7 @@
       "name": "AI Agents & Business Automation",
       "shortName": "AI & Automation",
       "icon": "ri-robot-2-line",
-      "description": "AI customer support & sales agents, n8n/CRM business workflow automation, automated invoice/document extraction, internal RAG knowledge bases, and content pipelines."
+      "description": "Business workflow automation, AI customer support agents, industry chatbots, internal knowledge bases, document extraction, and CRM sync."
     },
     {
       "id": "data-ai-engineering",
@@ -139,7 +139,7 @@
       "name": "Infrastructure & DevOps",
       "shortName": "Infra & DevOps",
       "icon": "ri-server-line",
-      "description": "Proxmox VM automation, RabbitMQ, Redis cache, ScyllaDB, load balancing, monitoring, edge APIs, and system architecture consulting."
+      "description": "Proxmox VM automation, RabbitMQ, Redis, ScyllaDB, load balancing, monitoring, edge APIs, architecture consulting, and remote IT support."
     },
     {
       "id": "tech-training-workshops",
@@ -4408,6 +4408,446 @@
         "Material matches the agreed topic",
         "Session runs on schedule",
         "Participants receive material summary and follow-up notes"
+      ]
+    },
+    {
+      "sku": "BZ-107",
+      "slug": "website-localization",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Multilingual website localization",
+      "summary": "Add another language to a website: locale routing, translations, local formats, hreflang, and layout checks.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 website and 1 additional language. Further languages are priced per language.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "website localization",
+        "multilingual website",
+        "hreflang",
+        "i18n",
+        "website translation",
+        "locale"
+      ],
+      "deliverables": [
+        "Page, market, and translatable text mapping (Stage 1)",
+        "Locale routing, language switcher, and hreflang metadata",
+        "Translation application and local date, number, or currency formats",
+        "Multilingual layout checks, sitemap, and content update guide"
+      ],
+      "clientInputs": [
+        "Website, repository, or CMS access used by the project",
+        "Target languages and markets",
+        "Brand glossary and existing translated materials"
+      ],
+      "exclusions": [
+        "Certified human translation services unless agreed",
+        "New campaign content in additional languages",
+        "Plugin, translation service, or special domain costs"
+      ],
+      "acceptanceCriteria": [
+        "Test language version appears with correct routing and metadata",
+        "Number or date formats follow the agreed locale",
+        "Sitemap and multilingual content guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-108",
+      "slug": "product-review-critique",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Digital product review & critique",
+      "summary": "Get an honest, structured critique of your website, app, or product offer to uncover friction and improvement opportunities.",
+      "priceUsd": 99,
+      "priceNote": "Starting price for 1 product, 1 review session, and 1 report. Implementing fixes is scoped separately.",
+      "turnaround": "3 business days",
+      "keywords": [
+        "product review",
+        "product critique",
+        "UX review",
+        "product teardown",
+        "conversion audit",
+        "product feedback"
+      ],
+      "deliverables": [
+        "Context session on users, goals, and problems (Stage 1)",
+        "Review of the flow, messaging, interface, and key conversion points",
+        "Findings report with priorities and improvement examples",
+        "Review discussion session with the team"
+      ],
+      "clientInputs": [
+        "Website, app, prototype, or demo video link",
+        "Target users and primary business goals",
+        "Analytics or user complaints when available"
+      ],
+      "exclusions": [
+        "Implementing product fixes",
+        "Security audit or technical load testing",
+        "Sales increase guarantee"
+      ],
+      "acceptanceCriteria": [
+        "Report contains findings and evidence from the reviewed product",
+        "Improvement priorities are explained in the session",
+        "Follow-up summary is handed over"
+      ]
+    },
+    {
+      "sku": "BZ-109",
+      "slug": "pitch-deck-presentation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Pitch deck & presentation content",
+      "summary": "Build a clear pitch deck narrative and slides for investors, partners, clients, or competitions: story flow, evidence, visuals, and speaking notes.",
+      "priceUsd": 329,
+      "priceNote": "Starting price for 1 deck and 1 revision round. Paid market research or deep financial models are separate.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "pitch deck",
+        "investor presentation",
+        "slide deck",
+        "business storytelling",
+        "presentation design",
+        "investor pitch"
+      ],
+      "deliverables": [
+        "Presentation narrative, audience, and goals (Stage 1)",
+        "Slide structure and copy draft for each section",
+        "Consistent visual slide design and data editing",
+        "PDF or PPTX export and speaking notes"
+      ],
+      "clientInputs": [
+        "Business profile, problem, solution, and key numbers",
+        "Logo, fonts, or reference slides",
+        "Supporting data and team materials"
+      ],
+      "exclusions": [
+        "Paid market research and deep financial model creation",
+        "Valuation or funding decisions",
+        "Investor funding guarantee"
+      ],
+      "acceptanceCriteria": [
+        "Final deck follows the agreed structure",
+        "Data and assets look consistent and readable",
+        "Source or exported files are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-110",
+      "slug": "local-business-website",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Local business website & reservations",
+      "summary": "Ready-to-use website for local businesses such as clinics, restaurants, salons, or service providers: profile, services, catalog, location, and reservation form.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 home page and 5 content pages. Direct payment or booking systems are separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "local business website",
+        "clinic website",
+        "restaurant website",
+        "salon website",
+        "service business landing page",
+        "reservation form"
+      ],
+      "deliverables": [
+        "Page, service, and reservation flow structure (Stage 1)",
+        "Responsive website design and implementation",
+        "Profile, service or menu, gallery, location, and reservation form pages",
+        "Basic local SEO, testing, and content update guide"
+      ],
+      "clientInputs": [
+        "Business name, profile, services, prices, and operating hours",
+        "Logo, photos, and address or service area",
+        "Map link and reservation or contact channel"
+      ],
+      "exclusions": [
+        "Paid real-time queue or booking system",
+        "Domain, hosting, or reservation platform fees",
+        "Local advertising management"
+      ],
+      "acceptanceCriteria": [
+        "Priority pages contain the agreed information",
+        "Reservation form or link works in testing",
+        "Content and basic local SEO guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-111",
+      "slug": "industry-customer-service-chatbot",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Industry customer service chatbot",
+      "summary": "Deploy a chatbot that answers common industry questions about services, schedules, pricing, or ordering, with human handoff.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 chatbot, 1 channel, and 1 knowledge base. CRM or multi-channel integration is separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "industry chatbot",
+        "customer service chatbot",
+        "clinic chatbot",
+        "restaurant chatbot",
+        "FAQ chatbot",
+        "customer assistant"
+      ],
+      "deliverables": [
+        "Common questions, answer sources, and escalation rules map (Stage 1)",
+        "Conversation flow and answers tailored to the industry context",
+        "Chatbot integration to 1 agreed channel",
+        "Common question testing, documentation, and admin training"
+      ],
+      "clientInputs": [
+        "Current service list, hours, prices, and FAQ",
+        "Examples of real customer conversations",
+        "Channel or widget access for installation"
+      ],
+      "exclusions": [
+        "WhatsApp, hosting, and AI model API costs",
+        "Full CRM or end-to-end sales automation",
+        "Correct answers guarantee for information outside the knowledge base"
+      ],
+      "acceptanceCriteria": [
+        "Chatbot answers test questions from the knowledge base",
+        "Human handoff works per the agreed rules",
+        "Documentation and admin training are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-112",
+      "slug": "existing-app-feature-addon",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Feature add-on for an existing app",
+      "summary": "Add one new feature to a running web application: Excel/PDF export, notifications, comments, activity history, calendar, or access permissions.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 feature in 1 application. Cross-module changes or architecture rewrites are scoped separately.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "application feature add-on",
+        "feature add-on",
+        "feature development",
+        "existing app",
+        "module extension",
+        "feature integration"
+      ],
+      "deliverables": [
+        "Code analysis and feature specification (Stage 1)",
+        "Backend and interface implementation for the agreed feature",
+        "Feature testing, compatibility checks, and change review",
+        "Change documentation and deployment guide"
+      ],
+      "clientInputs": [
+        "Read access to the application repository or environment",
+        "Feature description, users, and behavior rules",
+        "Data, APIs, or services to connect"
+      ],
+      "exclusions": [
+        "More than one feature within one scope",
+        "Architecture rewrite or platform migration",
+        "Third-party service or API costs"
+      ],
+      "acceptanceCriteria": [
+        "Feature works on the agreed test scenario",
+        "Related existing features still work",
+        "Change documentation and deployment guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-113",
+      "slug": "cms-ecommerce-website",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "CMS website & e-commerce store",
+      "summary": "Build a site or online store on a CMS or e-commerce platform the team can manage: catalog, key pages, checkout, and admin training.",
+      "priceUsd": 529,
+      "priceNote": "Starting price for 1 website or store with 1 platform, theme, and up to 30 products. Large data migrations are separate.",
+      "turnaround": "14 business days",
+      "keywords": [
+        "CMS website",
+        "e-commerce store",
+        "WooCommerce",
+        "Shopify",
+        "online catalog",
+        "store admin training"
+      ],
+      "deliverables": [
+        "Platform, content structure, and catalog selection (Stage 1)",
+        "Platform installation or setup, theme, and key pages",
+        "Catalog, cart or checkout, basic shipping and payments",
+        "Transaction testing, admin training, and documentation"
+      ],
+      "clientInputs": [
+        "Domain or hosting access or platform account",
+        "Product list, prices, categories, and page content",
+        "Test payment or shipping credentials when relevant"
+      ],
+      "exclusions": [
+        "Platform, theme, plugin, domain, and payment gateway costs",
+        "Product photography or catalog copywriting",
+        "Custom ERP or warehouse integration"
+      ],
+      "acceptanceCriteria": [
+        "Pages and catalog display the test data correctly",
+        "Checkout or order flow works in testing",
+        "Admin training and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-114",
+      "slug": "no-code-low-code-app",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "No-code & low-code app",
+      "summary": "Build an internal business app with no-code or low-code tools: data tables, forms, dashboards, automation, and access roles the team can try right away.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 app flow with 1 workspace and up to 3 test users. Platform licenses are separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "no-code app",
+        "low-code",
+        "internal app",
+        "spreadsheet automation",
+        "no-code dashboard",
+        "business forms"
+      ],
+      "deliverables": [
+        "Workflow, data, roles, and tool mapping (Stage 1)",
+        "Table, form, and view or dashboard structure",
+        "Basic automation, access rules, and data import",
+        "Trial run, documentation, and admin training"
+      ],
+      "clientInputs": [
+        "Sample data and current work process",
+        "List of users or roles involved",
+        "Preferred no-code platform or existing account"
+      ],
+      "exclusions": [
+        "Paid platform license, automation credits, or hosting",
+        "Large custom code beyond platform limits",
+        "Integration with many external systems without a separate scope"
+      ],
+      "acceptanceCriteria": [
+        "Main flow works on the agreed test data",
+        "Users in the agreed roles can access the forms or views",
+        "Documentation and admin training are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-115",
+      "slug": "browser-extension-plugin",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Browser extension & desktop plugin",
+      "summary": "Build a browser extension, add-in, or work tool plugin that connects the apps your team already uses with internal services or APIs.",
+      "priceUsd": 349,
+      "priceNote": "Starting price for 1 extension or plugin in 1 browser or host app. Publishing to multiple stores is separate.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "browser extension",
+        "Chrome extension",
+        "desktop plugin",
+        "add-in",
+        "browser automation",
+        "workflow extension"
+      ],
+      "deliverables": [
+        "Platform, permissions, and user flow selection (Stage 1)",
+        "Extension or plugin implementation for the agreed flow",
+        "Integration with 1 API or target page, with validation and error handling",
+        "Install testing, documentation, and release package"
+      ],
+      "clientInputs": [
+        "Target browser or host application",
+        "User roles, access permissions, and requested interface",
+        "Sandbox credentials or API allowed for use"
+      ],
+      "exclusions": [
+        "Store publishing, platform review, or code signing fees",
+        "Support after third-party API changes without an agreement",
+        "Versions for every browser or operating system at once"
+      ],
+      "acceptanceCriteria": [
+        "Extension or plugin installs in the test environment",
+        "Main flow works on the agreed scenario",
+        "Release package and installation documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-116",
+      "slug": "remote-it-support",
+      "category": "infrastructure-devops",
+      "featured": false,
+      "title": "Monthly remote IT support",
+      "summary": "Keep your team's computers, accounts, email, and apps running through scheduled remote support for everyday operational issues.",
+      "priceUsd": 99,
+      "priceNote": "Starting price per month for up to 8 remote support hours and 20 users. On-site visits and projects are separate.",
+      "turnaround": "Monthly",
+      "keywords": [
+        "remote IT support",
+        "IT support",
+        "helpdesk",
+        "computer troubleshooting",
+        "email support",
+        "user support"
+      ],
+      "deliverables": [
+        "Approved device, account, and access inventory (Stage 1)",
+        "Remote help for email, accounts, software, and connectivity",
+        "Common issue guide and a short knowledge base",
+        "Monthly ticket report and improvement recommendations"
+      ],
+      "clientInputs": [
+        "User, device, and technical contact list",
+        "Approved remote access to relevant devices or accounts",
+        "Help request channel and priority hours"
+      ],
+      "exclusions": [
+        "On-site visits, hardware replacement, or license costs",
+        "24/7 production server support without a separate SLA",
+        "Internal application fixes that need development"
+      ],
+      "acceptanceCriteria": [
+        "Test requests are logged and handled through the agreed channel",
+        "Monthly ticket report is delivered",
+        "Common issue guide is available"
+      ]
+    },
+    {
+      "sku": "BZ-117",
+      "slug": "it-compliance-governance",
+      "category": "security-audits",
+      "featured": false,
+      "title": "IT compliance & governance readiness",
+      "summary": "Prepare policies, inventories, risk assessments, and evidence for IT compliance, data privacy, or partner audit requirements.",
+      "priceUsd": 629,
+      "priceNote": "Starting price for 1 compliance framework and 1 system scope. Official certification and legal counsel are separate.",
+      "turnaround": "14 business days",
+      "keywords": [
+        "IT compliance",
+        "IT governance",
+        "ISO 27001 readiness",
+        "personal data protection",
+        "gap assessment",
+        "information security policy"
+      ],
+      "deliverables": [
+        "Scope, framework, and stakeholder identification (Stage 1)",
+        "Asset and data inventory, risk matrix, and gap analysis",
+        "Core policy drafts such as access, backup, incident, and privacy",
+        "Remediation roadmap and evidence checklist for review"
+      ],
+      "clientInputs": [
+        "Existing policies, procedures, or audit results",
+        "List of relevant systems, data, locations, and third parties",
+        "Framework or requirements you want to pursue"
+      ],
+      "exclusions": [
+        "Official ISO, SOC 2 certification, or legal audit decisions",
+        "Legal or notary consulting",
+        "Technical control implementation and security testing"
+      ],
+      "acceptanceCriteria": [
+        "Gap analysis covers the agreed scope",
+        "Core policy drafts and risk matrix are handed over",
+        "Remediation roadmap and evidence checklist are actionable"
       ]
     }
   ]
