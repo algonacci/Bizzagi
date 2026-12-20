@@ -124,6 +124,14 @@
       "shortName": "Data & AI",
       "icon": "ri-database-2-line",
       "description": "Model prediksi keuangan, forecast time-series, computer vision, OCR, speech, recommendation, dan analitik data untuk keputusan bisnis."
+    },
+    {
+      "id": "ai-consulting-training",
+      "index": "07",
+      "name": "AI Consulting & Training",
+      "shortName": "AI Consulting",
+      "icon": "ri-lightbulb-line",
+      "description": "Konsultasi AI, penyusunan PRD, pelatihan korporat, mentoring privat, dan webinar untuk adopsi AI yang praktis."
     }
   ],
   "services": [
@@ -2392,6 +2400,766 @@
         "Alur utama modul berjalan dengan data uji yang disepakati",
         "Peran pengguna dan izin akses sudah sesuai",
         "Panduan pengguna dan catatan go-live tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-062",
+      "slug": "website-maintenance-retainer",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Maintenance web bulanan",
+      "summary": "Rawat website yang sudah berjalan dengan pembaruan rutin, monitoring, backup, dan perbaikan ringan agar tetap stabil.",
+      "priceIdr": 250000,
+      "priceNote": "Harga awal per bulan untuk 1 website. Perubahan fitur besar dihitung terpisah.",
+      "turnaround": "3 hari kerja",
+      "keywords": [
+        "maintenance website",
+        "perawatan web",
+        "support website",
+        "backup website",
+        "monitoring uptime",
+        "pemeliharaan web"
+      ],
+      "deliverables": [
+        "Rencana perawatan dan cakupan pekerjaan bulanan (Tahap 1)",
+        "Pembaruan keamanan, plugin, atau dependensi yang termasuk lingkup",
+        "Backup berkala dan pemeriksaan pemulihan dasar",
+        "Laporan pekerjaan bulanan dan perbaikan bug ringan"
+      ],
+      "clientInputs": [
+        "Akses frontend, backend, atau hosting yang diperlukan",
+        "Daftar perubahan konten kecil dan fitur yang diprioritaskan",
+        "Cakupan jam kerja dan batas intervensi yang disepakati"
+      ],
+      "exclusions": [
+        "Pengembangan fitur baru di luar perbaikan ringan",
+        "Biaya hosting, domain, atau layanan pihak ketiga",
+        "Perbaikan besar akibat perubahan platform atau serangan"
+      ],
+      "acceptanceCriteria": [
+        "Monitoring dan backup berjalan sesuai jadwal",
+        "Perbaikan ringan yang disepakati selesai dan tercatat",
+        "Laporan bulanan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-063",
+      "slug": "website-revamp",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Website revamp",
+      "summary": "Perbarui website lama tanpa harus membangun ulang semuanya: audit, perbaikan struktur dan konten, sampai peningkatan pengalaman pengunjung.",
+      "priceIdr": 15357000,
+      "priceNote": "Harga awal untuk 1 website dengan 1 paket halaman utama. Pembuatan ulang total dihitung terpisah.",
+      "turnaround": "30 hari kerja",
+      "keywords": [
+        "revamp website",
+        "redesign website",
+        "perbaikan website",
+        "audit seo",
+        "copywriting web",
+        "website analytics"
+      ],
+      "deliverables": [
+        "Audit kondisi website lama dan tujuan revamp (Tahap 1)",
+        "Perbaikan struktur, navigasi, konten, dan elemen visual utama",
+        "Optimasi on-page SEO dan pelacakan analitik",
+        "Pengujian sebelum rilis dan panduan pemeliharaan singkat"
+      ],
+      "clientInputs": [
+        "Akses ke website lama, hosting, dan akun analitik",
+        "Materi teks, foto, dan brand yang akan dipakai",
+        "Tujuan bisnis dan daftar halaman prioritas"
+      ],
+      "exclusions": [
+        "Clone atau migrasi data kustom tanpa SKU terpisah",
+        "Biaya lisensi, plugin, atau iklan",
+        "Pembuatan konten dari nol di luar cakupan"
+      ],
+      "acceptanceCriteria": [
+        "Halaman prioritas diperbarui sesuai ruang lingkup",
+        "Perbaikan SEO on-page dasar diterapkan",
+        "Website lulus pemeriksaan fungsi utama sebelum rilis"
+      ]
+    },
+    {
+      "sku": "BZ-064",
+      "slug": "network-support-access-point",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Dukungan jaringan & access point",
+      "summary": "Perbaiki koneksi internet dan pasang access point di lokasi bisnis: troubleshooting, konfigurasi, pengujian, dan serah terima.",
+      "priceIdr": 1500000,
+      "priceNote": "Harga awal untuk jasa 2 kunjungan on-site. Perangkat access point dibeli terpisah.",
+      "turnaround": "3 hari kerja",
+      "keywords": [
+        "perbaikan jaringan",
+        "instalasi wifi",
+        "access point",
+        "troubleshooting jaringan",
+        "on-site",
+        "konfigurasi router"
+      ],
+      "deliverables": [
+        "Pemeriksaan jaringan dan rencana kunjungan (Tahap 1)",
+        "Troubleshooting dan perbaikan koneksi di lokasi",
+        "Instalasi dan konfigurasi access point yang disepakati",
+        "Pengujian koneksi, dokumentasi, dan serah terima"
+      ],
+      "clientInputs": [
+        "Lokasi dan daftar area yang perlu jangkauan jaringan",
+        "Perangkat jaringan dan kredensial admin yang sudah ada",
+        "Contoh koneksi yang bermasalah atau keluhan pengguna"
+      ],
+      "exclusions": [
+        "Pembelian perangkat access point atau router",
+        "Kabelisasi infrastruktur atau renovasi ruang",
+        "Langganan internet dan layanan ISP"
+      ],
+      "acceptanceCriteria": [
+        "Koneksi dapat digunakan pada titik uji yang disepakati",
+        "Access point terkonfigurasi dan terdokumentasi",
+        "Klien menerima catatan serah terima"
+      ]
+    },
+    {
+      "sku": "BZ-065",
+      "slug": "corporate-ai-training",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "Pelatihan & mentoring AI korporat",
+      "summary": "Tingkatkan kemampuan tim dengan pelatihan AI in-house yang bisa disesuaikan per topik, level peserta, dan tujuan bisnis.",
+      "priceIdr": 2000000,
+      "priceNote": "Harga awal per peserta untuk 2 hari per topik. Paket in-house per sesi tersedia; pajak mengikuti kesepakatan.",
+      "turnaround": "2 hari per topik",
+      "keywords": [
+        "pelatihan AI",
+        "training AI",
+        "mentoring AI",
+        "in-house training",
+        "machine learning",
+        "AI untuk bisnis"
+      ],
+      "deliverables": [
+        "Rencana kurikulum, level peserta, dan topik (Tahap 1)",
+        "Sesi pelatihan atau mentoring sesuai jadwal",
+        "Materi slide, latihan praktis, dan proyek akhir",
+        "Evaluasi pemahaman peserta dan catatan lanjutan"
+      ],
+      "clientInputs": [
+        "Daftar peserta beserta level pengalaman",
+        "Topik atau masalah bisnis yang ingin dikuasai",
+        "Contoh data atau kasus yang boleh dipakai untuk latihan"
+      ],
+      "exclusions": [
+        "Sertifikasi resmi dari vendor AI",
+        "Biaya akomodasi, konsumsi, dan perjalanan peserta",
+        "Akun berbayar atau API AI milik peserta"
+      ],
+      "acceptanceCriteria": [
+        "Kurikulum dan jadwal disetujui sebelum sesi dimulai",
+        "Peserta menyelesaikan latihan atau proyek yang disepakati",
+        "Materi dan catatan evaluasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-066",
+      "slug": "private-ai-data-mentoring",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "Mentoring privat AI & data",
+      "summary": "Sesi mentoring satu lawan satu untuk membangun fondasi Python, analisis data, atau business intelligence dengan tempo belajar sendiri.",
+      "priceIdr": 1000000,
+      "priceNote": "Harga awal per peserta per topik untuk 8 pertemuan. Pajak mengikuti kesepakatan.",
+      "turnaround": "8 pertemuan",
+      "keywords": [
+        "mentoring privat",
+        "les python",
+        "mentoring data",
+        "business intelligence",
+        "belajar machine learning",
+        "private mentoring"
+      ],
+      "deliverables": [
+        "Diagnosis level dan rencana belajar (Tahap 1)",
+        "8 pertemuan privat per topik sesuai jadwal",
+        "Latihan praktis atau proyek akhir yang dievaluasi",
+        "Ringkasan materi dan arahan belajar selanjutnya"
+      ],
+      "clientInputs": [
+        "Tujuan belajar dan topik yang dipilih",
+        "Level pengalaman dan contoh pekerjaan atau data milik peserta",
+        "Jadwal pertemuan yang tersedia"
+      ],
+      "exclusions": [
+        "Manajemen proyek atau tim data skala besar",
+        "Biaya sertifikasi, perangkat, atau layanan berbayar",
+        "Jaminan pekerjaan setelah mentoring"
+      ],
+      "acceptanceCriteria": [
+        "Rencana belajar disepakati sebelum pertemuan pertama",
+        "Peserta menyelesaikan latihan atau proyek akhir",
+        "Ringkasan pembelajaran diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-067",
+      "slug": "ai-webinar",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "Webinar AI untuk perusahaan",
+      "summary": "Sesi webinar AI yang ringkas untuk tim: pilih satu topik, satu outline, dan bicarakan penerapannya pada pekerjaan nyata.",
+      "priceIdr": 2000000,
+      "priceNote": "Harga awal per 1 sesi 60 sampai 90 menit per 1 outline. PPN dan PPh mengikuti kesepakatan.",
+      "turnaround": "1 sesi 60-90 menit",
+      "keywords": [
+        "webinar AI",
+        "seminar AI",
+        "pelatihan online",
+        "AI untuk bisnis",
+        "AI untuk HR",
+        "AI untuk kreativitas"
+      ],
+      "deliverables": [
+        "Pemilihan topik, outline, dan profil peserta (Tahap 1)",
+        "Satu sesi webinar 60 sampai 90 menit termasuk tanya jawab",
+        "Slide materi dan contoh penerapan",
+        "Rekaman atau ringkasan bila disepakati"
+      ],
+      "clientInputs": [
+        "Topik atau outline yang diinginkan",
+        "Jumlah peserta dan latar belakangnya",
+        "Contoh kasus kerja yang ingin dibahas"
+      ],
+      "exclusions": [
+        "Pelatihan mendalam multi-hari",
+        "Biaya platform webinar berbayar",
+        "Sertifikasi profesional"
+      ],
+      "acceptanceCriteria": [
+        "Outline disetujui sebelum sesi",
+        "Webinar berlangsung sesuai jadwal",
+        "Materi diserahkan kepada klien"
+      ]
+    },
+    {
+      "sku": "BZ-068",
+      "slug": "ai-consulting-prd",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "Konsultasi AI & penyusunan PRD",
+      "summary": "Ubah kebutuhan bisnis yang belum jelas menjadi peta peluang AI, kategori solusi, dan PRD yang siap dieksekusi tim teknis.",
+      "priceIdr": 5000000,
+      "priceNote": "Harga awal untuk 1 sesi konsultasi 7 hari dan 1 PRD. Kajian implementasi skala enterprise dihitung terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "konsultasi AI",
+        "PRD",
+        "product requirements document",
+        "kajian implementasi AI",
+        "discovery AI",
+        "strategi AI"
+      ],
+      "deliverables": [
+        "Sesi discovery dan pemetaan masalah bisnis (Tahap 1)",
+        "Pemetaan peluang AI, risiko, dan kebutuhan data",
+        "Draft PRD berisi tujuan, alur pengguna, arsitektur, dan kebutuhan data",
+        "Rekomendasi langkah lanjut dan prioritas implementasi"
+      ],
+      "clientInputs": [
+        "Deskripsi proses bisnis dan masalah yang ingin diselesaikan",
+        "Contoh data, laporan, atau sistem yang sudah ada",
+        "Pemangku kepentingan yang tersedia untuk diskusi"
+      ],
+      "exclusions": [
+        "Pengembangan aplikasi produksi di luar konsultasi",
+        "Biaya riset pasar berbayar atau data pihak ketiga",
+        "Jaminan hasil AI atau keputusan investasi"
+      ],
+      "acceptanceCriteria": [
+        "Sesi konsultasi dan wawancara dilakukan",
+        "PRD diserahkan sesuai format yang disepakati",
+        "Rekomendasi prioritas dapat ditindaklanjuti tim klien"
+      ]
+    },
+    {
+      "sku": "BZ-069",
+      "slug": "enterprise-ai-product-build",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Pengembangan produk AI enterprise",
+      "summary": "Bangun modul atau produk AI untuk proses bisnis inti, dari discovery dan arsitektur sampai integrasi, deployment, dan dokumentasi.",
+      "priceIdr": 50000000,
+      "priceNote": "Harga awal untuk 1 modul AI di 1 lingkungan. Proyek multi-modul, migrasi data, dan dukungan jangka panjang dihitung terpisah.",
+      "turnaround": "30 hari kerja",
+      "keywords": [
+        "pengembangan produk AI",
+        "aplikasi AI enterprise",
+        "AI product",
+        "AI platform",
+        "integrasi AI",
+        "custom AI"
+      ],
+      "deliverables": [
+        "Discovery, arsitektur, dan ruang lingkup modul (Tahap 1)",
+        "Implementasi alur AI, backend, dan antarmuka pengguna",
+        "Integrasi data dan sistem internal yang disepakati",
+        "Pengujian, deployment, dokumentasi, dan pelatihan pengguna"
+      ],
+      "clientInputs": [
+        "Deskripsi proses bisnis dan sistem yang akan dihubungkan",
+        "Akses API atau data yang diizinkan untuk dipakai",
+        "Pemilik produk dan pengguna kunci untuk validasi"
+      ],
+      "exclusions": [
+        "Biaya server, penyimpanan, API model, atau layanan pihak ketiga",
+        "Mendukung semua divisi tanpa scope terpisah",
+        "Dukungan operasional rutin tanpa perjanjian terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Modul berjalan pada skenario uji yang disepakati",
+        "Integrasi dan izin akses berfungsi",
+        "Dokumentasi dan pelatihan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-070",
+      "slug": "ai-application-prototype",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Prototipe asisten & aplikasi AI",
+      "summary": "Bangun prototipe AI yang bisa dicoba cepat: asisten percakapan, perencana otomatis, atau alur AI lain untuk memvalidasi ide.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 alur AI dan 1 antarmuka. Integrasi produksi dan data skala besar dihitung terpisah.",
+      "turnaround": "21 hari kerja",
+      "keywords": [
+        "prototipe AI",
+        "asisten AI",
+        "aplikasi AI kustom",
+        "AI MVP",
+        "chatbot AI",
+        "proof of concept AI"
+      ],
+      "deliverables": [
+        "Ruang lingkup use case dan alur percakapan (Tahap 1)",
+        "Prototipe antarmuka dengan alur AI yang disepakati",
+        "Integrasi ke satu API atau sumber data yang tersedia",
+        "Pengujian skenario, demo, dan panduan pengembangan lanjutan"
+      ],
+      "clientInputs": [
+        "Use case dan pengguna yang akan mencoba prototipe",
+        "Data atau API sumber yang boleh diakses",
+        "Contoh masukan dan keluaran yang dianggap baik"
+      ],
+      "exclusions": [
+        "Jaminan akurasi AI di produksi",
+        "Biaya API model dan hosting",
+        "Aplikasi mobile atau desktop lengkap di luar prototipe"
+      ],
+      "acceptanceCriteria": [
+        "Demo prototipe berjalan pada skenario yang disepakati",
+        "Hasil dapat ditinjau klien",
+        "Kode prototipe dan catatan pengembangan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-071",
+      "slug": "ml-model-support-revision",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Support & revisi model ML",
+      "summary": "Dampingi model prediksi yang sudah berjalan: perbaiki perilaku, perbarui data atau fitur, dan tinjau perubahan sebelum dipakai lagi.",
+      "priceIdr": 11665000,
+      "priceNote": "Harga awal untuk 1 model dan 1 siklus revisi. Perubahan skala penuh dihitung sebagai SKU pengembangan terpisah.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "revisi model ML",
+        "maintenance model",
+        "support model",
+        "model drift",
+        "validasi model",
+        "perbaikan model prediksi"
+      ],
+      "deliverables": [
+        "Audit singkat model, data, dan keluhan yang ada (Tahap 1)",
+        "Revisi preprocessing, fitur, atau parameter model",
+        "Evaluasi sebelum dan sesudah perubahan",
+        "Catatan perubahan dan rekomendasi pemantauan"
+      ],
+      "clientInputs": [
+        "Kode, model, atau endpoint yang sudah berjalan",
+        "Data evaluasi dan deskripsi masalah yang muncul",
+        "Akses lingkungan untuk menguji perubahan"
+      ],
+      "exclusions": [
+        "Pengembangan model baru dari nol",
+        "Pengumpulan data primer atau pembelian data",
+        "Jaminan peningkatan akurasi di produksi"
+      ],
+      "acceptanceCriteria": [
+        "Perubahan direproduksi pada data uji",
+        "Laporan membandingkan metrik sebelum dan sesudah",
+        "Perubahan kode dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-072",
+      "slug": "model-stress-testing",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Stress testing model prediksi",
+      "summary": "Uji ketahanan model prediksi pada skenario berat: perubahan asumsi, kualitas data, dan kondisi ekstrem yang relevan.",
+      "priceIdr": 15000000,
+      "priceNote": "Harga awal untuk 1 model dan 1 set skenario stress test.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "stress testing",
+        "uji skenario",
+        "model prediksi",
+        "stres test model",
+        "analisis risiko",
+        "backtesting"
+      ],
+      "deliverables": [
+        "Definisi skenario dan variabel uji (Tahap 1)",
+        "Simulasi stress test menggunakan model yang tersedia",
+        "Analisis sensitivitas, batas model, dan hasil per skenario",
+        "Laporan ringkas dan sesi pembahasan temuan"
+      ],
+      "clientInputs": [
+        "Model atau pipeline yang akan diuji",
+        "Data masukan dan asumsi skenario",
+        "Rentang atau kondisi ekstrem yang ingin diuji"
+      ],
+      "exclusions": [
+        "Pengembangan atau retraining model dari nol",
+        "Data pasar berbayar atau data eksternal",
+        "Jaminan kelayakan kredit atau keputusan investasi"
+      ],
+      "acceptanceCriteria": [
+        "Skenario yang disepakati dijalankan",
+        "Laporan memuat hasil, asumsi, dan batas interpretasi",
+        "Kode atau workbook simulasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-073",
+      "slug": "prediction-api-alert",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "API prediksi & sistem alert",
+      "summary": "Sajikan hasil model prediksi lewat API yang dapat dipanggil aplikasi lain, lengkap dengan ambang batas dan notifikasi.",
+      "priceIdr": 6500000,
+      "priceNote": "Harga awal untuk 1 model atau sumber prediksi dan 1 kanal alert.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "API prediksi",
+        "prediction API",
+        "sistem alert",
+        "webhook",
+        "integrasi model",
+        "pemantauan prediksi"
+      ],
+      "deliverables": [
+        "Kontrak API, sumber prediksi, dan aturan alert (Tahap 1)",
+        "Implementasi endpoint prediksi dan validasi masukan",
+        "Aturan ambang batas dan pengiriman notifikasi ke kanal yang disepakati",
+        "Dokumentasi API, contoh pemanggilan, dan panduan pemantauan"
+      ],
+      "clientInputs": [
+        "Model atau hasil prediksi yang akan diekspos",
+        "Data masukan dan format keluaran yang dibutuhkan",
+        "Kanal alert dan aturan ambang batas"
+      ],
+      "exclusions": [
+        "Pengembangan model prediksi baru",
+        "Biaya hosting, gateway, atau layanan notifikasi",
+        "Integrasi ke banyak sistem dalam satu lingkup tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Endpoint mengembalikan prediksi untuk permintaan uji",
+        "Alert terkirim saat aturan uji terpenuhi",
+        "Dokumentasi API dan contoh kode diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-074",
+      "slug": "image-dataset-collection",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Pengumpulan & labeling dataset",
+      "summary": "Siapkan dataset gambar yang siap dilatih: pengumpulan sampel, panduan label, anotasi, dan pemeriksaan kualitas.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 skema label dan 1 sumber pengumpulan data. Jumlah sampel dan cakupan lokasi diatur dalam ruang lingkup.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "pengumpulan dataset",
+        "labeling gambar",
+        "anotasi data",
+        "dataset AI",
+        "computer vision",
+        "kualitas data"
+      ],
+      "deliverables": [
+        "Rencana pengumpulan, skema label, dan contoh label acuan (Tahap 1)",
+        "Pengumpulan atau validasi sampel data sesuai cakupan",
+        "Anotasi, augmentasi bila relevan, dan pemeriksaan konsistensi",
+        "Dataset akhir dengan catatan versi dan kualitas"
+      ],
+      "clientInputs": [
+        "Objek atau kondisi yang harus ada dalam dataset",
+        "Kriteria label dan contoh kasus batas",
+        "Izin pengambilan data dan akses lokasi bila diperlukan"
+      ],
+      "exclusions": [
+        "Data pribadi atau berhak cipta tanpa izin",
+        "Perjalanan dan akomodasi ke lokasi pengumpulan",
+        "Pelatihan model tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Dataset memenuhi skema label yang disepakati",
+        "Sampel pemeriksaan kualitas memenuhi ambang yang ditetapkan",
+        "Dataset dan dokumentasi versi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-075",
+      "slug": "prototype-testing-documentation",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Dokumentasi & uji prototipe",
+      "summary": "Ubah prototipe yang sudah ada menjadi bukti uji yang rapi: skenario pengujian, eksekusi, temuan, dan dokumen uji produk.",
+      "priceIdr": 6000000,
+      "priceNote": "Harga awal untuk 1 prototipe dan 1 paket dokumen uji.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "dokumen uji produk",
+        "pengujian prototipe",
+        "validasi prototipe",
+        "test plan",
+        "dokumentasi teknis",
+        "uji fungsi"
+      ],
+      "deliverables": [
+        "Rencana pengujian dan format dokumen uji (Tahap 1)",
+        "Eksekusi skenario uji fungsi pada prototipe",
+        "Catatan temuan, status lulus atau gagal, dan bukti uji",
+        "Dokumen uji produk final dan ringkasan hasil"
+      ],
+      "clientInputs": [
+        "Prototipe, sampel, atau akses ke alat yang akan diuji",
+        "Daftar fungsi wajib dan kriteria lulus",
+        "Format atau template dokumen yang dipakai"
+      ],
+      "exclusions": [
+        "Perakitan atau perbaikan hardware",
+        "Sertifikasi keselamatan, medis, atau regulasi resmi",
+        "Pengujian produksi massal"
+      ],
+      "acceptanceCriteria": [
+        "Skenario uji yang disepakati dijalankan",
+        "Temuan dan bukti tercatat",
+        "Dokumen uji diserahkan sesuai format"
+      ]
+    },
+    {
+      "sku": "BZ-076",
+      "slug": "sports-analytics-dashboard",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Analitik olahraga & dashboard",
+      "summary": "Ubah data pertandingan atau pemain menjadi analitik performa dan dashboard yang bisa dipakai untuk evaluasi keputusan taktis.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 dataset dan 1 dashboard inti.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "analitik olahraga",
+        "sports analytics",
+        "dashboard performa",
+        "data atlet",
+        "statistik pertandingan",
+        "analisis performa"
+      ],
+      "deliverables": [
+        "Definisi metrik, pengguna, dan sumber data (Tahap 1)",
+        "Pembersihan dan penggabungan data performa",
+        "Analisis statistik dan visualisasi performa",
+        "Dashboard atau laporan dengan panduan pembacaan"
+      ],
+      "clientInputs": [
+        "Data pertandingan, pemain, atau event yang boleh digunakan",
+        "Metrik performa yang ingin dihitung",
+        "Pertanyaan keputusan yang ingin dijawab"
+      ],
+      "exclusions": [
+        "Pengumpulan data langsung di lapangan",
+        "Video tracking otomatis di luar cakupan",
+        "Prediksi hasil pertandingan atau jaminan kemenangan"
+      ],
+      "acceptanceCriteria": [
+        "Metrik dihitung sesuai definisi yang disepakati",
+        "Dashboard dapat difilter pada data uji",
+        "Laporan dan definisi metrik diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-077",
+      "slug": "workforce-timekeeper-app",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Aplikasi time keeper & tenaga kerja",
+      "summary": "Bangun MVP aplikasi time keeper untuk mengelola pengguna, pekerja, jadwal, dan detail pekerjaan, di web maupun mobile.",
+      "priceIdr": 7000000,
+      "priceNote": "Harga awal untuk MVP satu alur dan 1 platform. Backend multi-peran dan integrasi lain dihitung terpisah.",
+      "turnaround": "30 hari kerja",
+      "keywords": [
+        "aplikasi time keeper",
+        "manajemen tenaga kerja",
+        "aplikasi absensi",
+        "penjadwalan kerja",
+        "workforce management",
+        "MVP aplikasi"
+      ],
+      "deliverables": [
+        "Pemetaan peran, alur kerja, dan ruang lingkup MVP (Tahap 1)",
+        "Implementasi manajemen pengguna, pekerja, dan detail pekerjaan",
+        "Tampilan web atau mobile untuk alur inti",
+        "Pengujian, source code, dan panduan instalasi"
+      ],
+      "clientInputs": [
+        "Struktur peran dan alur kerja yang diinginkan",
+        "Contoh data pekerja, jadwal, atau pekerjaan",
+        "Preferensi platform web atau mobile"
+      ],
+      "exclusions": [
+        "Aplikasi payroll atau slip gaji lengkap tanpa SKU terpisah",
+        "Biaya hosting, toko aplikasi, atau layanan pengiriman notifikasi",
+        "Integrasi mesin absensi fisik"
+      ],
+      "acceptanceCriteria": [
+        "Alur inti berjalan pada perangkat atau lingkungan uji",
+        "Peran dan hak akses dasar berfungsi",
+        "Build dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-078",
+      "slug": "electrical-wiring-schematic",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Skematik wiring & diagram listrik",
+      "summary": "Buat skematik wiring dan diagram kelistrikan yang rapi untuk prototipe, panel, atau dokumentasi produk.",
+      "priceIdr": 200000,
+      "priceNote": "Harga awal untuk 1 diagram dan 1 tingkat kompleksitas. Gambar teknik berlisensi terpisah.",
+      "turnaround": "2 hari kerja",
+      "keywords": [
+        "skematik wiring",
+        "diagram listrik",
+        "wiring diagram",
+        "engineering drawing",
+        "dokumentasi elektronik",
+        "prototipe"
+      ],
+      "deliverables": [
+        "Detail rangkaian, komponen, dan format diagram (Tahap 1)",
+        "Skematik wiring atau diagram kelistrikan",
+        "Pemeriksaan konsistensi label dan koneksi",
+        "File sumber atau PDF yang dapat dicetak"
+      ],
+      "clientInputs": [
+        "Daftar komponen, pinout, atau catatan rangkaian",
+        "Referensi diagram atau standar internal yang dipakai",
+        "Format file yang diinginkan"
+      ],
+      "exclusions": [
+        "Pengujian keselamatan listrik atau sertifikasi",
+        "Perancangan PCB dan layout produksi",
+        "Perakitan fisik perangkat"
+      ],
+      "acceptanceCriteria": [
+        "Diagram memuat komponen dan koneksi yang disepakati",
+        "Label dan file final dapat dibaca",
+        "File diagram diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-079",
+      "slug": "whatsapp-crm-implementation",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Implementasi WhatsApp CRM & AI",
+      "summary": "Implementasi CRM berbasis WhatsApp: shared inbox, database pelanggan, AI chatbot, knowledge base, dan RAG untuk tim penjualan atau layanan.",
+      "priceIdr": 7500000,
+      "priceNote": "Harga awal untuk 1 alur layanan, 1 nomor WhatsApp, dan 1 kelompok agen. Biaya Meta, hosting, dan API model AI terpisah.",
+      "turnaround": "20 hari kerja",
+      "keywords": [
+        "WhatsApp CRM",
+        "WhatsApp Business API",
+        "shared inbox",
+        "CRM",
+        "AI chatbot",
+        "RAG"
+      ],
+      "deliverables": [
+        "Peta alur layanan, peran, dan integrasi WhatsApp Business API (Tahap 1)",
+        "Shared inbox multi-agent, contact management, dan CRM pelanggan",
+        "AI chatbot, knowledge base, dan RAG untuk tanya jawab awal",
+        "Dashboard, deployment, dokumentasi, dan pelatihan pengguna"
+      ],
+      "clientInputs": [
+        "Akses WhatsApp Business API atau akun bisnis yang sesuai kebijakan",
+        "Daftar peran agen dan aturan eskalasi",
+        "Materi SOP atau FAQ untuk knowledge base"
+      ],
+      "exclusions": [
+        "Biaya Meta atau WhatsApp, hosting, dan API LLM",
+        "Integrasi ERP atau SAP dan omnichannel lain di luar scope",
+        "Jaminan AI menjawab benar untuk semua pertanyaan"
+      ],
+      "acceptanceCriteria": [
+        "Alur pesan masuk dapat ditangani lebih dari satu agen",
+        "AI chatbot menjawab pertanyaan uji dari knowledge base",
+        "Dokumentasi dan pelatihan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-080",
+      "slug": "api-ocr-ktp",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "API OCR KTP",
+      "summary": "Akses API OCR KTP untuk mengekstrak field identitas dari gambar JPEG, PNG, atau WebP ke JSON. Ditagihkan per request sukses.",
+      "priceIdr": 300,
+      "priceNote": "Harga per request sukses. Volume besar dan SLA dapat disepakati terpisah; PPN mengikuti ketentuan yang berlaku.",
+      "turnaround": "1 hari kerja",
+      "keywords": [
+        "API OCR KTP",
+        "OCR KTP",
+        "ekstraksi data KTP",
+        "API identitas",
+        "verifikasi dokumen",
+        "API OCR"
+      ],
+      "deliverables": [
+        "Akses API OCR KTP dengan API key dan dokumentasi endpoint",
+        "Output JSON field KTP: NIK, nama, alamat, dan field lain yang disepakati",
+        "Panduan format gambar, batas ukuran, dan penanganan error",
+        "Dukungan teknis dasar untuk integrasi endpoint"
+      ],
+      "clientInputs": [
+        "Perkiraan volume request sukses per bulan",
+        "Daftar field KTP yang dibutuhkan",
+        "Akun dan lingkungan uji untuk mengakses API"
+      ],
+      "exclusions": [
+        "Integrasi di sistem klien dan pengembangan aplikasi",
+        "SMS OTP dan layanan pihak ketiga lain",
+        "Penyimpanan gambar atau data KTP oleh penyedia"
+      ],
+      "acceptanceCriteria": [
+        "API dapat dipanggil dengan API key yang diberikan",
+        "Respons JSON memuat field KTP yang disepakati pada sampel uji",
+        "Dokumentasi endpoint dan kuota tersedia"
       ]
     }
   ]

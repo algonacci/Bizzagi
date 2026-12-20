@@ -125,7 +125,7 @@ const LOCALES = {
       footerChatWa: "Chat WhatsApp",
       catalogTitle: (count) => `Katalog ${count} Layanan & Harga Terbuka | Bizzagi`,
       catalogDesc: (count) =>
-        `Katalog ${count} SKU Service-as-a-Software Bizzagi dengan harga mulai IDR: Web & App, Technical SEO, Optimasi Shopee, Security Audit, AI Automation, dan Data & AI.`,
+        `Katalog ${count} SKU Bizzagi dengan harga mulai IDR: Web & App, SEO, Marketplace, Security, AI Automation, Data & AI, dan AI Consulting & Training.`,
       catalogItemListName: "Katalog Layanan Service-as-a-Software Bizzagi",
       heroEyebrow: "SERVICE-AS-A-SOFTWARE &middot; HARGA TERBUKA",
       heroH1: "Semua layanan Bizzagi, <em>dalam satu daftar harga.</em>",
@@ -254,7 +254,7 @@ const LOCALES = {
       footerChatWa: "Chat on WhatsApp",
       catalogTitle: (count) => `${count} Productized IT & AI Services (USD) | Bizzagi`,
       catalogDesc: (count) =>
-        `${count} fixed-scope Service-as-a-Software SKUs with transparent USD pricing: Web & App, Technical SEO, Marketplace Ops, Security Audits, AI Automation & Data & AI.`,
+        `${count} fixed-scope Service-as-a-Software SKUs with transparent USD pricing: Web & App, SEO, Marketplace, Security, AI, Data & AI, and AI Consulting & Training.`,
       catalogItemListName: "Bizzagi Service-as-a-Software Catalog",
       heroEyebrow: "SERVICE-AS-A-SOFTWARE &middot; TRANSPARENT PRICING",
       heroH1: "Every Bizzagi service, <em>in one price sheet.</em>",
