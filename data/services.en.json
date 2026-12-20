@@ -116,6 +116,14 @@
       "shortName": "AI & Automation",
       "icon": "ri-robot-2-line",
       "description": "AI customer support & sales agents, n8n/CRM business workflow automation, automated invoice/document extraction, internal RAG knowledge bases, and content pipelines."
+    },
+    {
+      "id": "data-ai-engineering",
+      "index": "06",
+      "name": "Data & AI Engineering",
+      "shortName": "Data & AI",
+      "icon": "ri-database-2-line",
+      "description": "Financial risk models, time-series forecasting, computer vision, OCR, speech analytics, recommendation systems, and data dashboards for business decisions."
     }
   ],
   "services": [
@@ -1064,6 +1072,1326 @@
         "At least 1 test draft passes all validators and opens cleanly as a Draft PR/CMS entry",
         "Pipeline halts safely into needs_review when validation fails",
         "Zero direct pushes to production branches without human approval"
+      ]
+    },
+    {
+      "sku": "BZ-029",
+      "slug": "financial-distress-recovery-model",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Financial distress & recovery model",
+      "summary": "Build classification models that flag corporate financial distress and recovery likelihood from financial statement data.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 dataset and 1 modeling scenario. Client supplies financial statement data.",
+      "turnaround": "14 business days",
+      "keywords": [
+        "financial distress",
+        "bankruptcy prediction",
+        "financial risk model",
+        "recovery",
+        "turnaround",
+        "financial machine learning"
+      ],
+      "deliverables": [
+        "Data audit and classification modeling blueprint (Stage 1)",
+        "Imputation, feature engineering, and labeling pipeline for Distress, Healthy, and Turnaround states",
+        "Tabular and sequence model benchmark, including RandomForest, XGBoost, and LSTM evaluation",
+        "Segment-level evaluation report, SHAP analysis, and a reproducible training pipeline"
+      ],
+      "clientInputs": [
+        "Historical financial statement data with variable definitions",
+        "Agreed distress label definition and observation window",
+        "Environments to run the Python pipeline"
+      ],
+      "exclusions": [
+        "Paid market data or financial statements that must be purchased separately",
+        "Guaranteed accuracy or investment returns",
+        "Automated credit or investment decisions"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline runs from raw data to evaluation metrics without undocumented manual steps",
+        "Report includes per-class metrics, interpretation limits, and key feature analysis",
+        "Code, configuration, and reproduction documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-030",
+      "slug": "financial-time-series-forecast",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Stock & financial time-series forecast",
+      "summary": "Build time-series forecasting models for stock or financial indicator data, with backtesting and error metrics.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 instrument or 1 financial data series. Not investment advice.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "stock forecast",
+        "time series prediction",
+        "financial forecasting",
+        "backtest",
+        "lstm",
+        "quantitative analysis"
+      ],
+      "deliverables": [
+        "Data framing, forecast target, and forecast horizon (Stage 1)",
+        "Statistical baseline models and machine learning models for time-series data",
+        "Backtest with error metrics, result charts, and usage limits",
+        "A notebook or pipeline clients can rerun with new data"
+      ],
+      "clientInputs": [
+        "Historical price or financial indicator data the client is allowed to use",
+        "Desired forecast horizon and data frequency",
+        "Python environment for training and evaluation"
+      ],
+      "exclusions": [
+        "Automated trading signals or order execution",
+        "Guaranteed investment returns",
+        "Paid market data beyond what the client provides"
+      ],
+      "acceptanceCriteria": [
+        "Backtest uses an explained time-based split and does not leak future data",
+        "Report shows error metrics and baseline comparison",
+        "Model and reproduction documentation can be run by the client"
+      ]
+    },
+    {
+      "sku": "BZ-031",
+      "slug": "financial-news-sentiment",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Financial news sentiment analysis",
+      "summary": "Collect financial news headlines, classify their sentiment, and summarize trends to support market monitoring.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 news source and 1 sentiment classification scenario.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "financial news sentiment",
+        "sentiment analysis",
+        "finbert",
+        "economic news",
+        "media monitoring"
+      ],
+      "deliverables": [
+        "Source, period, and sentiment label scheme definition (Stage 1)",
+        "Headline collection and text cleaning pipeline",
+        "Sentiment classification model and an evaluation report on held-out data",
+        "Daily or weekly sentiment trend summary in a spreadsheet or simple dashboard"
+      ],
+      "clientInputs": [
+        "News sources or monitoring keywords",
+        "Sample headlines or available labeled data",
+        "Data usage rules and source credentials if required"
+      ],
+      "exclusions": [
+        "Paid news data subscriptions",
+        "Claims of stock price prediction accuracy from sentiment",
+        "Automatic publishing to social media"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline collects and processes data from the agreed sources",
+        "Report includes classification metrics and common error examples",
+        "Summary output can be refreshed with new data"
+      ]
+    },
+    {
+      "sku": "BZ-032",
+      "slug": "custom-ml-model",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Custom machine learning model development",
+      "summary": "Build classification, regression, or risk prediction models from your tabular data, with evaluation you can reproduce.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 tabular dataset and 1 prediction target.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "machine learning",
+        "prediction model",
+        "classification",
+        "regression",
+        "tabular model",
+        "risk prediction"
+      ],
+      "deliverables": [
+        "Problem framing, target, and evaluation metrics (Stage 1)",
+        "Data exploration, feature engineering, and data cleaning",
+        "Training and comparison of several models with appropriate validation",
+        "Evaluation report, feature analysis, and ready-to-use model artifacts"
+      ],
+      "clientInputs": [
+        "Tabular dataset with column definitions",
+        "Prediction goal and agreed success metrics",
+        "Python environment or notebook access"
+      ],
+      "exclusions": [
+        "Primary data collection or dataset purchase",
+        "Accuracy guarantees beyond the test data",
+        "Large-scale production integration without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Training and evaluation pipeline can be rerun",
+        "Report includes metrics, baseline, and model usage limits",
+        "Model and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-033",
+      "slug": "time-series-forecast",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Business time-series forecasting",
+      "summary": "Forecast sales, demand, weather, water quality, or fare data with clear backtesting and error metrics.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 time series and 1 forecast horizon.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "forecast",
+        "time series forecasting",
+        "demand forecasting",
+        "trend analysis",
+        "backtest",
+        "business forecasting"
+      ],
+      "deliverables": [
+        "Target, horizon, and time-based data split definition (Stage 1)",
+        "Data cleaning, calendar and seasonality features, and baseline models",
+        "Model comparison and backtest with error metrics",
+        "Forecast report plus a refreshable dashboard or output file"
+      ],
+      "clientInputs": [
+        "Historical time-series data with time and target columns",
+        "Forecast horizon and refresh frequency",
+        "Knowledge of special events that should be recorded"
+      ],
+      "exclusions": [
+        "Accuracy guarantees for events with no historical precedent",
+        "Sensor data collection or third-party data subscriptions",
+        "Automatic production integration without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Backtest follows the correct time order",
+        "Report shows error metrics and baseline comparison",
+        "Pipeline can be refreshed with new data"
+      ]
+    },
+    {
+      "sku": "BZ-034",
+      "slug": "computer-vision-solution",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Custom computer vision solution",
+      "summary": "Detect, count, classify, or track objects in images and video with a model tuned to your data.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 object type and 1 image or video source.",
+      "turnaround": "14 business days",
+      "keywords": [
+        "computer vision",
+        "object detection",
+        "object counting",
+        "yolo",
+        "image classification",
+        "video analytics"
+      ],
+      "deliverables": [
+        "Dataset audit and class or object definition (Stage 1)",
+        "Data preparation, annotation or label validation, and model training",
+        "Model evaluation, inference examples, and error analysis",
+        "Inference scripts for images, local video, or RTSP streams with documentation"
+      ],
+      "clientInputs": [
+        "Image or video samples that represent field conditions",
+        "Definition of objects or classes to detect",
+        "Access to a GPU or CPU environment for training if needed"
+      ],
+      "exclusions": [
+        "Purchase of camera hardware or GPUs",
+        "Accuracy guarantees for conditions absent from training data",
+        "Production application integration without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Model is evaluated on a separate test set",
+        "Inference runs on the agreed image or video sample",
+        "Code, model weights, and usage guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-035",
+      "slug": "biometric-vision-system",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Face recognition, liveness, & monitoring",
+      "summary": "Implement computer vision for identity verification, attendance, liveness detection, and driver drowsiness monitoring.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 scenario and 1 device environment.",
+      "turnaround": "12 business days",
+      "keywords": [
+        "face recognition",
+        "face verification",
+        "liveness detection",
+        "face attendance",
+        "driver monitoring",
+        "drowsiness detection"
+      ],
+      "deliverables": [
+        "Verification flow and decision threshold design (Stage 1)",
+        "Face recognition, liveness, or drowsiness detection model or integration as scoped",
+        "Testing on video or image samples with an error-rate report",
+        "Integration guide for attendance, KYC, or a monitoring dashboard"
+      ],
+      "clientInputs": [
+        "Face or video samples with permission for data use",
+        "Usage scenario and acceptable risk thresholds",
+        "Camera device specifications and operating environment"
+      ],
+      "exclusions": [
+        "Camera hardware, servers, or biometric service subscriptions",
+        "Bias-free or spoof-proof guarantees for every condition",
+        "Automated legal or credit decisions"
+      ],
+      "acceptanceCriteria": [
+        "Model or integration is tested on a separate test set",
+        "Report explains thresholds, risks, and system limits",
+        "Integration documentation is provided"
+      ]
+    },
+    {
+      "sku": "BZ-036",
+      "slug": "ocr-document-extraction",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Document OCR & data extraction",
+      "summary": "Turn document images and PDFs into structured data: ID cards, tax IDs, plates, invoices, forms, or financial reports.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 document type and 1 output format.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "OCR",
+        "document extraction",
+        "data extraction",
+        "PDF to Excel",
+        "ID card OCR",
+        "document digitization"
+      ],
+      "deliverables": [
+        "Sample documents, field schema, and validation rules (Stage 1)",
+        "OCR, field extraction, and result cleaning pipeline",
+        "Automated validation, JSON or Excel output, and failed-document handling",
+        "Guide for running the pipeline and evaluating sample documents"
+      ],
+      "clientInputs": [
+        "Sample documents that may be processed without irrelevant personal data",
+        "Required fields and output format",
+        "Manual result examples for accuracy testing"
+      ],
+      "exclusions": [
+        "Documents that cannot be processed due to copyright or privacy",
+        "Perfect accuracy guarantees for every scan quality",
+        "Long-term storage of personal data without client approval"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline produces the agreed fields on the test sample",
+        "Validation results and failed documents are clearly logged",
+        "Code and usage documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-037",
+      "slug": "speech-text-analytics",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Transcription & conversation analytics",
+      "summary": "Turn audio recordings or calls into searchable transcripts, then surface summaries, keywords, and conversation trends.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 audio source and 1 primary language.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "speech to text",
+        "audio transcription",
+        "conversation analytics",
+        "speech analytics",
+        "meeting summary",
+        "audio processing"
+      ],
+      "deliverables": [
+        "Audio samples, language, and required analytics metrics (Stage 1)",
+        "Speech-to-text transcription and transcript cleaning pipeline",
+        "Summarization, keyword extraction, or conversation topic classification",
+        "A compact dashboard or report plus a usage guide"
+      ],
+      "clientInputs": [
+        "Audio recording samples with permission for use",
+        "Custom glossary or relevant topic list",
+        "Desired output format"
+      ],
+      "exclusions": [
+        "Recording without consent or that violates privacy",
+        "Transcription API subscriptions and audio storage costs",
+        "Perfect transcription guarantees for noisy audio"
+      ],
+      "acceptanceCriteria": [
+        "Transcript and summary are produced on the agreed test sample",
+        "Report explains quality metrics and error examples",
+        "Pipeline can run on new data"
+      ]
+    },
+    {
+      "sku": "BZ-038",
+      "slug": "recommendation-engine",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Product & content recommendation system",
+      "summary": "Design and build a recommendation system that shows more relevant products, content, or options to each user.",
+      "priceUsd": 349,
+      "priceNote": "Starting price for 1 interaction dataset and 1 recommendation scenario.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "recommendation system",
+        "recommendation engine",
+        "personalization",
+        "product recommendation",
+        "collaborative filtering",
+        "machine learning"
+      ],
+      "deliverables": [
+        "User, item, and relevance metric definition (Stage 1)",
+        "Interaction data preparation and recommendation approach selection",
+        "Recommendation model and offline evaluation",
+        "Example API integration or recommendation output file"
+      ],
+      "clientInputs": [
+        "User-item interaction data or product catalog",
+        "Business rules and restrictions on recommendable items",
+        "Target metrics such as clicks or conversion"
+      ],
+      "exclusions": [
+        "User data collected without a clear legal basis",
+        "Guaranteed conversion or sales uplift",
+        "Production app integration without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Model is evaluated on test data with agreed metrics",
+        "Sample recommendations can be inspected and explained",
+        "Code and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-039",
+      "slug": "analytics-dashboard",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Custom analytics dashboard",
+      "summary": "Combine data from spreadsheets, APIs, or databases into a dashboard that answers your key business questions.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 data source and 1 dashboard.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "analytics dashboard",
+        "data visualization",
+        "business intelligence",
+        "data reporting",
+        "data dashboard",
+        "business analytics"
+      ],
+      "deliverables": [
+        "Business questions, KPI, and data source definition (Stage 1)",
+        "Data cleaning and joining from available sources",
+        "Interactive dashboard or periodic report with filters and metrics",
+        "Data refresh guide and metric definition documentation"
+      ],
+      "clientInputs": [
+        "Raw data in machine-readable format",
+        "KPI definitions and calculation rules used by the team",
+        "Dashboard account access if direct integration is required"
+      ],
+      "exclusions": [
+        "Third-party dashboard license subscriptions",
+        "Large manual data cleaning beyond the provided data",
+        "Real-time integration with many systems without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Dashboard numbers reconcile with source data",
+        "Dashboard includes the agreed filters and metrics",
+        "Client team can refresh data using the guide"
+      ]
+    },
+    {
+      "sku": "BZ-040",
+      "slug": "data-labeling-augmentation",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Dataset labeling & augmentation",
+      "summary": "Prepare cleaner datasets for AI projects: annotation guidelines, labeling, augmentation, and quality checks.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for 1 data type and 1 label schema.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "data labeling",
+        "dataset annotation",
+        "data augmentation",
+        "AI dataset",
+        "data preparation",
+        "dataset quality"
+      ],
+      "deliverables": [
+        "Annotation guidelines and reference label examples (Stage 1)",
+        "Labeling or validation of data samples within the agreed scope",
+        "Relevant data augmentation and label consistency checks",
+        "Final dataset in a training-ready format with quality notes"
+      ],
+      "clientInputs": [
+        "Raw data that may be used for AI training",
+        "Clear class or label definitions",
+        "Label decision examples for borderline cases"
+      ],
+      "exclusions": [
+        "Personal or copyrighted data without permission",
+        "Label quality guarantees without manual review samples",
+        "Model training without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Label guidelines and examples are available",
+        "Quality review samples show the agreed consistency",
+        "Final dataset and version notes are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-041",
+      "slug": "route-optimization",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Delivery route optimization",
+      "summary": "Find more efficient route plans for deliveries, field visits, or location-based services under real operational constraints.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 location set and 1 vehicle type.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "route optimization",
+        "vehicle routing",
+        "logistics",
+        "delivery",
+        "travel efficiency",
+        "operations research"
+      ],
+      "deliverables": [
+        "Location list, vehicles, and operational constraints (Stage 1)",
+        "Routing model or solver with capacity, time windows, or priorities",
+        "Result simulation and comparison against the current routes",
+        "Route report and a script that can run on new data"
+      ],
+      "clientInputs": [
+        "Destination addresses or coordinates and the starting point",
+        "Vehicle count, capacity, and time limits",
+        "Priority rules or route restrictions"
+      ],
+      "exclusions": [
+        "Driver mobile app and real-time tracking",
+        "Paid map data or navigation APIs",
+        "Guaranteed cost savings in a specific percentage"
+      ],
+      "acceptanceCriteria": [
+        "Generated routes satisfy the agreed constraints",
+        "Report compares distance, time, or cost against the baseline",
+        "Optimization script can be rerun"
+      ]
+    },
+    {
+      "sku": "BZ-042",
+      "slug": "rag-evaluation-audit",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "RAG quality audit & evaluation",
+      "summary": "Measure whether your RAG assistant answers accurately: build a test set, metrics, failure analysis, and a fix priority list.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 RAG assistant and 1 test question set.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "RAG evaluation",
+        "RAG audit",
+        "AI accuracy",
+        "hallucination",
+        "retrieval",
+        "AI answer quality"
+      ],
+      "deliverables": [
+        "Test questions, reference answers, and grading criteria (Stage 1)",
+        "Document relevance and answer faithfulness evaluation",
+        "Retrieval, answer, and citation failure analysis",
+        "Findings report with prioritized improvements"
+      ],
+      "clientInputs": [
+        "Access to the RAG assistant and its knowledge base",
+        "Real user question samples",
+        "Access to permitted evaluation logs or transcripts"
+      ],
+      "exclusions": [
+        "Rebuilding the RAG assistant from scratch",
+        "Guaranteeing that all answers are hallucination-free",
+        "Storing sensitive data outside the client environment"
+      ],
+      "acceptanceCriteria": [
+        "Evaluation set covers normal and difficult cases",
+        "Report contains metrics, failure examples, and recommendations",
+        "No production changes without client approval"
+      ]
+    },
+    {
+      "sku": "BZ-043",
+      "slug": "llm-fine-tuning-local",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "LLM fine-tuning & local deployment",
+      "summary": "Tune a small language model to your data and style, then run it locally or on infrastructure you control.",
+      "priceUsd": 449,
+      "priceNote": "Starting price for 1 base model and 1 fine-tuning dataset. GPU or API costs are separate.",
+      "turnaround": "14 business days",
+      "keywords": [
+        "LLM fine-tuning",
+        "local language model",
+        "on-premise LLM",
+        "LoRA",
+        "AI deployment",
+        "private AI model"
+      ],
+      "deliverables": [
+        "Base model selection, data format, and evaluation plan (Stage 1)",
+        "Instruction dataset preparation and fine-tuning process",
+        "Quality evaluation before and after fine-tuning",
+        "Local inference guide and model artifact handover"
+      ],
+      "clientInputs": [
+        "Sample dataset that may be used for training",
+        "Model goals, tone, and answer boundaries",
+        "Available GPU or server hardware"
+      ],
+      "exclusions": [
+        "GPU rental and API subscription costs",
+        "Training data that violates copyright or privacy",
+        "Guaranteeing a hallucination-free model"
+      ],
+      "acceptanceCriteria": [
+        "Dataset and fine-tuning configuration are documented",
+        "Evaluation compares before and after results",
+        "Model can be run following the guide"
+      ]
+    },
+    {
+      "sku": "BZ-044",
+      "slug": "mcp-server-development",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Custom MCP server & tool integration",
+      "summary": "Connect AI agents to your data and work tools through a secure, documented custom MCP server.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 MCP server and 1 primary integration.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "MCP server",
+        "AI agent integration",
+        "tool calling",
+        "AI automation",
+        "MCP server development",
+        "AI connector"
+      ],
+      "deliverables": [
+        "Tool list, data sources, and access permissions (Stage 1)",
+        "MCP server implementation and connectors to the selected services",
+        "Function testing, error handling, and access restrictions",
+        "Installation, configuration, and call example documentation"
+      ],
+      "clientInputs": [
+        "API documentation or access to the services to connect",
+        "Permission rules and data that agents may access",
+        "An environment to test the server"
+      ],
+      "exclusions": [
+        "Third-party API subscriptions and model usage costs",
+        "Unauthorized access to systems without owner permission",
+        "Long-term maintenance without a separate agreement"
+      ],
+      "acceptanceCriteria": [
+        "Agreed tools can be called from an MCP client",
+        "Errors and access limits are handled clearly",
+        "Code, example configuration, and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-045",
+      "slug": "research-literature-assistant",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Research & literature search assistant",
+      "summary": "Build a research workflow that searches academic sources, summarizes findings, and stores traceable references.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 topic area and 1 search workflow.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "research assistant",
+        "literature search",
+        "systematic review",
+        "academic references",
+        "AI research",
+        "citation management"
+      ],
+      "deliverables": [
+        "Topic, source, and reference format definition (Stage 1)",
+        "Search integration with sources such as Crossref, arXiv, or permitted repositories",
+        "Finding summaries and reference metadata extraction",
+        "Citation export flow and verification guide"
+      ],
+      "clientInputs": [
+        "Research topic and initial keywords",
+        "Literature sources the client may access",
+        "Citation format and writing style"
+      ],
+      "exclusions": [
+        "Paid database access without a client subscription",
+        "Full academic paper writing or publication guarantees",
+        "Claiming citations that cannot be verified"
+      ],
+      "acceptanceCriteria": [
+        "References store checkable links, metadata, and sources",
+        "Summaries use only documents that were actually found",
+        "Export flow runs on a sample topic"
+      ]
+    },
+    {
+      "sku": "BZ-046",
+      "slug": "text-to-sql-assistant",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Text-to-SQL assistant for internal data",
+      "summary": "Build a data Q&A assistant that turns questions into SQL queries with access boundaries and safe testing.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 database and 1 user group.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "text to SQL",
+        "data assistant",
+        "natural language to SQL",
+        "chat with database",
+        "data analytics",
+        "AI query"
+      ],
+      "deliverables": [
+        "Data schema, sample questions, and access rules (Stage 1)",
+        "Question-to-SQL flow with validation",
+        "Query testing on sample data and handling of ambiguous questions",
+        "Usage guide and data access security boundaries"
+      ],
+      "clientInputs": [
+        "Read access to the database or a copy of the schema and sample data",
+        "Common user questions",
+        "Rules on which data each role may see"
+      ],
+      "exclusions": [
+        "Write access or production data changes without approval",
+        "Guaranteeing every question is translated perfectly",
+        "Database infrastructure and AI model costs"
+      ],
+      "acceptanceCriteria": [
+        "Generated queries execute in read-only mode on test data",
+        "Ambiguous questions are handled with clarification or refusal",
+        "Access documentation and usage examples are available"
+      ]
+    },
+    {
+      "sku": "BZ-047",
+      "slug": "ai-agent-runtime",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI agent runtime & tool orchestration",
+      "summary": "Set up an AI agent runtime that can call tools, run multi-step tasks, log activity, and pause for human approval.",
+      "priceUsd": 349,
+      "priceNote": "Starting price for 1 agent and 1 task flow. Model and server costs are separate.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "AI agent",
+        "agent runtime",
+        "tool orchestration",
+        "tool calling",
+        "AI workflow",
+        "autonomous agent"
+      ],
+      "deliverables": [
+        "Task map, tools, and human approval points (Stage 1)",
+        "Agent runtime implementation and agreed tool integrations",
+        "Activity logging, error handling, and resource limits",
+        "Operations guide and how to pause or change the flow"
+      ],
+      "clientInputs": [
+        "Tasks and tools the agent may use",
+        "Access and human approval policy",
+        "Access to services or APIs to connect"
+      ],
+      "exclusions": [
+        "AI model usage and hosting costs",
+        "High-risk automated actions without human approval",
+        "Monthly operations maintenance without a separate agreement"
+      ],
+      "acceptanceCriteria": [
+        "Task flow runs on the agreed test scenario",
+        "Every tool call is logged and traceable",
+        "Human approval gates work before risky actions"
+      ]
+    },
+    {
+      "sku": "BZ-048",
+      "slug": "ai-content-automation",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI content automation: quizzes & summaries",
+      "summary": "Automate repetitive content work with LLMs: generate quizzes, summarize text, write captions, and translate your material.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for 1 output type and 1 content format.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "content automation",
+        "quiz generator",
+        "auto summarization",
+        "AI captions",
+        "AI translation",
+        "LLM content"
+      ],
+      "deliverables": [
+        "Content types, input and output formats, and style guide (Stage 1)",
+        "Content generation prompt or flow with format validation",
+        "Output examples and testing on client material",
+        "Usage guide and how to review results before publishing"
+      ],
+      "clientInputs": [
+        "Source material such as modules, articles, or transcripts",
+        "Tone of voice and required terminology",
+        "Examples of acceptable outputs"
+      ],
+      "exclusions": [
+        "Language model API costs",
+        "Automatic publishing without human review",
+        "Guaranteeing fact-error-free content without verification"
+      ],
+      "acceptanceCriteria": [
+        "Output follows the format for the agreed content type",
+        "Test results use client material and can be reviewed",
+        "Usage guide and verification limits are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-049",
+      "slug": "ai-telemarketing",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI telemarketing & automated calls",
+      "summary": "Automate telemarketing or reminder calls with customizable voice messages and call result logging.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 call scenario and 1 voice provider. Call costs are separate.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "AI telemarketing",
+        "automated calls",
+        "voice automation",
+        "reminder calls",
+        "twilio",
+        "call automation"
+      ],
+      "deliverables": [
+        "Call scenario, contact list, and approved message (Stage 1)",
+        "Automated call flow with a custom voice message",
+        "Call status logging and failed-number handling",
+        "Campaign operation guide and contact compliance limits"
+      ],
+      "clientInputs": [
+        "Contact list with a lawful basis for being called",
+        "Script or voice message to use",
+        "Telephony provider or Twilio account if available"
+      ],
+      "exclusions": [
+        "Call charges, phone numbers, and voice provider fees",
+        "Calling numbers without consent",
+        "Guaranteed sales from calls"
+      ],
+      "acceptanceCriteria": [
+        "Test calls run with the approved message",
+        "Call status is recorded in a log",
+        "Flow stops for numbers that opt out or fail"
+      ]
+    },
+    {
+      "sku": "BZ-050",
+      "slug": "llm-audit-memo",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "LLM-assisted draft audit memo",
+      "summary": "Produce an initial draft analysis or audit planning memo from uploaded financial statements, with human review before use.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 report format and 1 upload flow. Not a replacement for a certified auditor.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "audit memo",
+        "financial statement analysis",
+        "financial LLM",
+        "draft audit",
+        "audit assistant",
+        "AI accounting"
+      ],
+      "deliverables": [
+        "Memo format, section list, and tone guide (Stage 1)",
+        "Document upload flow and financial statement text extraction",
+        "Prompt template and draft memo generation with flags for sections to verify",
+        "Source verification guide and sensitive document handling"
+      ],
+      "clientInputs": [
+        "Sample financial statements that may be processed",
+        "Audit memo format or template used by the team",
+        "Required standards or terminology"
+      ],
+      "exclusions": [
+        "Official audit opinions or signatures from certified auditors",
+        "Guaranteeing error-free accounting interpretation",
+        "LLM API and document storage costs"
+      ],
+      "acceptanceCriteria": [
+        "Draft memo includes agreed sections and flags claims that need verification",
+        "Sample documents are processed without altering the originals",
+        "Human verification guide is provided"
+      ]
+    },
+    {
+      "sku": "BZ-051",
+      "slug": "ai-observability-tracing",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI tracing & observability integration",
+      "summary": "Add tracing to your AI or LLM application so latency, cost, errors, and answer quality can be monitored.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 application and 1 environment.",
+      "turnaround": "6 business days",
+      "keywords": [
+        "AI observability",
+        "LLM tracing",
+        "AI monitoring",
+        "OpenTelemetry",
+        "model latency",
+        "LLM cost"
+      ],
+      "deliverables": [
+        "AI application flow map and metrics to monitor (Stage 1)",
+        "Instrumentation of LLM and tool calls with traceable spans",
+        "Dashboard or report for latency, errors, cost, and volume",
+        "Installation guide for development and production environments"
+      ],
+      "clientInputs": [
+        "Access to the AI application code or repository",
+        "Integration points and environments to monitor",
+        "Desired metrics and monitoring goals"
+      ],
+      "exclusions": [
+        "Paid observability platform subscriptions",
+        "Trace data storage costs beyond scope",
+        "Model or prompt optimization without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Trace is recorded for an end-to-end test request",
+        "Dashboard shows the agreed metrics",
+        "Integration documentation is available"
+      ]
+    },
+    {
+      "sku": "BZ-052",
+      "slug": "ai-coding-agent-setup",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI coding agent setup & customization",
+      "summary": "Set up an AI coding agent for your team: installation, repository rules, allowed tools, review workflow, and user onboarding.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 repository and 1 agent.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "AI coding agent",
+        "coding assistant",
+        "AI setup",
+        "development automation",
+        "terminal agent",
+        "AI onboarding"
+      ],
+      "deliverables": [
+        "Needs mapping, selected agent, and permission boundaries (Stage 1)",
+        "Installation and configuration on the repository or work machine",
+        "Project rules, tools, and code change approval flow",
+        "Onboarding guide and safe example tasks"
+      ],
+      "clientInputs": [
+        "Access to the repository or work machine",
+        "Permission rules, secrets, and code change policy",
+        "Development tasks the team wants assistance with"
+      ],
+      "exclusions": [
+        "AI model subscriptions or client-owned API keys",
+        "Giving the agent access to secrets without a secure mechanism",
+        "Code quality guarantees without human review"
+      ],
+      "acceptanceCriteria": [
+        "Agent can run example tasks within the permission boundaries",
+        "Approval flow and change log work",
+        "Team receives a usage guide"
+      ]
+    },
+    {
+      "sku": "BZ-053",
+      "slug": "data-ingestion-monitoring",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Scraping, ingestion, & data monitoring",
+      "summary": "Collect data from websites, APIs, news, and social media on a schedule, clean it, and deliver analysis-ready output.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 data source and 1 collection schedule.",
+      "turnaround": "6 business days",
+      "keywords": [
+        "web scraping",
+        "data ingestion",
+        "news monitoring",
+        "social media monitoring",
+        "data pipeline",
+        "data collection"
+      ],
+      "deliverables": [
+        "Source list, fields, and collection schedule (Stage 1)",
+        "Data collector that respects source terms and handles failures",
+        "Cleaning, deduplication, and storage to Excel or a database",
+        "Operations guide and collection failure monitoring"
+      ],
+      "clientInputs": [
+        "URLs, APIs, or keywords to monitor",
+        "Required data fields and output format",
+        "API credentials that may be used if needed"
+      ],
+      "exclusions": [
+        "Purchasing third-party data or API subscriptions",
+        "Collecting data that violates terms of service or privacy",
+        "Advanced analytics and dashboards without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Collection runs for the agreed sources and schedule",
+        "Data is stored in a readable, refreshable format",
+        "Failures are logged and actionable"
+      ]
+    },
+    {
+      "sku": "BZ-054",
+      "slug": "excel-pdf-report-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Excel & PDF report automation",
+      "summary": "Automate formatted Excel and PDF report generation from existing data or templates, ready to send or archive.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for 1 report type and 1 template.",
+      "turnaround": "4 business days",
+      "keywords": [
+        "report automation",
+        "Excel generation",
+        "PDF generation",
+        "automated reports",
+        "document templates",
+        "reporting workflow"
+      ],
+      "deliverables": [
+        "Input data structure and desired report format (Stage 1)",
+        "XLSX or PDF generator script from data or templates",
+        "Number and output file format validation",
+        "Guide for running and scheduling the report"
+      ],
+      "clientInputs": [
+        "Sample input data and existing report examples",
+        "Company template or formatting rules",
+        "Recipient list or output storage location"
+      ],
+      "exclusions": [
+        "PDF service or cloud storage subscriptions",
+        "Design template changes beyond scope",
+        "Client infrastructure scheduling without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Test report contains numbers and formatting that match the template",
+        "Script runs from new input data without manual edits",
+        "Usage guide is available"
+      ]
+    },
+    {
+      "sku": "BZ-055",
+      "slug": "api-integration-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "API, payment, & device integration",
+      "summary": "Connect applications, payments, authentication, and devices such as thermal printers through reliable, logged integrations.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 integration and 1 data direction.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "API integration",
+        "data automation",
+        "webhook",
+        "payment gateway",
+        "API authentication",
+        "thermal printer"
+      ],
+      "deliverables": [
+        "Data flow, services, and integration permission map (Stage 1)",
+        "Implementation of the agreed connector, webhook, or automation flow",
+        "Payment, authentication or RBAC, or Bluetooth thermal printer connector when in scope",
+        "Error handling, retries, activity logs, and configuration documentation"
+      ],
+      "clientInputs": [
+        "Access to source and target services or their API docs",
+        "Permission rules and data exchange format",
+        "Test account or sandbox for testing"
+      ],
+      "exclusions": [
+        "API subscription or payment gateway fees",
+        "Integrations with systems without owner permission",
+        "Monthly operations maintenance without a separate agreement"
+      ],
+      "acceptanceCriteria": [
+        "Test data moves from source to destination in the correct format",
+        "Errors are logged and handled per the test scenario",
+        "Configuration documentation is available"
+      ]
+    },
+    {
+      "sku": "BZ-056",
+      "slug": "load-testing-qa-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Load testing & QA automation",
+      "summary": "Test application readiness with load scenarios and automated tests for critical flows, including findings and execution evidence.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 application and 1 test scenario.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "load testing",
+        "stress testing",
+        "automation testing",
+        "QA automation",
+        "k6",
+        "playwright",
+        "application testing"
+      ],
+      "deliverables": [
+        "Flow scope and load scenarios to test (Stage 1)",
+        "Automated test scripts or load test scenarios that can be rerun",
+        "Test execution, result evidence, and error or bottleneck report",
+        "Guide to running tests in a CI environment"
+      ],
+      "clientInputs": [
+        "Access to the test environment and test account credentials",
+        "List of critical user flows to test",
+        "Accepted performance targets or load limits"
+      ],
+      "exclusions": [
+        "Security penetration testing (see security audit SKUs)",
+        "Application bug fixes outside the test scenarios",
+        "Server or paid load testing service costs"
+      ],
+      "acceptanceCriteria": [
+        "Test scenarios run against the agreed test environment",
+        "Report includes results, errors, and execution evidence",
+        "Scripts can be rerun by the client team"
+      ]
+    },
+    {
+      "sku": "BZ-057",
+      "slug": "mobile-app-development",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Android & iOS mobile app development",
+      "summary": "Build mobile apps with Flutter or native Android, including API integration, notifications, and on-device machine learning features.",
+      "priceUsd": 499,
+      "priceNote": "Starting price for 1 app flow and 1 platform. Backend is separate.",
+      "turnaround": "15 business days",
+      "keywords": [
+        "mobile app",
+        "flutter",
+        "android",
+        "iOS",
+        "on-device machine learning",
+        "app development"
+      ],
+      "deliverables": [
+        "Feature outline, user flows, and technical specification (Stage 1)",
+        "Flutter or native Android app for the agreed flow",
+        "API, authentication, notification, or on-device model integration when required",
+        "Test-ready build, source code, and installation guide"
+      ],
+      "clientInputs": [
+        "Design or visual references and prioritized feature list",
+        "API and data access the app will use",
+        "Client app store accounts for distribution"
+      ],
+      "exclusions": [
+        "Apple Developer or Google Play account fees",
+        "Custom backend and admin dashboard without a separate SKU",
+        "App store publishing without client approval"
+      ],
+      "acceptanceCriteria": [
+        "Agreed flow works on a test device",
+        "Build can be installed following the guide",
+        "Code and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-058",
+      "slug": "desktop-backend-rust-go",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Rust/Go desktop & backend applications",
+      "summary": "Build native desktop apps or high-performance API services with Go and Rust, from CLI tools to production services.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 app or 1 API service with 1 core flow.",
+      "turnaround": "12 business days",
+      "keywords": [
+        "backend API",
+        "desktop application",
+        "golang",
+        "rust",
+        "CLI",
+        "backend service"
+      ],
+      "deliverables": [
+        "Feature specification, architecture, and API contract (Stage 1)",
+        "Desktop, CLI, or API service implementation in Go or Rust",
+        "Testing, logging, and basic error handling",
+        "Build, source code, and deployment or distribution guide"
+      ],
+      "clientInputs": [
+        "Feature requirements and systems to connect",
+        "Sample data or existing API contracts",
+        "Build environment and target operating systems"
+      ],
+      "exclusions": [
+        "Third-party licenses or hosting costs",
+        "Complex UI design without a separate UI/UX SKU",
+        "Long-term maintenance without an agreement"
+      ],
+      "acceptanceCriteria": [
+        "Agreed features work on the test scenario",
+        "Build can be run following the guide",
+        "Code, documentation, and example configuration are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-059",
+      "slug": "realtime-chat-sync",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Realtime chat, WebSocket, & sync server",
+      "summary": "Build a realtime chat backend, WebSocket notifications, or a data sync service on a server you can host yourself.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 realtime service and 1 environment.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "realtime chat",
+        "websocket",
+        "data synchronization",
+        "chat backend",
+        "realtime notifications",
+        "self-hosted sync"
+      ],
+      "deliverables": [
+        "Connection, message, and data sync flow (Stage 1)",
+        "Realtime server, WebSocket, or sync relay implementation",
+        "Connection, reconnect, and message consistency testing",
+        "Deployment guide and client configuration"
+      ],
+      "clientInputs": [
+        "User scenarios and data structures to synchronize",
+        "Required chat or event channel specification",
+        "Hosting environment or cloud account for deployment"
+      ],
+      "exclusions": [
+        "Hosting, database, or push notification service costs",
+        "Full client app without a separate mobile or web SKU",
+        "Monthly server maintenance without an agreement"
+      ],
+      "acceptanceCriteria": [
+        "Messages or events are sent and received in the test scenario",
+        "Connection recovers after a drop and duplicates are handled",
+        "Deployment documentation is available"
+      ]
+    },
+    {
+      "sku": "BZ-060",
+      "slug": "web3-iot-integration",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Web3 & IoT integration",
+      "summary": "Connect sensor devices or smart contracts to your application for data logging, verification, or transaction automation.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 contract or 1 device type. Network and hardware costs are separate.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "smart contract",
+        "web3",
+        "IoT",
+        "ESP32",
+        "sensor",
+        "device integration"
+      ],
+      "deliverables": [
+        "Device data flow or smart contract design (Stage 1)",
+        "Smart contract or firmware and sensor integration as agreed",
+        "Testing on a test network or sample device",
+        "Deployment, monitoring, and access security guide"
+      ],
+      "clientInputs": [
+        "Device specification or desired contract logic",
+        "Test network access or blockchain provider account",
+        "Relevant sensor data and validation rules"
+      ],
+      "exclusions": [
+        "Hardware, network, or transaction gas costs",
+        "Smart contract security audit (see security audit SKUs)",
+        "Asset value or investment return guarantees"
+      ],
+      "acceptanceCriteria": [
+        "Device or contract runs in the test environment",
+        "Data or transactions are recorded as scoped",
+        "Code and deployment guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-061",
+      "slug": "erp-crm-module-implementation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "ERP & CRM module implementation",
+      "summary": "Implement and configure the relevant ERP, CRM, or HRIS modules for your operations, from process mapping to user enablement.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 module and 1 environment. License or subscription is separate.",
+      "turnaround": "14 business days",
+      "keywords": [
+        "ERP implementation",
+        "CRM implementation",
+        "HRIS",
+        "operational digitization",
+        "module implementation",
+        "business automation"
+      ],
+      "deliverables": [
+        "Business process mapping and selected Omniflow module (Stage 1)",
+        "Module configuration, initial data structure, and user roles",
+        "Sample data migration and core flow testing",
+        "User training and go-live summary"
+      ],
+      "clientInputs": [
+        "Business processes and involved users",
+        "Initial data to migrate",
+        "Agreed access to the Omniflow environment"
+      ],
+      "exclusions": [
+        "Omniflow module license or subscription fees",
+        "New core feature development beyond configuration",
+        "Daily operations support without a separate agreement"
+      ],
+      "acceptanceCriteria": [
+        "Core module flow works with the agreed test data",
+        "User roles and access permissions are set",
+        "User guide and go-live notes are available"
       ]
     }
   ]

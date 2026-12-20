@@ -116,6 +116,14 @@
       "shortName": "AI & Automation",
       "icon": "ri-robot-2-line",
       "description": "Workflow automasi bisnis, agen AI untuk customer support dan knowledge base internal, ekstraksi dokumen otomatis, hingga sinkronisasi CRM."
+    },
+    {
+      "id": "data-ai-engineering",
+      "index": "06",
+      "name": "Data & AI Engineering",
+      "shortName": "Data & AI",
+      "icon": "ri-database-2-line",
+      "description": "Model prediksi keuangan, forecast time-series, computer vision, OCR, speech, recommendation, dan analitik data untuk keputusan bisnis."
     }
   ],
   "services": [
@@ -1064,6 +1072,1326 @@
         "Minimal 1 draf uji berhasil melalui validasi hingga muncul sebagai Draft PR/CMS",
         "Pipeline berhenti aman (status needs_review) bila validasi gagal",
         "Tidak ada push langsung ke branch produksi tanpa review"
+      ]
+    },
+    {
+      "sku": "BZ-029",
+      "slug": "financial-distress-recovery-model",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Model financial distress & pemulihan",
+      "summary": "Bangun model klasifikasi untuk mendeteksi kondisi financial distress dan peluang pemulihan perusahaan dari data laporan keuangan.",
+      "priceIdr": 6500000,
+      "priceNote": "Harga awal untuk 1 dataset dan 1 skenario model. Data laporan keuangan disediakan klien.",
+      "turnaround": "14 hari kerja",
+      "keywords": [
+        "financial distress",
+        "prediksi kebangkrutan",
+        "model risiko keuangan",
+        "recovery",
+        "turnaround",
+        "machine learning keuangan"
+      ],
+      "deliverables": [
+        "Audit data dan kerangka model klasifikasi kondisi perusahaan (Tahap 1)",
+        "Pipeline imputasi, feature engineering, dan pelabelan kondisi Distress, Healthy, dan Turnaround",
+        "Benchmark model tabular dan sekuensial, termasuk evaluasi RandomForest, XGBoost, dan LSTM",
+        "Laporan evaluasi per segmen, analisis SHAP, dan kode pipeline yang dapat dijalankan ulang"
+      ],
+      "clientInputs": [
+        "Data laporan keuangan historis perusahaan beserta definisi variabel",
+        "Definisi label distress dan periode observasi yang disepakati",
+        "Lingkungan untuk menjalankan pipeline Python"
+      ],
+      "exclusions": [
+        "Data pasar berbayar atau laporan keuangan yang harus dibeli terpisah",
+        "Jaminan akurasi atau jaminan hasil investasi",
+        "Putusan kredit atau keputusan investasi otomatis"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline berjalan dari data mentah hingga metrik evaluasi tanpa langkah manual yang tidak terdokumentasi",
+        "Laporan memuat metrik per kelas, batas interpretasi, dan analisis fitur utama",
+        "Kode, konfigurasi, dan dokumentasi reproduksi diserahkan kepada klien"
+      ]
+    },
+    {
+      "sku": "BZ-030",
+      "slug": "financial-time-series-forecast",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Forecast time-series saham & keuangan",
+      "summary": "Susun model peramalan deret waktu untuk data saham atau indikator keuangan, lengkap dengan backtest dan metrik error.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 instrumen atau 1 seri data keuangan. Bukan nasihat investasi.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "forecast saham",
+        "prediksi time series",
+        "peramalan keuangan",
+        "backtest",
+        "lstm",
+        "analisis kuantitatif"
+      ],
+      "deliverables": [
+        "Kerangka data, target forecast, dan horizon peramalan (Tahap 1)",
+        "Model baseline statistik serta model machine learning untuk data deret waktu",
+        "Backtest dengan metrik error, grafik hasil, dan catatan batas penggunaan",
+        "Notebook atau pipeline yang dapat dijalankan ulang dengan data baru"
+      ],
+      "clientInputs": [
+        "Data historis harga atau indikator keuangan yang boleh digunakan",
+        "Horizon peramalan dan frekuensi data yang diinginkan",
+        "Lingkungan Python untuk pelatihan dan evaluasi"
+      ],
+      "exclusions": [
+        "Sinyal trading otomatis atau eksekusi order",
+        "Jaminan keuntungan investasi",
+        "Data pasar berbayar di luar yang disediakan klien"
+      ],
+      "acceptanceCriteria": [
+        "Backtest memakai pemisahan data waktu yang dijelaskan dan tidak membocorkan data masa depan",
+        "Laporan menampilkan metrik error dan perbandingan baseline",
+        "Model dan dokumentasi reproduksi dapat dijalankan klien"
+      ]
+    },
+    {
+      "sku": "BZ-031",
+      "slug": "financial-news-sentiment",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Analisis sentimen berita keuangan",
+      "summary": "Kumpulkan headline berita keuangan, klasifikasikan sentimennya, dan sajikan ringkasan tren untuk membantu pemantauan pasar.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 sumber berita dan 1 skenario klasifikasi sentimen.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "sentimen berita keuangan",
+        "analisis sentimen",
+        "finbert",
+        "berita ekonomi",
+        "pemantauan media"
+      ],
+      "deliverables": [
+        "Definisi sumber, periode, dan skema label sentimen (Tahap 1)",
+        "Pipeline pengumpulan headline dan pembersihan teks",
+        "Model klasifikasi sentimen dan laporan evaluasi pada data uji",
+        "Ringkasan tren sentimen harian atau mingguan dalam spreadsheet atau dashboard sederhana"
+      ],
+      "clientInputs": [
+        "Daftar sumber berita atau kata kunci pemantauan",
+        "Contoh headline atau data berlabel yang tersedia",
+        "Aturan penggunaan data dan kredensial sumber bila diperlukan"
+      ],
+      "exclusions": [
+        "Langganan data berita berbayar",
+        "Klaim akurasi prediksi harga saham dari sentimen",
+        "Publikasi otomatis ke media sosial"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline mengambil dan mengolah data sesuai sumber yang disepakati",
+        "Laporan memuat metrik klasifikasi dan contoh kesalahan utama",
+        "Hasil ringkasan dapat diperbarui dengan data baru"
+      ]
+    },
+    {
+      "sku": "BZ-032",
+      "slug": "custom-ml-model",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Pengembangan model machine learning kustom",
+      "summary": "Bangun model klasifikasi, regresi, atau prediksi risiko dari data tabular Anda, dengan evaluasi yang dapat diuji ulang.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 dataset tabular dan 1 target prediksi.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "machine learning",
+        "model prediksi",
+        "klasifikasi",
+        "regresi",
+        "model tabular",
+        "prediksi risiko"
+      ],
+      "deliverables": [
+        "Rumusan masalah, target, dan metrik evaluasi (Tahap 1)",
+        "Eksplorasi data, feature engineering, dan pembersihan data",
+        "Pelatihan dan perbandingan beberapa model dengan validasi yang sesuai",
+        "Laporan evaluasi, analisis fitur, dan artefak model siap dipakai"
+      ],
+      "clientInputs": [
+        "Dataset tabular beserta definisi kolom",
+        "Tujuan prediksi dan metrik keberhasilan yang disepakati",
+        "Lingkungan Python atau akses notebook"
+      ],
+      "exclusions": [
+        "Pengumpulan data primer atau pembelian dataset",
+        "Jaminan akurasi di luar data uji",
+        "Integrasi produksi skala besar tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline pelatihan dan evaluasi dapat dijalankan ulang",
+        "Laporan memuat metrik, baseline, dan batas penggunaan model",
+        "Model dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-033",
+      "slug": "time-series-forecast",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Forecast time-series untuk bisnis",
+      "summary": "Peramalan data deret waktu untuk penjualan, permintaan, cuaca, kualitas air, atau harga tiket dengan backtest yang jelas.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 seri waktu dan 1 horizon forecast.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "forecast",
+        "peramalan time series",
+        "prediksi permintaan",
+        "analisis tren",
+        "backtest",
+        "forecasting bisnis"
+      ],
+      "deliverables": [
+        "Definisi target, horizon, dan pembagian data waktu (Tahap 1)",
+        "Pembersihan data, fitur kalender dan seasonality, serta model baseline",
+        "Perbandingan model dan backtest dengan metrik error",
+        "Laporan forecast beserta dashboard atau file keluaran yang dapat diperbarui"
+      ],
+      "clientInputs": [
+        "Data deret waktu historis dengan kolom waktu dan nilai target",
+        "Horizon peramalan dan frekuensi pembaruan",
+        "Pengetahuan tentang kejadian khusus yang perlu dicatat"
+      ],
+      "exclusions": [
+        "Jaminan ketepatan forecast untuk kejadian yang belum pernah terjadi",
+        "Pengumpulan data sensor atau langganan data pihak ketiga",
+        "Integrasi otomatis ke sistem produksi tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Backtest memakai urutan waktu yang benar",
+        "Laporan menampilkan metrik error dan perbandingan baseline",
+        "Pipeline dapat diperbarui dengan data baru"
+      ]
+    },
+    {
+      "sku": "BZ-034",
+      "slug": "computer-vision-solution",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Solusi computer vision kustom",
+      "summary": "Deteksi, hitung, klasifikasi, atau lacak objek pada gambar dan video dengan model yang disesuaikan pada data Anda.",
+      "priceIdr": 6000000,
+      "priceNote": "Harga awal untuk 1 jenis objek dan 1 sumber gambar atau video.",
+      "turnaround": "14 hari kerja",
+      "keywords": [
+        "computer vision",
+        "deteksi objek",
+        "object counting",
+        "yolo",
+        "image classification",
+        "analisis video"
+      ],
+      "deliverables": [
+        "Audit dataset dan definisi kelas atau objek (Tahap 1)",
+        "Persiapan data, anotasi atau validasi label, dan pelatihan model",
+        "Evaluasi model, contoh inferensi, dan analisis kesalahan",
+        "Skrip inferensi untuk gambar, video lokal, atau stream RTSP beserta dokumentasi"
+      ],
+      "clientInputs": [
+        "Sampel gambar atau video yang mewakili kondisi lapangan",
+        "Definisi objek atau kelas yang ingin dideteksi",
+        "Akses lingkungan GPU atau CPU untuk pelatihan bila diperlukan"
+      ],
+      "exclusions": [
+        "Pembelian perangkat kamera atau GPU",
+        "Jaminan akurasi untuk kondisi yang tidak ada di data latih",
+        "Integrasi ke aplikasi produksi tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Model dievaluasi pada data uji yang terpisah",
+        "Inferensi berjalan pada sampel gambar atau video yang disepakati",
+        "Kode, bobot model, dan panduan penggunaan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-035",
+      "slug": "biometric-vision-system",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Pengenalan wajah, liveness, & monitoring",
+      "summary": "Implementasi computer vision untuk verifikasi identitas, absensi, liveness detection, dan pemantauan tanda kantuk pengemudi.",
+      "priceIdr": 6000000,
+      "priceNote": "Harga awal untuk 1 skenario dan 1 lingkungan perangkat.",
+      "turnaround": "12 hari kerja",
+      "keywords": [
+        "pengenalan wajah",
+        "verifikasi wajah",
+        "liveness detection",
+        "absensi wajah",
+        "driver monitoring",
+        "deteksi kantuk"
+      ],
+      "deliverables": [
+        "Rancangan alur verifikasi dan ambang keputusan (Tahap 1)",
+        "Model atau integrasi pengenalan wajah, liveness, atau deteksi kantuk sesuai kebutuhan",
+        "Pengujian pada sampel video atau gambar dan laporan tingkat kesalahan",
+        "Panduan integrasi ke aplikasi absensi, KYC, atau dashboard pemantauan"
+      ],
+      "clientInputs": [
+        "Sampel wajah atau video dengan izin penggunaan data",
+        "Skenario penggunaan dan ambang risiko yang dapat diterima",
+        "Spesifikasi perangkat kamera dan lingkungan operasi"
+      ],
+      "exclusions": [
+        "Perangkat keras kamera, server, atau langganan layanan biometrik",
+        "Jaminan bebas bias atau bebas spoof untuk semua kondisi",
+        "Keputusan hukum atau keputusan kredit otomatis"
+      ],
+      "acceptanceCriteria": [
+        "Model atau integrasi diuji pada data uji yang terpisah",
+        "Laporan menjelaskan ambang, risiko, dan batasan sistem",
+        "Dokumentasi integrasi tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-036",
+      "slug": "ocr-document-extraction",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "OCR & ekstraksi data dokumen",
+      "summary": "Ubah gambar dan PDF dokumen menjadi data terstruktur: KTP, NPWP, plat nomor, invoice, formulir, atau laporan keuangan.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 jenis dokumen dan 1 format keluaran.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "OCR",
+        "ekstraksi dokumen",
+        "data extraction",
+        "PDF ke Excel",
+        "OCR KTP",
+        "digitalisasi dokumen"
+      ],
+      "deliverables": [
+        "Contoh dokumen, skema field, dan aturan validasi (Tahap 1)",
+        "Pipeline OCR, ekstraksi field, dan pembersihan hasil",
+        "Validasi otomatis, format JSON atau Excel, dan penanganan dokumen gagal",
+        "Panduan menjalankan pipeline dan evaluasi pada sampel dokumen"
+      ],
+      "clientInputs": [
+        "Contoh dokumen yang boleh diproses tanpa data pribadi yang tidak relevan",
+        "Daftar field yang wajib diekstrak dan format keluaran",
+        "Contoh hasil manual untuk menguji akurasi"
+      ],
+      "exclusions": [
+        "Dokumen yang tidak boleh diproses karena hak cipta atau privasi",
+        "Jaminan akurasi sempurna untuk semua kualitas pindaian",
+        "Penyimpanan jangka panjang data pribadi tanpa persetujuan klien"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline menghasilkan field yang disepakati pada sampel uji",
+        "Hasil validasi dan dokumen gagal tercatat dengan jelas",
+        "Kode dan dokumentasi penggunaan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-037",
+      "slug": "speech-text-analytics",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Transkripsi & analitik percakapan",
+      "summary": "Ubah rekaman audio atau panggilan menjadi transkrip yang dapat dicari, lalu tampilkan ringkasan, kata kunci, dan tren percakapan.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 sumber audio dan 1 bahasa utama.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "speech to text",
+        "transkripsi audio",
+        "analitik percakapan",
+        "speech analytics",
+        "ringkasan rapat",
+        "pemrosesan audio"
+      ],
+      "deliverables": [
+        "Contoh audio, bahasa, dan metrik analitik yang dibutuhkan (Tahap 1)",
+        "Pipeline transkripsi speech-to-text dan pembersihan transkrip",
+        "Ringkasan, ekstraksi kata kunci, atau klasifikasi topik percakapan",
+        "Dashboard ringkas atau laporan dan panduan pemakaian model"
+      ],
+      "clientInputs": [
+        "Contoh rekaman audio yang memiliki izin penggunaan",
+        "Kamus istilah khusus atau daftar topik yang relevan",
+        "Format keluaran yang diinginkan"
+      ],
+      "exclusions": [
+        "Penyadapan tanpa persetujuan atau rekaman yang melanggar privasi",
+        "Langganan API transkripsi dan biaya penyimpanan audio",
+        "Jaminan transkripsi sempurna untuk audio bising"
+      ],
+      "acceptanceCriteria": [
+        "Transkrip dan ringkasan dihasilkan pada sampel uji yang disepakati",
+        "Laporan menjelaskan metrik kualitas dan contoh kesalahan",
+        "Pipeline dapat dijalankan pada data baru"
+      ]
+    },
+    {
+      "sku": "BZ-038",
+      "slug": "recommendation-engine",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Sistem rekomendasi produk & konten",
+      "summary": "Rancang dan bangun sistem rekomendasi untuk menampilkan produk, konten, atau pilihan yang lebih relevan bagi setiap pengguna.",
+      "priceIdr": 5500000,
+      "priceNote": "Harga awal untuk 1 dataset interaksi dan 1 skenario rekomendasi.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "sistem rekomendasi",
+        "recommendation engine",
+        "personalisasi",
+        "rekomendasi produk",
+        "collaborative filtering",
+        "machine learning"
+      ],
+      "deliverables": [
+        "Definisi pengguna, item, dan metrik relevansi (Tahap 1)",
+        "Persiapan data interaksi dan pemilihan pendekatan rekomendasi",
+        "Model rekomendasi dan evaluasi offline",
+        "Contoh integrasi API atau file keluaran rekomendasi"
+      ],
+      "clientInputs": [
+        "Data interaksi pengguna-item atau katalog produk",
+        "Aturan bisnis dan batasan item yang boleh direkomendasikan",
+        "Tujuan metrik seperti klik atau konversi"
+      ],
+      "exclusions": [
+        "Data pengguna yang dikumpulkan tanpa dasar hukum yang jelas",
+        "Jaminan kenaikan konversi atau penjualan",
+        "Integrasi produksi ke aplikasi tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Model dievaluasi pada data uji dengan metrik yang disepakati",
+        "Contoh keluaran rekomendasi dapat diperiksa dan dijelaskan",
+        "Kode dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-039",
+      "slug": "analytics-dashboard",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Dashboard & analitik data kustom",
+      "summary": "Satukan data dari spreadsheet, API, atau database menjadi dashboard yang menjawab pertanyaan bisnis penting Anda.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 sumber data dan 1 dashboard.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "dashboard analitik",
+        "visualisasi data",
+        "business intelligence",
+        "laporan data",
+        "data dashboard",
+        "analitik bisnis"
+      ],
+      "deliverables": [
+        "Definisi pertanyaan bisnis, KPI, dan sumber data (Tahap 1)",
+        "Pembersihan dan penggabungan data dari sumber yang tersedia",
+        "Dashboard interaktif atau laporan berkala dengan filter dan metrik",
+        "Panduan pembaruan data dan dokumentasi definisi metrik"
+      ],
+      "clientInputs": [
+        "Data mentah dalam format yang dapat dibaca mesin",
+        "Definisi KPI dan aturan perhitungan yang dipakai tim",
+        "Akses ke akun dashboard bila integrasi langsung dibutuhkan"
+      ],
+      "exclusions": [
+        "Langganan lisensi dashboard pihak ketiga",
+        "Pembersihan data manual dalam jumlah besar di luar data yang disediakan",
+        "Integrasi real-time ke banyak sistem tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Angka dashboard cocok dengan data sumber berdasarkan uji rekonsiliasi",
+        "Dashboard mencakup filter dan metrik yang disepakati",
+        "Tim klien dapat menjalankan pembaruan data dari panduan"
+      ]
+    },
+    {
+      "sku": "BZ-040",
+      "slug": "data-labeling-augmentation",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Labeling & augmentasi dataset",
+      "summary": "Siapkan dataset yang lebih rapi untuk proyek AI: panduan anotasi, pelabelan, augmentasi, dan pemeriksaan kualitas.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk 1 jenis data dan 1 skema label.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "labeling data",
+        "anotasi dataset",
+        "data augmentation",
+        "dataset AI",
+        "persiapan data",
+        "kualitas dataset"
+      ],
+      "deliverables": [
+        "Panduan anotasi dan contoh label acuan (Tahap 1)",
+        "Pelabelan atau validasi sampel data sesuai cakupan yang disepakati",
+        "Augmentasi data yang relevan dan pemeriksaan konsistensi label",
+        "Dataset akhir dalam format siap latih beserta catatan kualitas"
+      ],
+      "clientInputs": [
+        "Data mentah yang boleh digunakan untuk pelatihan AI",
+        "Definisi kelas atau label yang jelas",
+        "Contoh keputusan label untuk kasus batas"
+      ],
+      "exclusions": [
+        "Data pribadi atau berhak cipta yang tidak memiliki izin",
+        "Jaminan kualitas label tanpa sampel pemeriksaan manual",
+        "Pelatihan model tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Panduan label dan contohnya tersedia",
+        "Sampel pemeriksaan kualitas menunjukkan konsistensi yang disepakati",
+        "Dataset akhir dan catatan versi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-041",
+      "slug": "route-optimization",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Optimasi rute pengiriman",
+      "summary": "Cari susunan rute yang lebih efisien untuk pengiriman, kunjungan lapangan, atau layanan berbasis lokasi dengan batasan nyata.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 set lokasi dan 1 jenis kendaraan.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "optimasi rute",
+        "route optimization",
+        "vehicle routing",
+        "logistik",
+        "pengiriman",
+        "efisiensi perjalanan"
+      ],
+      "deliverables": [
+        "Daftar lokasi, kendaraan, dan batasan operasional (Tahap 1)",
+        "Model atau solver rute dengan kapasitas, jendela waktu, atau prioritas",
+        "Simulasi hasil dan perbandingan terhadap rute awal",
+        "Laporan rute dan skrip yang dapat dijalankan dengan data baru"
+      ],
+      "clientInputs": [
+        "Daftar alamat atau koordinat tujuan dan titik awal",
+        "Jumlah kendaraan, kapasitas, dan batas waktu",
+        "Aturan prioritas atau larangan rute"
+      ],
+      "exclusions": [
+        "Aplikasi mobile pengemudi dan pelacakan real-time",
+        "Data peta berbayar atau API navigasi",
+        "Jaminan penghematan biaya dalam persentase tertentu"
+      ],
+      "acceptanceCriteria": [
+        "Rute yang dihasilkan memenuhi batasan yang disepakati",
+        "Laporan membandingkan jarak, waktu, atau biaya dengan baseline",
+        "Skrip optimasi dapat dijalankan ulang"
+      ]
+    },
+    {
+      "sku": "BZ-042",
+      "slug": "rag-evaluation-audit",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Audit & evaluasi kualitas RAG",
+      "summary": "Ukur apakah asisten RAG Anda menjawab akurat: siapkan set uji, metrik, analisis kegagalan, dan prioritas perbaikan.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 asisten RAG dan 1 set pertanyaan uji.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "evaluasi RAG",
+        "rag audit",
+        "akurasi AI",
+        "hallucination",
+        "retrieval",
+        "kualitas jawaban AI"
+      ],
+      "deliverables": [
+        "Daftar pertanyaan uji, jawaban acuan, dan kriteria penilaian (Tahap 1)",
+        "Evaluasi relevansi dokumen dan kesesuaian jawaban",
+        "Analisis kegagalan retrieval, jawaban, dan sitasi",
+        "Laporan temuan beserta prioritas perbaikan"
+      ],
+      "clientInputs": [
+        "Akses ke asisten RAG dan basis pengetahuan yang dipakai",
+        "Contoh pertanyaan nyata dari pengguna",
+        "Akses ke log atau transkrip evaluasi yang diizinkan"
+      ],
+      "exclusions": [
+        "Pengembangan ulang asisten RAG dari nol",
+        "Jaminan semua jawaban bebas halusinasi",
+        "Penyimpanan data sensitif di luar lingkungan klien"
+      ],
+      "acceptanceCriteria": [
+        "Set evaluasi mencakup kasus normal dan kasus sulit",
+        "Laporan memuat metrik, contoh kegagalan, dan rekomendasi",
+        "Tidak ada perubahan produksi tanpa persetujuan klien"
+      ]
+    },
+    {
+      "sku": "BZ-043",
+      "slug": "llm-fine-tuning-local",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Fine-tuning & deployment LLM lokal",
+      "summary": "Sesuaikan model bahasa kecil dengan data dan gaya Anda, lalu jalankan secara lokal atau di infrastruktur yang Anda kontrol.",
+      "priceIdr": 7500000,
+      "priceNote": "Harga awal untuk 1 model dasar dan 1 dataset fine-tuning. Biaya GPU atau API terpisah.",
+      "turnaround": "14 hari kerja",
+      "keywords": [
+        "fine-tuning LLM",
+        "model bahasa lokal",
+        "on-premise LLM",
+        "LoRA",
+        "deployment AI",
+        "model AI privat"
+      ],
+      "deliverables": [
+        "Pemilihan model dasar, format data, dan rencana evaluasi (Tahap 1)",
+        "Persiapan dataset instruksi dan proses fine-tuning",
+        "Evaluasi kualitas sebelum dan sesudah fine-tuning",
+        "Panduan menjalankan inferensi lokal dan serah terima artefak model"
+      ],
+      "clientInputs": [
+        "Dataset contoh yang boleh dipakai untuk pelatihan",
+        "Tujuan, gaya bahasa, dan batas jawaban model",
+        "Perangkat GPU atau server yang tersedia"
+      ],
+      "exclusions": [
+        "Biaya sewa GPU dan langganan API",
+        "Data pelatihan yang melanggar hak cipta atau privasi",
+        "Jaminan model bebas halusinasi"
+      ],
+      "acceptanceCriteria": [
+        "Dataset dan konfigurasi fine-tuning terdokumentasi",
+        "Evaluasi membandingkan hasil sebelum dan sesudah",
+        "Model dapat dijalankan mengikuti panduan"
+      ]
+    },
+    {
+      "sku": "BZ-044",
+      "slug": "mcp-server-development",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Pembuatan MCP server & integrasi tool",
+      "summary": "Hubungkan agen AI dengan data dan alat kerja Anda melalui MCP server kustom yang aman dan terdokumentasi.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 server MCP dan 1 integrasi utama.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "MCP server",
+        "integrasi AI agent",
+        "tool calling",
+        "AI automation",
+        "server MCP",
+        "konektor AI"
+      ],
+      "deliverables": [
+        "Daftar tool, sumber data, dan izin akses yang diperlukan (Tahap 1)",
+        "Implementasi MCP server dan konektor ke layanan yang dipilih",
+        "Pengujian fungsi, penanganan error, dan pembatasan akses",
+        "Dokumentasi instalasi, konfigurasi, dan contoh pemanggilan"
+      ],
+      "clientInputs": [
+        "Dokumentasi API atau akses ke layanan yang akan dihubungkan",
+        "Aturan izin dan data yang boleh diakses agen",
+        "Lingkungan untuk menguji server"
+      ],
+      "exclusions": [
+        "Langganan API pihak ketiga dan biaya pemakaian model",
+        "Akses tidak sah ke sistem tanpa izin pemilik",
+        "Pemeliharaan jangka panjang tanpa kesepakatan terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Tool yang disepakati dapat dipanggil dari klien MCP",
+        "Error dan batas akses ditangani dengan jelas",
+        "Kode, konfigurasi contoh, dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-045",
+      "slug": "research-literature-assistant",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Asisten riset & pencarian literatur",
+      "summary": "Bangun alur bantu riset yang mencari literatur dari sumber akademik, merangkum temuan, dan menyimpan referensi yang dapat dilacak.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 bidang topik dan 1 alur pencarian.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "asisten riset",
+        "pencarian literatur",
+        "systematic review",
+        "referensi akademik",
+        "AI research",
+        "manajemen sitasi"
+      ],
+      "deliverables": [
+        "Definisi topik, sumber, dan format referensi (Tahap 1)",
+        "Integrasi pencarian ke sumber seperti Crossref, arXiv, atau repositori yang diizinkan",
+        "Ringkasan temuan dan ekstraksi metadata referensi",
+        "Alur ekspor ke format sitasi dan panduan verifikasi"
+      ],
+      "clientInputs": [
+        "Topik riset dan kata kunci awal",
+        "Sumber literatur yang boleh diakses",
+        "Format sitasi dan gaya penulisan yang dipakai"
+      ],
+      "exclusions": [
+        "Akses ke basis data berbayar tanpa langganan klien",
+        "Penulisan karya ilmiah lengkap atau jaminan lolos publikasi",
+        "Mengklaim sitasi yang tidak dapat diverifikasi"
+      ],
+      "acceptanceCriteria": [
+        "Referensi menyimpan tautan, metadata, dan sumber yang dapat diperiksa",
+        "Ringkasan hanya memakai dokumen yang benar-benar ditemukan",
+        "Alur ekspor berjalan pada contoh topik"
+      ]
+    },
+    {
+      "sku": "BZ-046",
+      "slug": "text-to-sql-assistant",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Asisten text-to-SQL untuk data internal",
+      "summary": "Buat asisten tanya-jawab data yang menerjemahkan pertanyaan menjadi query SQL dengan batas akses dan pengujian yang aman.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 database dan 1 kelompok pengguna.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "text to SQL",
+        "asisten data",
+        "natural language to SQL",
+        "chat dengan database",
+        "analitik data",
+        "AI query"
+      ],
+      "deliverables": [
+        "Skema data, contoh pertanyaan, dan aturan akses (Tahap 1)",
+        "Alur penerjemahan pertanyaan menjadi SQL dengan validasi",
+        "Pengujian query pada data contoh dan penanganan pertanyaan ambigu",
+        "Panduan penggunaan dan batas keamanan akses data"
+      ],
+      "clientInputs": [
+        "Akses baca ke database atau salinan skema dan data contoh",
+        "Contoh pertanyaan yang sering diajukan pengguna",
+        "Aturan data yang boleh dilihat oleh tiap peran"
+      ],
+      "exclusions": [
+        "Akses tulis atau perubahan data produksi tanpa persetujuan",
+        "Jaminan semua pertanyaan diterjemahkan sempurna",
+        "Infrastruktur database dan biaya model AI"
+      ],
+      "acceptanceCriteria": [
+        "Query yang dihasilkan dieksekusi dalam mode baca pada data uji",
+        "Pertanyaan ambigu ditangani dengan klarifikasi atau penolakan",
+        "Dokumentasi akses dan contoh penggunaan tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-047",
+      "slug": "ai-agent-runtime",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI agent runtime & orkestrasi tool",
+      "summary": "Siapkan runtime agen AI yang dapat memanggil tool, menjalankan tugas bertahap, mencatat aktivitas, dan berhenti saat butuh persetujuan manusia.",
+      "priceIdr": 5500000,
+      "priceNote": "Harga awal untuk 1 agen dan 1 alur tugas. Biaya model dan server terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "AI agent",
+        "agent runtime",
+        "orkestrasi tool",
+        "tool calling",
+        "alur kerja AI",
+        "agen otonom"
+      ],
+      "deliverables": [
+        "Peta tugas, tool, dan titik persetujuan manusia (Tahap 1)",
+        "Implementasi runtime agen dan integrasi tool yang disepakati",
+        "Pencatatan aktivitas, penanganan error, dan batas sumber daya",
+        "Panduan operasional dan cara menghentikan atau mengubah alur"
+      ],
+      "clientInputs": [
+        "Daftar tugas dan tool yang boleh dipakai agen",
+        "Kebijakan akses dan persetujuan manusia",
+        "Akses ke layanan atau API yang akan dihubungkan"
+      ],
+      "exclusions": [
+        "Biaya penggunaan model AI dan hosting",
+        "Tindakan otomatis berisiko tinggi tanpa persetujuan manusia",
+        "Pemeliharaan operasional bulanan tanpa kesepakatan"
+      ],
+      "acceptanceCriteria": [
+        "Alur tugas berjalan pada skenario uji yang disepakati",
+        "Setiap pemanggilan tool tercatat dan dapat ditelusuri",
+        "Titik persetujuan manusia berfungsi sebelum aksi berisiko"
+      ]
+    },
+    {
+      "sku": "BZ-048",
+      "slug": "ai-content-automation",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Otomasi konten AI: kuis, ringkasan, caption",
+      "summary": "Otomatiskan tugas konten berulang dengan LLM: membuat kuis, merangkum teks, menulis caption, dan menerjemahkan materi Anda.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk 1 jenis keluaran dan 1 format konten.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "otomasi konten",
+        "generator kuis",
+        "ringkasan otomatis",
+        "caption AI",
+        "terjemahan AI",
+        "LLM content"
+      ],
+      "deliverables": [
+        "Jenis konten, format masukan dan keluaran, serta panduan gaya (Tahap 1)",
+        "Prompt atau alur generasi konten dengan validasi format",
+        "Contoh keluaran dan pengujian pada materi klien",
+        "Panduan penggunaan serta cara meninjau hasil sebelum dipublikasikan"
+      ],
+      "clientInputs": [
+        "Materi sumber seperti modul, artikel, atau transkrip",
+        "Gaya bahasa dan istilah yang harus diikuti",
+        "Contoh keluaran yang dianggap baik"
+      ],
+      "exclusions": [
+        "Biaya API model bahasa",
+        "Publikasi otomatis tanpa peninjauan manusia",
+        "Jaminan konten bebas kesalahan fakta tanpa verifikasi"
+      ],
+      "acceptanceCriteria": [
+        "Keluaran mengikuti format untuk jenis konten yang disepakati",
+        "Hasil uji memakai materi klien dan dapat ditinjau",
+        "Panduan penggunaan dan batas verifikasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-049",
+      "slug": "ai-telemarketing",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI telemarketing & panggilan otomatis",
+      "summary": "Otomatiskan panggilan telemarketing atau pengingat dengan pesan suara yang dapat disesuaikan dan pencatatan hasil panggilan.",
+      "priceIdr": 5000000,
+      "priceNote": "Harga awal untuk 1 skenario panggilan dan 1 penyedia voice. Biaya panggilan terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "AI telemarketing",
+        "panggilan otomatis",
+        "voice automation",
+        "pengingat otomatis",
+        "twilio",
+        "otomasi panggilan"
+      ],
+      "deliverables": [
+        "Skenario panggilan, daftar kontak, dan pesan yang disetujui (Tahap 1)",
+        "Alur panggilan otomatis dengan pesan suara kustom",
+        "Pencatatan status panggilan dan penanganan nomor gagal",
+        "Panduan menjalankan kampanye serta batasan kepatuhan kontak"
+      ],
+      "clientInputs": [
+        "Daftar kontak yang memiliki dasar persetujuan untuk dihubungi",
+        "Naskah atau pesan suara yang akan dipakai",
+        "Akun penyedia telepon atau Twilio bila ada"
+      ],
+      "exclusions": [
+        "Biaya pulsa, nomor telepon, dan penyedia suara",
+        "Panggilan ke nomor tanpa persetujuan",
+        "Jaminan tingkat penjualan dari panggilan"
+      ],
+      "acceptanceCriteria": [
+        "Panggilan uji berjalan dengan pesan yang disetujui",
+        "Status panggilan tercatat di log",
+        "Alur berhenti untuk nomor yang menolak atau gagal"
+      ]
+    },
+    {
+      "sku": "BZ-050",
+      "slug": "llm-audit-memo",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Penyusunan draft audit memo berbasis LLM",
+      "summary": "Buat draft awal analisis atau audit planning memo dari laporan keuangan yang diunggah, dengan peninjauan manusia sebelum dipakai.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 format laporan dan 1 alur unggah. Bukan pengganti auditor bersertifikat.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "audit memo",
+        "analisis laporan keuangan",
+        "LLM keuangan",
+        "draft audit",
+        "asisten audit",
+        "AI akuntansi"
+      ],
+      "deliverables": [
+        "Format memo, daftar bagian, dan panduan bahasa (Tahap 1)",
+        "Alur unggah dokumen dan ekstraksi teks laporan keuangan",
+        "Template prompt dan generasi draft memo dengan penanda bagian yang perlu dicek",
+        "Panduan verifikasi sumber dan penanganan dokumen sensitif"
+      ],
+      "clientInputs": [
+        "Contoh laporan keuangan yang boleh diproses",
+        "Format atau template audit memo yang dipakai",
+        "Daftar standar atau istilah yang wajib diikuti"
+      ],
+      "exclusions": [
+        "Opini audit resmi atau tanda tangan auditor bersertifikat",
+        "Jaminan bebas kesalahan interpretasi akuntansi",
+        "Biaya API LLM dan penyimpanan dokumen"
+      ],
+      "acceptanceCriteria": [
+        "Draft memo memuat bagian yang disepakati dan menandai klaim yang perlu diverifikasi",
+        "Dokumen uji diproses tanpa mengubah berkas asli",
+        "Panduan verifikasi manusia tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-051",
+      "slug": "ai-observability-tracing",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Integrasi tracing & observability AI",
+      "summary": "Pasang tracing untuk aplikasi AI atau LLM Anda agar latensi, biaya, error, dan kualitas jawaban dapat dipantau.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 aplikasi dan 1 lingkungan.",
+      "turnaround": "6 hari kerja",
+      "keywords": [
+        "observability AI",
+        "tracing LLM",
+        "monitoring AI",
+        "OpenTelemetry",
+        "latensi model",
+        "biaya LLM"
+      ],
+      "deliverables": [
+        "Peta alur aplikasi AI dan metrik yang perlu dipantau (Tahap 1)",
+        "Instrumentasi pemanggilan LLM dan tool dengan trace yang dapat ditelusuri",
+        "Dashboard atau laporan latensi, error, biaya, dan volume",
+        "Panduan pemasangan di lingkungan pengembangan dan produksi"
+      ],
+      "clientInputs": [
+        "Akses ke kode atau repositori aplikasi AI",
+        "Daftar titik integrasi dan lingkungan yang dipantau",
+        "Metrik dan tujuan pemantauan yang diinginkan"
+      ],
+      "exclusions": [
+        "Langganan platform observability berbayar",
+        "Biaya penyimpanan data trace di luar cakupan",
+        "Optimalisasi model atau prompt tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Trace tercatat untuk permintaan uji end-to-end",
+        "Dashboard menampilkan metrik yang disepakati",
+        "Dokumentasi integrasi tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-052",
+      "slug": "ai-coding-agent-setup",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Setup & kustomisasi AI coding agent",
+      "summary": "Siapkan AI coding agent untuk tim Anda: instalasi, aturan repo, tool yang diizinkan, alur review, dan onboarding pengguna.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 repositori dan 1 agent.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "AI coding agent",
+        "coding assistant",
+        "setup AI",
+        "otomasi pengembangan",
+        "agent terminal",
+        "onboarding AI"
+      ],
+      "deliverables": [
+        "Pemetaan kebutuhan, agent yang dipilih, dan batas izin (Tahap 1)",
+        "Instalasi dan konfigurasi agent pada repositori atau mesin kerja",
+        "Aturan proyek, tool, dan alur persetujuan perubahan kode",
+        "Panduan onboarding dan contoh tugas yang aman dicoba"
+      ],
+      "clientInputs": [
+        "Akses ke repositori atau mesin kerja",
+        "Aturan izin, rahasia, dan kebijakan perubahan kode",
+        "Daftar tugas pengembangan yang ingin dibantu"
+      ],
+      "exclusions": [
+        "Langganan model AI atau API key milik klien",
+        "Memberi akses agent ke rahasia tanpa mekanisme yang aman",
+        "Jaminan kualitas kode tanpa review manusia"
+      ],
+      "acceptanceCriteria": [
+        "Agent dapat menjalankan tugas contoh sesuai batas izin",
+        "Alur persetujuan dan log perubahan berfungsi",
+        "Tim menerima panduan penggunaan"
+      ]
+    },
+    {
+      "sku": "BZ-053",
+      "slug": "data-ingestion-monitoring",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Scraping, ingestion, & monitoring data",
+      "summary": "Kumpulkan data dari situs, API, berita, dan media sosial secara terjadwal, bersihkan, lalu sajikan dalam format yang siap dianalisis.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 sumber data dan 1 jadwal pengumpulan.",
+      "turnaround": "6 hari kerja",
+      "keywords": [
+        "web scraping",
+        "data ingestion",
+        "monitoring berita",
+        "monitoring media sosial",
+        "data pipeline",
+        "pengumpulan data"
+      ],
+      "deliverables": [
+        "Daftar sumber, field, dan jadwal pengumpulan (Tahap 1)",
+        "Pengumpul data yang menghormati ketentuan sumber dan menangani kegagalan",
+        "Pembersihan, deduplikasi, dan penyimpanan hasil ke Excel atau database",
+        "Panduan operasional dan pemantauan kegagalan pengumpulan"
+      ],
+      "clientInputs": [
+        "Daftar URL, API, atau kata kunci yang dipantau",
+        "Field data yang dibutuhkan dan format keluaran",
+        "Kredensial API yang boleh digunakan bila diperlukan"
+      ],
+      "exclusions": [
+        "Membeli langganan data atau API pihak ketiga",
+        "Pengambilan data yang melanggar ketentuan layanan atau privasi",
+        "Analisis lanjutan dan dashboard tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Pengumpulan berjalan untuk sumber dan jadwal yang disepakati",
+        "Data tersimpan dalam format yang bisa dibaca dan diperbarui",
+        "Kegagalan tercatat dan dapat ditindaklanjuti"
+      ]
+    },
+    {
+      "sku": "BZ-054",
+      "slug": "excel-pdf-report-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Otomasi laporan Excel & PDF",
+      "summary": "Otomatiskan pembuatan laporan Excel dan PDF berformat dari data atau template yang sudah ada, siap dikirim atau diarsipkan.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk 1 jenis laporan dan 1 template.",
+      "turnaround": "4 hari kerja",
+      "keywords": [
+        "otomasi laporan",
+        "generate Excel",
+        "generate PDF",
+        "report automation",
+        "laporan otomatis",
+        "template dokumen"
+      ],
+      "deliverables": [
+        "Struktur data masukan dan format laporan yang diinginkan (Tahap 1)",
+        "Script pembuat XLSX atau PDF dari data atau template",
+        "Validasi angka dan format berkas hasil",
+        "Panduan menjalankan dan menjadwalkan laporan"
+      ],
+      "clientInputs": [
+        "Contoh data masukan dan contoh laporan lama",
+        "Template atau aturan format perusahaan",
+        "Daftar penerima atau lokasi penyimpanan hasil"
+      ],
+      "exclusions": [
+        "Langganan layanan pembuat PDF atau penyimpanan cloud",
+        "Perubahan template desain di luar cakupan",
+        "Penjadwalan di infrastruktur klien tanpa SKU terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Laporan uji berisi angka dan format yang sesuai template",
+        "Script berjalan dari data masukan baru tanpa edit manual",
+        "Panduan penggunaan tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-055",
+      "slug": "api-integration-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Integrasi API, pembayaran, & perangkat",
+      "summary": "Hubungkan aplikasi, pembayaran, autentikasi, dan perangkat seperti printer thermal lewat integrasi yang andal dan tercatat.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 integrasi dan 1 arah data.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "integrasi API",
+        "otomasi data",
+        "webhook",
+        "payment gateway",
+        "autentikasi API",
+        "printer thermal"
+      ],
+      "deliverables": [
+        "Peta alur data, layanan, dan izin integrasi (Tahap 1)",
+        "Implementasi konektor, webhook, atau alur otomasi yang disepakati",
+        "Konektor pembayaran, autentikasi atau RBAC, atau printer thermal Bluetooth bila termasuk lingkup",
+        "Penanganan error, retry, log aktivitas, dan dokumentasi konfigurasi"
+      ],
+      "clientInputs": [
+        "Akses ke layanan sumber dan tujuan atau dokumentasi API-nya",
+        "Aturan izin dan format data yang dipertukarkan",
+        "Akun uji atau sandbox untuk pengujian"
+      ],
+      "exclusions": [
+        "Biaya langganan API atau gateway pembayaran",
+        "Integrasi ke sistem tanpa izin pemilik",
+        "Pemeliharaan operasional bulanan tanpa kesepakatan"
+      ],
+      "acceptanceCriteria": [
+        "Data uji berpindah dari sumber ke tujuan dengan format yang benar",
+        "Kesalahan dicatat dan ditangani sesuai skenario uji",
+        "Dokumentasi konfigurasi tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-056",
+      "slug": "load-testing-qa-automation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Load testing & automation QA",
+      "summary": "Uji kesiapan aplikasi dengan skenario beban dan tes otomatis untuk alur penting, lengkap dengan laporan temuan dan bukti eksekusi.",
+      "priceIdr": 3000000,
+      "priceNote": "Harga awal untuk 1 aplikasi dan 1 skenario pengujian.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "load testing",
+        "stress testing",
+        "automation testing",
+        "QA automation",
+        "k6",
+        "playwright",
+        "pengujian aplikasi"
+      ],
+      "deliverables": [
+        "Ruang lingkup alur dan skenario beban yang diuji (Tahap 1)",
+        "Skrip pengujian otomatis atau skenario load test yang dapat dijalankan ulang",
+        "Eksekusi uji, bukti hasil, dan laporan error atau bottleneck",
+        "Panduan menjalankan pengujian di lingkungan CI"
+      ],
+      "clientInputs": [
+        "Akses ke lingkungan uji dan kredensial akun uji",
+        "Daftar alur pengguna kritis yang harus diuji",
+        "Target performa atau batas beban yang diterima"
+      ],
+      "exclusions": [
+        "Uji penetrasi keamanan (lihat SKU security audit)",
+        "Perbaikan bug aplikasi di luar skenario pengujian",
+        "Biaya server atau layanan load testing berbayar"
+      ],
+      "acceptanceCriteria": [
+        "Skenario uji berjalan terhadap lingkungan uji yang disepakati",
+        "Laporan memuat hasil, error, dan bukti eksekusi",
+        "Skrip dapat dijalankan ulang oleh tim klien"
+      ]
+    },
+    {
+      "sku": "BZ-057",
+      "slug": "mobile-app-development",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Pengembangan aplikasi mobile Android & iOS",
+      "summary": "Bangun aplikasi mobile dengan Flutter atau Android native, termasuk integrasi API, notifikasi, dan fitur machine learning on-device.",
+      "priceIdr": 8000000,
+      "priceNote": "Harga awal untuk 1 alur aplikasi dan 1 platform. Backend terpisah.",
+      "turnaround": "15 hari kerja",
+      "keywords": [
+        "aplikasi mobile",
+        "flutter",
+        "android",
+        "iOS",
+        "machine learning on-device",
+        "pengembangan aplikasi"
+      ],
+      "deliverables": [
+        "Kerangka fitur, alur pengguna, dan spesifikasi teknis (Tahap 1)",
+        "Aplikasi Flutter atau Android native untuk alur yang disepakati",
+        "Integrasi API, autentikasi, notifikasi, atau model on-device bila diperlukan",
+        "Build siap uji, kode sumber, dan panduan instalasi"
+      ],
+      "clientInputs": [
+        "Desain atau referensi tampilan dan daftar fitur prioritas",
+        "Akses API dan data yang akan dipakai aplikasi",
+        "Akun toko aplikasi klien untuk distribusi"
+      ],
+      "exclusions": [
+        "Biaya akun Apple Developer atau Google Play",
+        "Backend kustom dan dashboard admin tanpa SKU terpisah",
+        "Publikasi ke toko aplikasi tanpa persetujuan klien"
+      ],
+      "acceptanceCriteria": [
+        "Alur yang disepakati berjalan pada perangkat uji",
+        "Build dapat dipasang mengikuti panduan",
+        "Kode dan dokumentasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-058",
+      "slug": "desktop-backend-rust-go",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Aplikasi desktop & backend Rust/Go",
+      "summary": "Bangun aplikasi desktop native atau backend API berperforma tinggi dengan Go dan Rust, dari CLI sampai layanan produksi.",
+      "priceIdr": 6500000,
+      "priceNote": "Harga awal untuk 1 aplikasi atau 1 layanan API dengan 1 alur utama.",
+      "turnaround": "12 hari kerja",
+      "keywords": [
+        "backend API",
+        "aplikasi desktop",
+        "golang",
+        "rust",
+        "CLI",
+        "layanan backend"
+      ],
+      "deliverables": [
+        "Spesifikasi fitur, arsitektur, dan kontrak API (Tahap 1)",
+        "Implementasi desktop, CLI, atau layanan API dengan Go atau Rust",
+        "Pengujian, logging, dan penanganan error dasar",
+        "Build, kode sumber, dan panduan deployment atau distribusi"
+      ],
+      "clientInputs": [
+        "Kebutuhan fitur dan sistem yang akan dihubungkan",
+        "Data contoh atau kontrak API yang sudah ada",
+        "Lingkungan build dan target sistem operasi"
+      ],
+      "exclusions": [
+        "Lisensi layanan pihak ketiga atau biaya hosting",
+        "Desain UI yang kompleks tanpa SKU UI/UX terpisah",
+        "Pemeliharaan jangka panjang tanpa kesepakatan"
+      ],
+      "acceptanceCriteria": [
+        "Fitur yang disepakati berjalan pada skenario uji",
+        "Build dapat dijalankan dari panduan",
+        "Kode, dokumentasi, dan contoh konfigurasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-059",
+      "slug": "realtime-chat-sync",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Realtime chat, WebSocket, & sync server",
+      "summary": "Bangun backend chat realtime, notifikasi WebSocket, atau layanan sinkronisasi data dengan server yang dapat Anda hosting sendiri.",
+      "priceIdr": 5000000,
+      "priceNote": "Harga awal untuk 1 layanan realtime dan 1 lingkungan.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "realtime chat",
+        "websocket",
+        "sinkronisasi data",
+        "backend chat",
+        "notifikasi realtime",
+        "self-hosted sync"
+      ],
+      "deliverables": [
+        "Alur koneksi, pesan, dan sinkronisasi data (Tahap 1)",
+        "Implementasi server realtime, WebSocket, atau sync relay",
+        "Pengujian koneksi, reconnect, dan konsistensi pesan",
+        "Panduan deployment dan konfigurasi klien"
+      ],
+      "clientInputs": [
+        "Skenario pengguna dan struktur data yang disinkronkan",
+        "Spesifikasi kanal chat atau event yang dibutuhkan",
+        "Lingkungan hosting atau akun cloud untuk deployment"
+      ],
+      "exclusions": [
+        "Biaya hosting, database, atau layanan push notification",
+        "Aplikasi klien lengkap tanpa SKU mobile atau web terpisah",
+        "Pemeliharaan server bulanan tanpa kesepakatan"
+      ],
+      "acceptanceCriteria": [
+        "Pesan atau event terkirim dan diterima pada skenario uji",
+        "Koneksi pulih setelah putus dan duplikasi ditangani",
+        "Dokumentasi deployment tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-060",
+      "slug": "web3-iot-integration",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Integrasi Web3 & IoT",
+      "summary": "Hubungkan perangkat sensor atau kontrak pintar dengan aplikasi Anda untuk pencatatan data, verifikasi, atau otomasi transaksi.",
+      "priceIdr": 5000000,
+      "priceNote": "Harga awal untuk 1 kontrak atau 1 jenis perangkat. Biaya jaringan dan perangkat terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "smart contract",
+        "web3",
+        "IoT",
+        "ESP32",
+        "sensor",
+        "integrasi perangkat"
+      ],
+      "deliverables": [
+        "Rancangan alur data perangkat atau kontrak pintar (Tahap 1)",
+        "Kontrak pintar atau firmware dan integrasi sensor yang disepakati",
+        "Pengujian pada jaringan uji atau perangkat contoh",
+        "Panduan deployment, pemantauan, dan keamanan akses"
+      ],
+      "clientInputs": [
+        "Spesifikasi perangkat atau logika kontrak yang diinginkan",
+        "Akses jaringan uji atau akun penyedia blockchain",
+        "Data sensor dan aturan validasi yang relevan"
+      ],
+      "exclusions": [
+        "Biaya perangkat keras, jaringan, atau gas transaksi",
+        "Audit keamanan kontrak pintar (lihat SKU security audit)",
+        "Jaminan nilai aset atau hasil investasi"
+      ],
+      "acceptanceCriteria": [
+        "Perangkat atau kontrak berjalan pada lingkungan uji",
+        "Data atau transaksi tercatat sesuai skenario",
+        "Kode dan panduan deployment diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-061",
+      "slug": "erp-crm-module-implementation",
+      "category": "growth-digital-ops",
+      "featured": false,
+      "title": "Implementasi modul ERP & CRM",
+      "summary": "Implementasikan dan sesuaikan modul ERP, CRM, atau HRIS yang relevan untuk operasi bisnis Anda, dari pemetaan proses hingga pendampingan pengguna.",
+      "priceIdr": 5000000,
+      "priceNote": "Harga awal untuk 1 modul dan 1 lingkungan. Lisensi atau langganan terpisah.",
+      "turnaround": "14 hari kerja",
+      "keywords": [
+        "implementasi ERP",
+        "implementasi CRM",
+        "HRIS",
+        "digitalisasi operasional",
+        "implementasi modul",
+        "otomasi bisnis"
+      ],
+      "deliverables": [
+        "Pemetaan proses bisnis dan modul Omniflow yang dipilih (Tahap 1)",
+        "Konfigurasi modul, struktur data awal, dan peran pengguna",
+        "Migrasi data contoh dan pengujian alur utama",
+        "Pelatihan pengguna dan ringkasan go-live"
+      ],
+      "clientInputs": [
+        "Daftar proses bisnis dan pengguna yang terlibat",
+        "Data awal yang akan dimigrasikan",
+        "Akses lingkungan Omniflow yang disepakati"
+      ],
+      "exclusions": [
+        "Biaya lisensi atau langganan modul Omniflow",
+        "Pengembangan fitur inti baru di luar konfigurasi",
+        "Dukungan operasional harian tanpa kesepakatan terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Alur utama modul berjalan dengan data uji yang disepakati",
+        "Peran pengguna dan izin akses sudah sesuai",
+        "Panduan pengguna dan catatan go-live tersedia"
       ]
     }
   ]
