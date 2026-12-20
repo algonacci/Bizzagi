@@ -9,7 +9,7 @@
   1. Paid in full before final handoff of source code, assets, or production credentials (official invoice under PT Algonacci Sobat Nusantara).
   2. Directional/structural revisions end at Stage 1 blueprint approval; post-approval pivots are scoped as separate SKUs.
   3. Third-party costs (domains, paid hosting, ad spend, external API credits) remain separate and registered in the client's name.
-- **Scope handoff:** Bizzagi's web scope covers company profiles and landing pages. Dynamic web apps with CRUD and databases are built by [Megalogic](https://megalogic.id/).
+- **Web focus:** Bizzagi focuses on company profile and landing page websites. For larger dynamic web applications, Bizzagi can refer you to [Megalogic](https://megalogic.id/).
 
 ## Main Pages (ID & EN)
 
@@ -28,7 +28,7 @@
 ### 01. Web & App Engineering
 - BZ-001 Landing page design service (`3 days`): [ID — Mulai Rp 750.000](https://bizzagi.com/services/one-page-landing-page) | [EN — From $49](https://bizzagi.com/en/services/one-page-landing-page)
 - BZ-002 Product launch & waitlist page (`4 days`): [ID — Mulai Rp 1.250.000](https://bizzagi.com/services/product-launch-page) | [EN — From $79](https://bizzagi.com/en/services/product-launch-page)
-- BZ-003 B2B website design agency (`7 days`): [ID — Mulai Rp 2.500.000](https://bizzagi.com/services/company-profile-website) | [EN — From $159](https://bizzagi.com/en/services/company-profile-website)
+- BZ-003 B2B website design (`7 days`): [ID — Mulai Rp 2.500.000](https://bizzagi.com/services/company-profile-website) | [EN — From $159](https://bizzagi.com/en/services/company-profile-website)
 - BZ-004 Hosting, domain, SSL & CI/CD setup (`2 days`): [ID — Mulai Rp 600.000](https://bizzagi.com/services/hosting-deployment-setup) | [EN — From $39](https://bizzagi.com/en/services/hosting-deployment-setup)
 - BZ-005 Web app MVP & internal dashboard (`14 days`): [ID — Mulai Rp 6.500.000](https://bizzagi.com/services/web-app-mvp) | [EN — From $399](https://bizzagi.com/en/services/web-app-mvp)
 - BZ-006 Web performance & Core Web Vitals optimization (`3 days`): [ID — Mulai Rp 1.200.000](https://bizzagi.com/services/web-performance-optimization) | [EN — From $79](https://bizzagi.com/en/services/web-performance-optimization)
