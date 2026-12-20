@@ -3161,6 +3161,485 @@
         "JSON response includes the agreed ID card fields on sample tests",
         "Endpoint documentation and quota are available"
       ]
+    },
+    {
+      "sku": "BZ-081",
+      "slug": "ai-code-review",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI-assisted code quality review",
+      "summary": "Review a repository with AI assistance to find bugs, risky changes, duplication, and technical debt, then receive an actionable fix priority list.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 repository and 1 audit cycle. Code fixes are scoped separately.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "code audit",
+        "code review",
+        "code quality",
+        "AI code review",
+        "technical debt",
+        "repository review"
+      ],
+      "deliverables": [
+        "Repository, branch, and audit focus scope (Stage 1)",
+        "Automated and manual AI-assisted review for bugs, risks, and duplication",
+        "Findings report with severity, location, and fix suggestions",
+        "Fix priority list and findings discussion session"
+      ],
+      "clientInputs": [
+        "Read access to the repository to audit",
+        "Critical features or modules to prioritize",
+        "Brief context on architecture and team workflow"
+      ],
+      "exclusions": [
+        "Code fixes beyond the audit scope",
+        "Penetration security audit (see security audit SKUs)",
+        "Guarantee that no bugs remain after fixes"
+      ],
+      "acceptanceCriteria": [
+        "Agreed repository and audit focus are reviewed",
+        "Findings point to verifiable locations and evidence",
+        "Priority report and discussion session are delivered"
+      ]
+    },
+    {
+      "sku": "BZ-082",
+      "slug": "ai-agent-sandbox-runtime",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI agent code execution sandbox",
+      "summary": "Provide an isolated environment where AI agents can execute code and tools safely, with access limits, logs, and automatic cleanup.",
+      "priceUsd": 799,
+      "priceNote": "Starting price for 1 sandbox runtime in 1 environment. Operational maintenance is scoped separately.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "AI sandbox",
+        "code execution",
+        "AI agent",
+        "runtime isolation",
+        "gVisor",
+        "agent security"
+      ],
+      "deliverables": [
+        "Isolation architecture, access limits, and runtime policy (Stage 1)",
+        "Sandbox implementation for code or tool command execution",
+        "Resource limits, activity logs, and session cleanup",
+        "Deployment, monitoring, and basic security testing guide"
+      ],
+      "clientInputs": [
+        "List of commands or code types that need to run",
+        "Access, network, and credential policy",
+        "Server or container environment for deployment"
+      ],
+      "exclusions": [
+        "Server, container, or cloud service costs",
+        "Absolute security guarantee for executed code",
+        "24-hour operations support without an agreement"
+      ],
+      "acceptanceCriteria": [
+        "Sandbox runs the agreed test scenario within isolation limits",
+        "Logging and session cleanup work",
+        "Deployment and operations documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-083",
+      "slug": "prd-product-docs-generator",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "PRD & product docs generator",
+      "summary": "Automate draft PRDs, user stories, and product documents from briefs or meeting notes, with human review before saving.",
+      "priceUsd": 159,
+      "priceNote": "Starting price for 1 document flow and 1 PRD format.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "PRD generator",
+        "product documents",
+        "product requirements",
+        "user story",
+        "documentation automation",
+        "AI product docs"
+      ],
+      "deliverables": [
+        "PRD template, section structure, and input format (Stage 1)",
+        "Flow to turn briefs or notes into a structured document draft",
+        "Completeness check for sections and assumptions flags",
+        "Sample documents, review guide, and saving workflow"
+      ],
+      "clientInputs": [
+        "Sample briefs, meeting notes, or existing PRD documents",
+        "Desired format and required sections",
+        "Examples of good outputs"
+      ],
+      "exclusions": [
+        "Language model API costs",
+        "Error-free documents without human review",
+        "Product decisions or business priorities"
+      ],
+      "acceptanceCriteria": [
+        "Flow produces a draft from the agreed sample input",
+        "Required sections and assumptions flags appear",
+        "Usage guide is available"
+      ]
+    },
+    {
+      "sku": "BZ-084",
+      "slug": "document-media-hygiene",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Metadata cleanup & file optimization",
+      "summary": "Tidy digital assets before publishing: remove sensitive metadata, compress files, and batch-convert image or document formats.",
+      "priceUsd": 49,
+      "priceNote": "Starting price for 1 asset type and 1 batch processing package. File count coverage is set in the scope.",
+      "turnaround": "3 business days",
+      "keywords": [
+        "EXIF cleanup",
+        "photo metadata",
+        "document compression",
+        "image optimization",
+        "WebP conversion",
+        "file privacy"
+      ],
+      "deliverables": [
+        "Asset types, metadata list, and output format (Stage 1)",
+        "Inspection and sensitive metadata cleanup flow",
+        "Batch compression or conversion to the agreed format",
+        "Sample result checks and usage guide"
+      ],
+      "clientInputs": [
+        "Sample assets permitted for processing",
+        "Metadata to remove or preserve",
+        "Target output size or format"
+      ],
+      "exclusions": [
+        "Assets with personal data or copyright without permission",
+        "Cleaning metadata from backups that are not processed",
+        "Visual quality guarantee without user review"
+      ],
+      "acceptanceCriteria": [
+        "Requested metadata is removed on checked samples",
+        "Files open in the agreed format",
+        "Processing report is handed over"
+      ]
+    },
+    {
+      "sku": "BZ-085",
+      "slug": "data-pipeline-worker-api",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Data pipeline & worker API",
+      "summary": "Build a collection, cleaning, and processing flow that runs as a Python worker or API so recurring data tasks stop being manual.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 pipeline and 1 data source. Additional integrations are scoped separately.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "data pipeline",
+        "worker API",
+        "FastAPI",
+        "data automation",
+        "batch processing",
+        "Python backend"
+      ],
+      "deliverables": [
+        "Source, data schema, and process schedule mapping (Stage 1)",
+        "Worker, task queue, and basic API endpoint implementation",
+        "Data validation, error handling, and execution logs",
+        "Deployment, configuration, and testing guide"
+      ],
+      "clientInputs": [
+        "Data source access and sample data",
+        "Required transformation or cleaning rules",
+        "Server or container environment for deployment"
+      ],
+      "exclusions": [
+        "Server, database, or cloud service costs",
+        "Paid data sources",
+        "Periodic operations support without an agreement"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline runs on the agreed test data",
+        "Errors and failed jobs are logged",
+        "Deployment documentation is available"
+      ]
+    },
+    {
+      "sku": "BZ-086",
+      "slug": "event-microsite",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Event & conference microsite",
+      "summary": "Build an informative event microsite: schedule, speakers, venue info, registration, and post-event content on one fast page.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 event page with 1 core feature package. Ticketing or payment integration is scoped separately.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "event website",
+        "conference microsite",
+        "event landing page",
+        "speaker schedule",
+        "event registration",
+        "seminar website"
+      ],
+      "deliverables": [
+        "Event information structure, content, and features (Stage 1)",
+        "Responsive microsite design and implementation",
+        "Schedule, speaker, and registration or ticket link pages",
+        "Basic SEO, cross-device testing, and content update guide"
+      ],
+      "clientInputs": [
+        "Theme, schedule, speaker list, and event materials",
+        "Logo and visual assets",
+        "Registration link or ticketing system used"
+      ],
+      "exclusions": [
+        "Domain, hosting, or ticketing platform costs",
+        "Payment transactions and ticketing integration beyond scope",
+        "Event live streaming"
+      ],
+      "acceptanceCriteria": [
+        "Priority pages show the agreed event information",
+        "Registration form or link works in testing",
+        "Content update guide is handed over"
+      ]
+    },
+    {
+      "sku": "BZ-087",
+      "slug": "pos-mobile-thermal-printer",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Mobile POS & thermal printer app",
+      "summary": "Build a mobile cashier app connected to a Bluetooth thermal printer for transactions, receipt printing, and daily sales summaries.",
+      "priceUsd": 599,
+      "priceNote": "Starting price for 1 transaction flow and 1 mobile platform. Synchronization backend and advanced reports are scoped separately.",
+      "turnaround": "15 business days",
+      "keywords": [
+        "mobile POS app",
+        "mobile cashier",
+        "thermal printer",
+        "receipt printing",
+        "Bluetooth printer",
+        "sales transactions"
+      ],
+      "deliverables": [
+        "Transaction, product, and receipt format flow (Stage 1)",
+        "Mobile app for the agreed cashier flow",
+        "Bluetooth thermal printer integration and test receipt printing",
+        "Test-ready build, source code, and usage guide"
+      ],
+      "clientInputs": [
+        "Product list, prices, and receipt format",
+        "Thermal Bluetooth printer specification to use",
+        "Test devices and mobile platform preference"
+      ],
+      "exclusions": [
+        "Printer or hardware purchase",
+        "Multi-store backend or advanced inventory without a separate SKU",
+        "App store and hosting costs"
+      ],
+      "acceptanceCriteria": [
+        "Test transaction is recorded and receipt prints",
+        "Flow runs on the agreed Android device",
+        "Code and usage guide are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-088",
+      "slug": "health-risk-screening-monitoring",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Health risk screening & monitoring",
+      "summary": "Build a risk screening flow from questionnaires and measured data, with a monitoring dashboard for service teams or health programs.",
+      "priceUsd": 529,
+      "priceNote": "Starting price for 1 screening instrument, 1 risk model or rule set, and 1 dashboard. Not a medical diagnostic tool.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "health risk screening",
+        "health monitoring",
+        "health questionnaire",
+        "health dashboard",
+        "risk model",
+        "health machine learning"
+      ],
+      "deliverables": [
+        "Instrument, data, and user definition (Stage 1)",
+        "Questionnaire or health data input flow",
+        "Agreed risk score calculation or classification model",
+        "Monitoring dashboard, report, and clinical limit notes"
+      ],
+      "clientInputs": [
+        "Validated instrument or questionnaire if available",
+        "Anonymized sample data",
+        "Escalation rules and users who will monitor"
+      ],
+      "exclusions": [
+        "Medical diagnosis, prescriptions, or clinical actions",
+        "Patient data without consent and clear protection",
+        "Medical device certification or regulatory approval without a separate process"
+      ],
+      "acceptanceCriteria": [
+        "Risk score is produced for the agreed test data",
+        "Dashboard shows the agreed groups and indicators",
+        "Report includes usage limits and escalation references"
+      ]
+    },
+    {
+      "sku": "BZ-089",
+      "slug": "flight-fare-forecast",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Flight fare forecast",
+      "summary": "Build a flight fare forecasting model and monitoring dashboard to see trends, seasonality, and potential buying windows.",
+      "priceUsd": 229,
+      "priceNote": "Starting price for 1 route or 1 fare data series. No guarantee of price or seat availability.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "flight fare prediction",
+        "flight fare forecast",
+        "airfare analysis",
+        "travel forecast",
+        "ticket price dashboard"
+      ],
+      "deliverables": [
+        "Data sources, route coverage, and prediction horizon (Stage 1)",
+        "Data cleaning and calendar, seasonal, or route features",
+        "Forecast model and backtest with error metrics",
+        "Trend report and a refreshable dashboard or file"
+      ],
+      "clientInputs": [
+        "Historical ticket price data permitted for use",
+        "Routes and prediction horizon",
+        "Knowledge of peak periods or special events"
+      ],
+      "exclusions": [
+        "Paid price data or scraping that violates terms",
+        "Ticket booking and airline integrations",
+        "Guarantee of the lowest fare or seat availability"
+      ],
+      "acceptanceCriteria": [
+        "Time-series backtest uses correct time order",
+        "Report shows error metrics and interpretation limits",
+        "Results or dashboard can be refreshed with new data"
+      ]
+    },
+    {
+      "sku": "BZ-090",
+      "slug": "travel-api-landmark-recognition",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Travel API & landmark recognition",
+      "summary": "Connect destination data, recommendations, and image-based landmark recognition to your travel application or user experience.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 data flow or 1 landmark recognition model. Paid data sources are separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "travel API",
+        "landmark recognition",
+        "destination recommendations",
+        "travel computer vision",
+        "tourism integration",
+        "destination data"
+      ],
+      "deliverables": [
+        "API sources, destination categories, and data schema (Stage 1)",
+        "Travel API or destination database integration",
+        "Landmark recognition model or service on sample images",
+        "Endpoint documentation, response examples, and testing guide"
+      ],
+      "clientInputs": [
+        "Agreed travel API access or destination data",
+        "Sample landmark images permitted for processing",
+        "Use case and users who will consume the results"
+      ],
+      "exclusions": [
+        "Travel API or paid map data costs",
+        "Large-scale field photo collection",
+        "Accuracy guarantee for landmarks absent from the data"
+      ],
+      "acceptanceCriteria": [
+        "API returns destination data for test requests",
+        "Landmarks in test samples are recognized per the agreed schema",
+        "Endpoint documentation is available"
+      ]
+    },
+    {
+      "sku": "BZ-091",
+      "slug": "ai-gateway-setup",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "AI gateway setup & model routing",
+      "summary": "Set up a gateway to manage AI model APIs: multi-provider routing, access keys, quotas, fallbacks, and usage logging.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 gateway and 1 environment. Model, server, and AI provider costs are separate.",
+      "turnaround": "8 business days",
+      "keywords": [
+        "AI gateway",
+        "LLM gateway",
+        "model routing",
+        "AI API management",
+        "model fallback",
+        "AI cost control"
+      ],
+      "deliverables": [
+        "Model, provider, and routing policy map (Stage 1)",
+        "Gateway implementation with API key or access management",
+        "Quota, fallback, rate limit, and usage logs",
+        "Configuration, monitoring, and usage documentation"
+      ],
+      "clientInputs": [
+        "Allowed model providers and credentials",
+        "Cost, quota, and fallback policy",
+        "Server or cloud environment for deployment"
+      ],
+      "exclusions": [
+        "Token, model subscription, or hosting costs",
+        "Support and dispute handling with model providers",
+        "Long-term maintenance without an agreement"
+      ],
+      "acceptanceCriteria": [
+        "Gateway forwards test requests to the agreed model",
+        "Fallback or rate limit works in test simulation",
+        "Usage logs and documentation are available"
+      ]
+    },
+    {
+      "sku": "BZ-092",
+      "slug": "secure-mesh-network",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Secure mesh network across sites",
+      "summary": "Connect offices, servers, or remote devices in a private peer-to-peer network with controlled access and connection monitoring.",
+      "priceUsd": 299,
+      "priceNote": "Starting price for 1 network and 2 nodes. Hardware, bandwidth, and relay hosting are separate.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "mesh network",
+        "secure mesh",
+        "private network",
+        "remote access",
+        "site-to-site VPN",
+        "peer-to-peer network"
+      ],
+      "deliverables": [
+        "Node, network segment, and access policy map (Stage 1)",
+        "Private mesh network installation and configuration",
+        "Access control, peer connectivity, and basic failover testing",
+        "Operations documentation and guide to add nodes"
+      ],
+      "clientInputs": [
+        "Nodes or locations to connect",
+        "Access and network policy",
+        "Access to servers or devices for installation"
+      ],
+      "exclusions": [
+        "Hardware, bandwidth, or relay server costs",
+        "Devices that cannot install the required agent",
+        "Routine operations maintenance without an agreement"
+      ],
+      "acceptanceCriteria": [
+        "Test nodes connect within the private network",
+        "The agreed access policy is enforced",
+        "Installation and operations documentation are available"
+      ]
     }
   ]
 }

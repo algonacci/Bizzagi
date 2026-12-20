@@ -1,6 +1,6 @@
 # Bizzagi
 
-> Bizzagi is a Service-as-a-Software platform based in Jakarta under PT Algonacci Sobat Nusantara (Algo Network). Instead of selling software tools clients must operate themselves, Bizzagi sells completed, verifiable deliverables through 80 standardized SKUs (BZ-001 to BZ-080) with explicit written scopes, transparent starting prices (IDR & USD), deterministic workflows, and human-in-the-loop (HITL) quality gates.
+> Bizzagi is a Service-as-a-Software platform based in Jakarta under PT Algonacci Sobat Nusantara (Algo Network). Instead of selling software tools clients must operate themselves, Bizzagi sells completed, verifiable deliverables through 92 standardized SKUs (BZ-001 to BZ-092) with explicit written scopes, transparent starting prices (IDR & USD), deterministic workflows, and human-in-the-loop (HITL) quality gates.
 
 ## Operating Model & Guardrails
 
@@ -15,15 +15,15 @@
 
 - [Beranda (ID)](https://bizzagi.com/)
 - [Home (EN)](https://bizzagi.com/en)
-- [Katalog 80 SKU Layanan & Harga Terbuka — IDR (ID)](https://bizzagi.com/services)
-- [All 80 Productized Service SKUs & Pricing — USD (EN)](https://bizzagi.com/en/services)
+- [Katalog 92 SKU Layanan & Harga Terbuka — IDR (ID)](https://bizzagi.com/services)
+- [All 92 Productized Service SKUs & Pricing — USD (EN)](https://bizzagi.com/en/services)
 - [Ketentuan Layanan & Batas Ruang Lingkup (ID)](https://bizzagi.com/terms)
 - [Service Terms & Scope Boundaries (EN)](https://bizzagi.com/en/terms)
 - [Portofolio / Portfolio](https://bizzagi.com/#portfolio)
 - [Kontak / Contact](https://bizzagi.com/#contact)
 - [Blog (ID)](https://bizzagi.com/blog)
 
-## Productized Service Catalog (80 SKUs — IDR & USD)
+## Productized Service Catalog (92 SKUs — IDR & USD)
 
 ### 01. Web & App Engineering
 - BZ-001 Landing page design service (`3 days`): [ID — Mulai Rp 750.000](https://bizzagi.com/services/one-page-landing-page) | [EN — From $49](https://bizzagi.com/en/services/one-page-landing-page)
@@ -43,6 +43,10 @@
 - BZ-075 Prototype testing & documentation (`7 days`): [ID: Mulai Rp 6.000.000](https://bizzagi.com/services/prototype-testing-documentation) | [EN: From $399](https://bizzagi.com/en/services/prototype-testing-documentation)
 - BZ-077 Timekeeper & workforce app (`30 days`): [ID: Mulai Rp 7.000.000](https://bizzagi.com/services/workforce-timekeeper-app) | [EN: From $449](https://bizzagi.com/en/services/workforce-timekeeper-app)
 - BZ-078 Electrical wiring schematic (`2 days`): [ID: Mulai Rp 200.000](https://bizzagi.com/services/electrical-wiring-schematic) | [EN: From $19](https://bizzagi.com/en/services/electrical-wiring-schematic)
+- BZ-084 Metadata cleanup & file optimization (`3 days`): [ID: Mulai Rp 750.000](https://bizzagi.com/services/document-media-hygiene) | [EN: From $49](https://bizzagi.com/en/services/document-media-hygiene)
+- BZ-086 Event & conference microsite (`7 days`): [ID: Mulai Rp 4.000.000](https://bizzagi.com/services/event-microsite) | [EN: From $259](https://bizzagi.com/en/services/event-microsite)
+- BZ-087 Mobile POS & thermal printer app (`15 days`): [ID: Mulai Rp 9.500.000](https://bizzagi.com/services/pos-mobile-thermal-printer) | [EN: From $599](https://bizzagi.com/en/services/pos-mobile-thermal-printer)
+- BZ-092 Secure mesh network across sites (`7 days`): [ID: Mulai Rp 4.500.000](https://bizzagi.com/services/secure-mesh-network) | [EN: From $299](https://bizzagi.com/en/services/secure-mesh-network)
 
 ### 02. Growth & Digital Operations
 - BZ-007 Technical SEO + GEO audit & implementation (`4 days`): [ID — Mulai Rp 1.500.000](https://bizzagi.com/services/technical-seo-audit) | [EN — From $99](https://bizzagi.com/en/services/technical-seo-audit)
@@ -91,6 +95,10 @@
 - BZ-051 AI tracing & observability integration (`6 days`): [ID: Mulai Rp 3.500.000](https://bizzagi.com/services/ai-observability-tracing) | [EN: From $229](https://bizzagi.com/en/services/ai-observability-tracing)
 - BZ-052 AI coding agent setup & customization (`5 days`): [ID: Mulai Rp 4.000.000](https://bizzagi.com/services/ai-coding-agent-setup) | [EN: From $259](https://bizzagi.com/en/services/ai-coding-agent-setup)
 - BZ-079 WhatsApp CRM & AI implementation (`20 days`): [ID: Mulai Rp 7.500.000](https://bizzagi.com/services/whatsapp-crm-implementation) | [EN: From $449](https://bizzagi.com/en/services/whatsapp-crm-implementation)
+- BZ-081 AI-assisted code quality review (`5 days`): [ID: Mulai Rp 4.500.000](https://bizzagi.com/services/ai-code-review) | [EN: From $299](https://bizzagi.com/en/services/ai-code-review)
+- BZ-082 AI agent code execution sandbox (`10 days`): [ID: Mulai Rp 12.500.000](https://bizzagi.com/services/ai-agent-sandbox-runtime) | [EN: From $799](https://bizzagi.com/en/services/ai-agent-sandbox-runtime)
+- BZ-083 PRD & product docs generator (`5 days`): [ID: Mulai Rp 2.500.000](https://bizzagi.com/services/prd-product-docs-generator) | [EN: From $159](https://bizzagi.com/en/services/prd-product-docs-generator)
+- BZ-091 AI gateway setup & model routing (`8 days`): [ID: Mulai Rp 6.000.000](https://bizzagi.com/services/ai-gateway-setup) | [EN: From $399](https://bizzagi.com/en/services/ai-gateway-setup)
 
 ### 06. Data & AI Engineering
 - BZ-029 Financial distress & recovery model (`14 days`): [ID: Mulai Rp 6.500.000](https://bizzagi.com/services/financial-distress-recovery-model) | [EN: From $399](https://bizzagi.com/en/services/financial-distress-recovery-model)
@@ -114,6 +122,10 @@
 - BZ-074 Image dataset collection & labeling (`7 days`): [ID: Mulai Rp 4.000.000](https://bizzagi.com/services/image-dataset-collection) | [EN: From $259](https://bizzagi.com/en/services/image-dataset-collection)
 - BZ-076 Sports analytics & dashboard (`7 days`): [ID: Mulai Rp 3.000.000](https://bizzagi.com/services/sports-analytics-dashboard) | [EN: From $199](https://bizzagi.com/en/services/sports-analytics-dashboard)
 - BZ-080 ID card OCR API (`1 day`): [ID: Mulai Rp 300](https://bizzagi.com/services/api-ocr-ktp) | [EN: From $0.02](https://bizzagi.com/en/services/api-ocr-ktp)
+- BZ-085 Data pipeline & worker API (`10 days`): [ID: Mulai Rp 4.500.000](https://bizzagi.com/services/data-pipeline-worker-api) | [EN: From $299](https://bizzagi.com/en/services/data-pipeline-worker-api)
+- BZ-088 Health risk screening & monitoring (`10 days`): [ID: Mulai Rp 8.500.000](https://bizzagi.com/services/health-risk-screening-monitoring) | [EN: From $529](https://bizzagi.com/en/services/health-risk-screening-monitoring)
+- BZ-089 Flight fare forecast (`7 days`): [ID: Mulai Rp 3.500.000](https://bizzagi.com/services/flight-fare-forecast) | [EN: From $229](https://bizzagi.com/en/services/flight-fare-forecast)
+- BZ-090 Travel API & landmark recognition (`7 days`): [ID: Mulai Rp 4.500.000](https://bizzagi.com/services/travel-api-landmark-recognition) | [EN: From $299](https://bizzagi.com/en/services/travel-api-landmark-recognition)
 
 ### 07. AI Consulting & Training
 - BZ-065 Corporate AI training & mentoring (`2 days per topic`): [ID: Mulai Rp 2.000.000](https://bizzagi.com/services/corporate-ai-training) | [EN: From $129](https://bizzagi.com/en/services/corporate-ai-training)

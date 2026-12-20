@@ -3161,6 +3161,485 @@
         "Respons JSON memuat field KTP yang disepakati pada sampel uji",
         "Dokumentasi endpoint dan kuota tersedia"
       ]
+    },
+    {
+      "sku": "BZ-081",
+      "slug": "ai-code-review",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Audit kualitas kode berbasis AI",
+      "summary": "Periksa repositori dengan bantuan AI untuk menemukan bug, risiko perubahan, duplikasi, dan utang teknis, lalu terima prioritas perbaikan yang bisa ditindaklanjuti.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 repositori dan 1 siklus audit. Perbaikan kode dihitung terpisah.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "audit kode",
+        "code review",
+        "kualitas kode",
+        "AI code review",
+        "utang teknis",
+        "review repositori"
+      ],
+      "deliverables": [
+        "Ruang lingkup repositori, branch, dan fokus audit (Tahap 1)",
+        "Review otomatis dan manual berbantuan AI untuk bug, risiko, dan duplikasi",
+        "Laporan temuan dengan tingkat keparahan, lokasi, dan saran perbaikan",
+        "Daftar prioritas perbaikan dan sesi pembahasan temuan"
+      ],
+      "clientInputs": [
+        "Akses baca ke repositori yang akan diaudit",
+        "Daftar fitur atau modul kritis yang diprioritaskan",
+        "Konteks singkat tentang arsitektur dan alur kerja tim"
+      ],
+      "exclusions": [
+        "Perbaikan kode di luar cakupan audit",
+        "Audit keamanan penetrasi (lihat SKU security audit)",
+        "Jaminan tidak ada bug setelah perbaikan"
+      ],
+      "acceptanceCriteria": [
+        "Repositori dan fokus audit yang disepakati diperiksa",
+        "Temuan menunjuk lokasi dan bukti yang dapat diperiksa",
+        "Laporan prioritas dan sesi pembahasan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-082",
+      "slug": "ai-agent-sandbox-runtime",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Sandbox eksekusi kode AI agent",
+      "summary": "Sediakan lingkungan terisolasi agar AI agent bisa menjalankan kode dan alat dengan aman, lengkap dengan batas akses, log, dan pembersihan otomatis.",
+      "priceIdr": 12500000,
+      "priceNote": "Harga awal untuk 1 runtime sandbox di 1 lingkungan. Pemeliharaan operasional dihitung terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "sandbox AI",
+        "eksekusi kode",
+        "AI agent",
+        "isolasi runtime",
+        "gVisor",
+        "keamanan agent"
+      ],
+      "deliverables": [
+        "Arsitektur isolasi, batas akses, dan kebijakan runtime (Tahap 1)",
+        "Implementasi sandbox untuk eksekusi kode atau perintah tool",
+        "Pembatasan resource, log aktivitas, dan pembersihan sesi",
+        "Panduan deployment, pemantauan, dan uji keamanan dasar"
+      ],
+      "clientInputs": [
+        "Daftar perintah atau jenis kode yang perlu dijalankan",
+        "Kebijakan akses, jaringan, dan kredensial",
+        "Lingkungan server atau container untuk deployment"
+      ],
+      "exclusions": [
+        "Biaya server, container, atau layanan cloud",
+        "Jaminan keamanan absolut atas kode yang dijalankan",
+        "Dukungan operasional 24 jam tanpa perjanjian"
+      ],
+      "acceptanceCriteria": [
+        "Sandbox menjalankan skenario uji yang disepakati dalam batas isolasi",
+        "Log dan pembersihan sesi berfungsi",
+        "Dokumentasi deployment dan operasi diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-083",
+      "slug": "prd-product-docs-generator",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Generator PRD & dokumen produk",
+      "summary": "Otomatiskan penyusunan draft PRD, user story, dan dokumen produk dari catatan rapat atau brief, lalu tinjau hasilnya sebelum disimpan.",
+      "priceIdr": 2500000,
+      "priceNote": "Harga awal untuk 1 alur dokumen dan 1 format PRD.",
+      "turnaround": "5 hari kerja",
+      "keywords": [
+        "generator PRD",
+        "dokumen produk",
+        "product requirements",
+        "user story",
+        "otomasi dokumentasi",
+        "AI product docs"
+      ],
+      "deliverables": [
+        "Template PRD, struktur bagian, dan format masukan (Tahap 1)",
+        "Alur ekstraksi brief atau nota menjadi draft dokumen terstruktur",
+        "Pemeriksaan kelengkapan bagian dan penanda asumsi",
+        "Contoh dokumen, panduan peninjauan, dan cara menyimpan hasil"
+      ],
+      "clientInputs": [
+        "Contoh brief, notulen, atau dokumen PRD yang ada",
+        "Pilihan format dan daftar bagian wajib",
+        "Contoh keluaran yang dianggap baik"
+      ],
+      "exclusions": [
+        "Biaya API model bahasa",
+        "Jaminan dokumen bebas kesalahan tanpa peninjauan manusia",
+        "Keputusan produk atau prioritas bisnis"
+      ],
+      "acceptanceCriteria": [
+        "Alur menghasilkan draft untuk contoh masukan yang disepakati",
+        "Bagian wajib dan penanda asumsi muncul",
+        "Panduan penggunaan tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-084",
+      "slug": "document-media-hygiene",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Pembersihan metadata & optimasi file",
+      "summary": "Rapikan aset digital sebelum dipublikasikan: hapus metadata sensitif, kompres file, dan konversi format gambar atau dokumen dalam batch.",
+      "priceIdr": 750000,
+      "priceNote": "Harga awal untuk 1 jenis aset dan 1 paket pemrosesan batch. Cakupan jumlah file diatur dalam ruang lingkup.",
+      "turnaround": "3 hari kerja",
+      "keywords": [
+        "pembersihan EXIF",
+        "metadata foto",
+        "kompresi dokumen",
+        "optimasi gambar",
+        "konversi WebP",
+        "privasi file"
+      ],
+      "deliverables": [
+        "Jenis aset, daftar metadata, dan format keluaran (Tahap 1)",
+        "Alur pemeriksaan dan pembersihan metadata sensitif",
+        "Kompresi atau konversi batch sesuai format yang disepakati",
+        "Pemeriksaan acak hasil pemrosesan dan panduan penggunaan"
+      ],
+      "clientInputs": [
+        "Contoh aset yang boleh diproses",
+        "Daftar metadata yang harus dihapus atau dipertahankan",
+        "Target ukuran atau format keluaran"
+      ],
+      "exclusions": [
+        "Aset dengan data pribadi atau hak cipta tanpa izin",
+        "Penghapusan metadata dari backup yang tidak diproses",
+        "Jaminan kualitas visual tanpa pemeriksaan pengguna"
+      ],
+      "acceptanceCriteria": [
+        "Metadata yang diminta terhapus pada sampel periksa",
+        "File dapat dibuka dalam format yang disepakati",
+        "Laporan hasil pemrosesan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-085",
+      "slug": "data-pipeline-worker-api",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Data pipeline & worker API",
+      "summary": "Bangun alur pengumpulan, pembersihan, dan pemrosesan data yang berjalan sebagai worker atau API Python agar tugas berulang tidak lagi manual.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 pipeline dan 1 sumber data. Integrasi tambahan dihitung terpisah.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "data pipeline",
+        "worker API",
+        "FastAPI",
+        "otomasi data",
+        "pemrosesan batch",
+        "backend Python"
+      ],
+      "deliverables": [
+        "Pemetaan sumber, skema data, dan jadwal proses (Tahap 1)",
+        "Implementasi worker, antrean tugas, dan endpoint API dasar",
+        "Validasi data, penanganan error, dan log eksekusi",
+        "Panduan deployment, konfigurasi, dan uji coba"
+      ],
+      "clientInputs": [
+        "Akses sumber data dan contoh isi data",
+        "Aturan transformasi atau pembersihan yang dibutuhkan",
+        "Lingkungan server atau container untuk deployment"
+      ],
+      "exclusions": [
+        "Biaya server, database, atau layanan cloud",
+        "Sumber data berbayar",
+        "Dukungan operasional berkala tanpa perjanjian"
+      ],
+      "acceptanceCriteria": [
+        "Pipeline berjalan pada data uji yang disepakati",
+        "Error dan tugas gagal tercatat",
+        "Dokumentasi deployment tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-086",
+      "slug": "event-microsite",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Microsite acara & konferensi",
+      "summary": "Buat microsite acara yang informatif: jadwal, pembicara, info lokasi, pendaftaran, dan konten pasca-acara dalam satu halaman cepat.",
+      "priceIdr": 4000000,
+      "priceNote": "Harga awal untuk 1 halaman acara dengan 1 paket fitur inti. Integrasi tiket atau pembayaran dihitung terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "website acara",
+        "microsite konferensi",
+        "landing page event",
+        "jadwal pembicara",
+        "registrasi acara",
+        "website seminar"
+      ],
+      "deliverables": [
+        "Struktur informasi acara, konten, dan fitur (Tahap 1)",
+        "Desain dan implementasi microsite responsif",
+        "Halaman jadwal, pembicara, dan pendaftaran atau tautan tiket",
+        "SEO dasar, pengujian lintas perangkat, dan panduan pembaruan konten"
+      ],
+      "clientInputs": [
+        "Tema, jadwal, daftar pembicara, dan materi acara",
+        "Logo dan aset visual",
+        "Tautan pendaftaran atau sistem tiket yang dipakai"
+      ],
+      "exclusions": [
+        "Biaya domain, hosting, atau platform tiket",
+        "Transaksi pembayaran dan integrasi tiket di luar scope",
+        "Live streaming acara"
+      ],
+      "acceptanceCriteria": [
+        "Halaman prioritas tampil dengan informasi acara yang disepakati",
+        "Formulir atau tautan pendaftaran berfungsi pada uji coba",
+        "Panduan pembaruan konten diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-087",
+      "slug": "pos-mobile-thermal-printer",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Aplikasi kasir mobile & printer thermal",
+      "summary": "Bangun aplikasi kasir mobile yang terhubung ke printer thermal Bluetooth untuk transaksi, cetak struk, dan rekap penjualan harian.",
+      "priceIdr": 9500000,
+      "priceNote": "Harga awal untuk 1 alur transaksi dan 1 platform mobile. Backend sinkronisasi dan laporan lanjutan dihitung terpisah.",
+      "turnaround": "15 hari kerja",
+      "keywords": [
+        "aplikasi kasir mobile",
+        "POS mobile",
+        "printer thermal",
+        "cetak struk",
+        "Bluetooth printer",
+        "transaksi penjualan"
+      ],
+      "deliverables": [
+        "Alur transaksi, produk, dan format struk (Tahap 1)",
+        "Aplikasi mobile untuk alur kasir yang disepakati",
+        "Integrasi printer thermal Bluetooth dan cetak struk uji",
+        "Build siap uji, kode sumber, dan panduan penggunaan"
+      ],
+      "clientInputs": [
+        "Daftar produk, harga, dan format struk",
+        "Spesifikasi printer thermal Bluetooth yang digunakan",
+        "Perangkat uji dan preferensi platform mobile"
+      ],
+      "exclusions": [
+        "Pembelian printer atau perangkat keras",
+        "Backend multi-toko atau inventaris lanjutan tanpa SKU terpisah",
+        "Biaya toko aplikasi dan hosting"
+      ],
+      "acceptanceCriteria": [
+        "Transaksi uji tercatat dan struk tercetak",
+        "Alur berjalan pada perangkat Android yang disepakati",
+        "Kode dan panduan penggunaan diserahkan"
+      ]
+    },
+    {
+      "sku": "BZ-088",
+      "slug": "health-risk-screening-monitoring",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Skrining risiko kesehatan & monitoring",
+      "summary": "Bangun alur skrining risiko berbasis kuesioner dan data terukur, dengan dashboard pemantauan untuk tim layanan atau program kesehatan.",
+      "priceIdr": 8500000,
+      "priceNote": "Harga awal untuk 1 instrumen skrining, 1 model atau aturan risiko, dan 1 dashboard. Bukan alat diagnosis medis.",
+      "turnaround": "10 hari kerja",
+      "keywords": [
+        "skrining risiko kesehatan",
+        "monitoring kesehatan",
+        "kuesioner kesehatan",
+        "dashboard kesehatan",
+        "model risiko",
+        "machine learning kesehatan"
+      ],
+      "deliverables": [
+        "Definisi instrumen, data, dan pengguna (Tahap 1)",
+        "Alur pengisian kuesioner atau input data kesehatan",
+        "Perhitungan skor atau model klasifikasi risiko yang disepakati",
+        "Dashboard pemantauan, laporan, dan catatan batas klinis"
+      ],
+      "clientInputs": [
+        "Instrumen atau kuesioner yang sudah tervalidasi bila ada",
+        "Data contoh yang sudah dianonimkan",
+        "Aturan eskalasi dan pengguna yang akan memantau"
+      ],
+      "exclusions": [
+        "Diagnosis medis, resep, atau tindakan klinis",
+        "Data pasien tanpa izin dan perlindungan yang jelas",
+        "Sertifikasi alat kesehatan atau regulasi tanpa proses terpisah"
+      ],
+      "acceptanceCriteria": [
+        "Skor risiko keluar untuk data uji yang disepakati",
+        "Dashboard menampilkan kelompok dan indikator yang disepakati",
+        "Laporan berisi batas penggunaan dan rujukan eskalasi"
+      ]
+    },
+    {
+      "sku": "BZ-089",
+      "slug": "flight-fare-forecast",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Prediksi harga tiket pesawat",
+      "summary": "Susun model dan dashboard pemantauan harga tiket pesawat untuk melihat tren, musim, dan peluang waktu pembelian.",
+      "priceIdr": 3500000,
+      "priceNote": "Harga awal untuk 1 rute atau 1 seri data harga. Bukan jaminan harga atau ketersediaan tiket.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "prediksi harga tiket",
+        "flight fare forecast",
+        "analisis harga penerbangan",
+        "forecast travel",
+        "dashboard harga tiket"
+      ],
+      "deliverables": [
+        "Sumber data, cakupan rute, dan horizon prediksi (Tahap 1)",
+        "Pembersihan data dan fitur kalender, musim, atau rute",
+        "Model forecast dan backtest dengan metrik error",
+        "Laporan tren dan dashboard atau file yang bisa diperbarui"
+      ],
+      "clientInputs": [
+        "Data historis harga tiket yang boleh digunakan",
+        "Daftar rute dan horizon prediksi",
+        "Pengetahuan tentang periode ramai atau event khusus"
+      ],
+      "exclusions": [
+        "Data harga berbayar atau scraping yang melanggar ketentuan",
+        "Pemesanan tiket dan integrasi maskapai",
+        "Jaminan harga terendah atau ketersediaan kursi"
+      ],
+      "acceptanceCriteria": [
+        "Backtest time series memakai urutan waktu yang benar",
+        "Laporan menunjukkan metrik error dan batas interpretasi",
+        "Hasil atau dashboard dapat diperbarui dengan data baru"
+      ]
+    },
+    {
+      "sku": "BZ-090",
+      "slug": "travel-api-landmark-recognition",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "API wisata & pengenalan landmark",
+      "summary": "Hubungkan data destinasi, rekomendasi, dan pengenalan landmark dari gambar ke aplikasi perjalanan atau pengalaman pengguna Anda.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 alur data atau 1 model pengenalan landmark. Sumber data berbayar dipisahkan.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "API wisata",
+        "pengenalan landmark",
+        "travel API",
+        "rekomendasi destinasi",
+        "computer vision travel",
+        "integrasi pariwisata"
+      ],
+      "deliverables": [
+        "Sumber API, kategori destinasi, dan skema data (Tahap 1)",
+        "Integrasi API perjalanan atau basis data destinasi",
+        "Model atau layanan pengenalan landmark pada sampel gambar",
+        "Dokumentasi endpoint, contoh respons, dan panduan pengujian"
+      ],
+      "clientInputs": [
+        "Akses API wisata atau data destinasi yang disepakati",
+        "Sampel gambar landmark yang boleh diproses",
+        "Use case dan pengguna yang akan memakai hasilnya"
+      ],
+      "exclusions": [
+        "Biaya API perjalanan atau data peta berbayar",
+        "Pengumpulan foto lapangan skala besar",
+        "Jaminan akurasi untuk landmark yang tidak ada di data"
+      ],
+      "acceptanceCriteria": [
+        "API mengembalikan data destinasi pada permintaan uji",
+        "Landmark pada sampel uji dikenali sesuai skema yang disepakati",
+        "Dokumentasi endpoint tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-091",
+      "slug": "ai-gateway-setup",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "Setup AI gateway & routing model",
+      "summary": "Pasang gateway untuk mengelola API model AI: routing beberapa penyedia, kunci akses, kuota, fallback, dan pencatatan pemakaian.",
+      "priceIdr": 6000000,
+      "priceNote": "Harga awal untuk 1 gateway dan 1 lingkungan. Biaya model, server, dan penyedia AI terpisah.",
+      "turnaround": "8 hari kerja",
+      "keywords": [
+        "AI gateway",
+        "LLM gateway",
+        "routing model",
+        "manajemen API AI",
+        "fallback model",
+        "kontrol biaya AI"
+      ],
+      "deliverables": [
+        "Peta model, penyedia, dan kebijakan routing (Tahap 1)",
+        "Implementasi gateway dengan pengelolaan API key atau akses",
+        "Kuota, fallback, rate limit, dan log pemakaian",
+        "Dokumentasi konfigurasi, pemantauan, dan panduan penggunaan"
+      ],
+      "clientInputs": [
+        "Daftar penyedia model dan kredensial yang diizinkan",
+        "Kebijakan biaya, kuota, dan fallback",
+        "Lingkungan server atau cloud untuk deployment"
+      ],
+      "exclusions": [
+        "Biaya token, langganan model, atau hosting",
+        "Dukungan dan penyelesaian sengketa dengan penyedia model",
+        "Pemeliharaan jangka panjang tanpa perjanjian"
+      ],
+      "acceptanceCriteria": [
+        "Gateway meneruskan permintaan uji ke model yang disepakati",
+        "Fallback atau rate limit berfungsi pada simulasi uji",
+        "Log pemakaian dan dokumentasi tersedia"
+      ]
+    },
+    {
+      "sku": "BZ-092",
+      "slug": "secure-mesh-network",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Jaringan mesh aman antar lokasi",
+      "summary": "Hubungkan kantor, server, atau perangkat jarak jauh dalam jaringan privat peer-to-peer dengan akses terkontrol dan pemantauan koneksi.",
+      "priceIdr": 4500000,
+      "priceNote": "Harga awal untuk 1 jaringan dan 2 node. Perangkat keras, bandwidth, dan hosting relay terpisah.",
+      "turnaround": "7 hari kerja",
+      "keywords": [
+        "jaringan mesh",
+        "secure mesh",
+        "jaringan privat",
+        "remote access",
+        "VPN antar kantor",
+        "peer-to-peer network"
+      ],
+      "deliverables": [
+        "Peta node, segmen jaringan, dan kebijakan akses (Tahap 1)",
+        "Instalasi dan konfigurasi jaringan mesh privat",
+        "Kontrol akses, koneksi peer, dan pengujian failover dasar",
+        "Dokumentasi operasional dan panduan menambah node"
+      ],
+      "clientInputs": [
+        "Daftar node atau lokasi yang akan dihubungkan",
+        "Kebijakan akses dan jaringan yang dipakai",
+        "Akses ke server atau perangkat untuk instalasi"
+      ],
+      "exclusions": [
+        "Biaya perangkat keras, bandwidth, atau server relay",
+        "Perangkat yang tidak bisa dipasang agen khusus",
+        "Pemeliharaan operasional rutin tanpa perjanjian"
+      ],
+      "acceptanceCriteria": [
+        "Node uji dapat terhubung dalam jaringan privat",
+        "Kebijakan akses yang disepakati berlaku",
+        "Dokumentasi instalasi dan operasi tersedia"
+      ]
     }
   ]
 }
