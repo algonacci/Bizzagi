@@ -4,7 +4,7 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
-        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
@@ -13,7 +13,7 @@
         <xhtml:link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
-        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
@@ -1063,9 +1063,21 @@
     </url>
     <url>
         <loc>https://bizzagi.com/blog</loc>
-        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/template-auto-reply-shopee</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://bizzagi.com/blog/template-balasan-ulasan-shopee</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
     </url>
     <url>
         <loc>https://bizzagi.com/blog/chatbot-whatsapp-ke-admin</loc>

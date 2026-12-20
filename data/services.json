@@ -83,7 +83,7 @@
       "name": "Web & App Engineering",
       "shortName": "Web & App",
       "icon": "ri-code-s-slash-line",
-      "description": "Landing page, halaman peluncuran produk, situs perusahaan, aplikasi web MVP, hingga setup hosting dan optimasi kecepatan."
+      "description": "Landing page, halaman peluncuran produk, website company profile, aplikasi web MVP, hingga setup hosting dan optimasi kecepatan."
     },
     {
       "id": "growth-digital-ops",
@@ -124,15 +124,15 @@
       "slug": "one-page-landing-page",
       "category": "web-app-engineering",
       "featured": true,
-      "title": "Landing page satu halaman",
-      "summary": "Halaman web fokus konversi yang menjelaskan penawaran Anda secara jelas dan mendorong calon klien langsung menghubungi atau memesan.",
+      "title": "Jasa landing page satu halaman",
+      "summary": "Jasa landing page satu halaman yang menjelaskan penawaran Anda dengan jelas dan mendorong calon klien menghubungi atau memesan.",
       "priceIdr": 750000,
       "priceNote": "Harga awal. Domain dan hosting berbayar tidak termasuk.",
       "turnaround": "3 hari kerja",
-      "keywords": ["landing page", "one page", "website", "konversi", "promosi", "halaman jualan"],
+      "keywords": ["jasa landing page", "landing page", "landing page satu halaman", "one page", "website", "konversi", "promosi", "halaman jualan"],
       "deliverables": [
-        "Kerangka tertulis struktur halaman dan alur pesan (Tahap 1)",
-        "Desain dan kode HTML/CSS/JS responsif untuk ponsel dan desktop",
+        "Kerangka tertulis struktur landing page dan alur pesan (Tahap 1)",
+        "Desain dan kode landing page HTML/CSS/JS responsif untuk ponsel dan desktop",
         "Tag dasar SEO (title, meta description, Open Graph, canonical)",
         "Integrasi tombol CTA WhatsApp atau tautan formulir order",
         "Panduan deployment atau setup awal ke Vercel / Netlify"
@@ -192,14 +192,14 @@
       "slug": "company-profile-website",
       "category": "web-app-engineering",
       "featured": true,
-      "title": "Website company profile multi-halaman",
-      "summary": "Situs perusahaan cepat dan profesional (hingga 5 halaman) yang siap tampil kredibel di Google maupun mesin pencari AI.",
+      "title": "Jasa pembuatan website company profile",
+      "summary": "Jasa pembuatan company profile: website company profile cepat hingga 5 halaman, siap ditemukan di Google dan mesin pencari AI.",
       "priceIdr": 2500000,
       "priceNote": "Harga awal untuk hingga 5 halaman inti. Domain tidak termasuk.",
       "turnaround": "7 hari kerja",
-      "keywords": ["company profile", "compro", "website perusahaan", "multi halaman", "web development"],
+      "keywords": ["jasa pembuatan website company profile", "jasa pembuatan company profile", "website company profile", "company profile", "compro", "website perusahaan", "multi halaman", "web development"],
       "deliverables": [
-        "Arsitektur informasi & kerangka tertulis hingga 5 halaman (Beranda, Tentang, Layanan, Portofolio, Kontak)",
+        "Arsitektur informasi & kerangka tertulis hingga 5 halaman untuk website company profile Anda (Beranda, Tentang, Layanan, Portofolio, Kontak)",
         "Build web statis/modern responsif dengan kecepatan tinggi",
         "Konfigurasi SEO & GEO dasar: sitemap.xml, robots.txt, llms.txt, dan Organization JSON-LD",
         "Integrasi kontak WhatsApp, peta lokasi, dan formulir pertanyaan",
@@ -266,6 +266,12 @@
       "priceNote": "Harga awal untuk 1 alur bisnis inti (hingga 4 modul CRUD + login).",
       "turnaround": "14 hari kerja",
       "keywords": ["web app", "mvp", "dashboard", "aplikasi web", "crud", "internal tool", "portal"],
+      "partnerRef": {
+        "title": "Butuh aplikasi web dinamis dengan CRUD dan database?",
+        "text": "Megalogic mengerjakan aplikasi web dinamis dengan CRUD dan database. Bizzagi dapat meneruskan kebutuhan Anda ke unit tersebut.",
+        "cta": "Lihat layanan Megalogic",
+        "href": "https://megalogic.id/"
+      },
       "deliverables": [
         "Dokumen spesifikasi teknis, skema database, dan wireframe alur utama (Tahap 1)",
         "Aplikasi web full-stack dengan autentikasi pengguna dan role dasar",
