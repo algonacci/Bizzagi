@@ -4,6 +4,11 @@ description: Cara memilih nama toko yang bagus untuk toko online: ide dari kata 
 date: 2026-12-20
 keyword: nama toko yang bagus
 cover_query: small business shop sign creative
+cover: https://images.unsplash.com/photo-1747309881519-8a53eb2ab3b5?crop=entropy
+cover_alt: "Papan nama kedai kopi dengan tulisan besar di atas pintu masuk"
+cover_author: "yiyun lu"
+cover_author_url: https://unsplash.com/@yiyunyi?utm_source=bizzagi&utm_medium=referral
+cover_source_url: https://unsplash.com/photos/a-coffee-shop-sign-is-displayed-BCWyxXX3aLM?utm_source=bizzagi&utm_medium=referral
 ---
 
 Nama toko adalah kalimat pertama yang membuat calon pembeli membayangkan isi toko Anda. Nama yang bagus terdengar wajar saat diucapkan, mudah ditulis, dan tidak membuat orang bertanya "itu tulisannya bagaimana?". Sebelum memilih dari daftar ide, ketahui dulu bahwa di Shopee ada dua hal berbeda: nama toko dan username.

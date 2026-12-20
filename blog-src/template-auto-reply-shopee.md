@@ -4,6 +4,11 @@ description: Contoh kata-kata auto reply Shopee untuk sapaan dan jam libur, plus
 date: 2026-12-20
 keyword: contoh kata-kata auto reply shopee
 cover_query: online seller packing orders phone
+cover: https://images.unsplash.com/photo-1753162657634-454a046ea091?crop=entropy
+cover_alt: "Perancang busana tersenyum sambil menelepon di depan laptop"
+cover_author: "Vitaly Gariev"
+cover_author_url: https://unsplash.com/@silverkblack?utm_source=bizzagi&utm_medium=referral
+cover_source_url: https://unsplash.com/photos/fashion-designer-works-on-laptop-while-talking-on-phone-LiemRwKUtS0?utm_source=bizzagi&utm_medium=referral
 ---
 
 Pembeli sering mengirim pertanyaan yang sama: stok masih ada, ukuran mana yang cocok, atau kapan paket dikirim. Di Shopee, Auto-reply adalah balasan otomatis yang terkirim saat pembeli memulai chat. Untuk pertanyaan yang sering berulang, admin bisa menyimpan kalimat siap pakai di Template Pesan atau mengelompokkan pertanyaan populer di FAQ. Ketiganya termasuk fitur Asisten Chat menurut [Pusat Edukasi Penjual Shopee](https://seller.shopee.co.id/edu/article/1817/menyesuaikan-pengaturan-chat).

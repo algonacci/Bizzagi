@@ -4,6 +4,11 @@ description: ROAS adalah rasio omzet terhadap biaya iklan. Pelajari rumus ROAS, 
 date: 2026-12-20
 keyword: roas adalah
 cover_query: online seller reviewing ads dashboard laptop
+cover: https://images.unsplash.com/photo-1758876202980-0a28b744fb24?crop=entropy
+cover_alt: "Dua rekan mendiskusikan grafik data di layar laptop"
+cover_author: "Vitaly Gariev"
+cover_author_url: https://unsplash.com/@silverkblack?utm_source=bizzagi&utm_medium=referral
+cover_source_url: https://unsplash.com/photos/two-colleagues-discussing-data-on-a-laptop-screen-1FzEg5g7vt0?utm_source=bizzagi&utm_medium=referral
 ---
 
 ROAS adalah singkatan dari Return on Advertising Spend. Pusat Edukasi Penjual Shopee menyebut ROAS sebagai metrik untuk mengukur seberapa efektif biaya iklan Anda. ROAS menunjukkan berapa pendapatan yang Anda dapatkan dari setiap Rp1 biaya iklan. Dalam laporan Iklan Shopee, metrik ini membantu melihat apakah uang iklan berputar menjadi penjualan.

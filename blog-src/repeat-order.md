@@ -4,6 +4,11 @@ description: Repeat order adalah pembelian ulang oleh pelanggan yang sama. Pelaj
 date: 2026-12-20
 keyword: repeat order
 cover_query: online seller packing returning customer orders
+cover: https://images.unsplash.com/photo-1449247666642-264389f5f5b1?crop=entropy
+cover_alt: "Orang memegang kotak paket di atas meja dengan laptop di belakang"
+cover_author: "Bench Accounting"
+cover_author_url: https://unsplash.com/@benchaccounting?utm_source=bizzagi&utm_medium=referral
+cover_source_url: https://unsplash.com/photos/person-holding-cardboard-box-on-table-MGaFENpDCsw?utm_source=bizzagi&utm_medium=referral
 ---
 
 Repeat order adalah pembelian ulang yang dilakukan pelanggan yang sama di toko yang sama. Pembeli yang datang kedua kali sudah pernah mencoba produk Anda. Ia kembali karena ada alasan yang cukup: produknya cocok, harganya masuk, atau layanannya membuat ia percaya. Menjaga pembeli seperti ini penting karena Anda tidak perlu memulai perkenalan dari nol.
