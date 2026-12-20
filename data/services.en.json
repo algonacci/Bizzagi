@@ -124,6 +124,14 @@
       "shortName": "Data & AI",
       "icon": "ri-database-2-line",
       "description": "Financial risk models, time-series forecasting, computer vision, OCR, speech analytics, recommendation systems, and data dashboards for business decisions."
+    },
+    {
+      "id": "ai-consulting-training",
+      "index": "07",
+      "name": "AI Consulting & Training",
+      "shortName": "AI Consulting",
+      "icon": "ri-lightbulb-line",
+      "description": "AI consulting, PRD development, corporate training, private mentoring, and webinars for practical AI adoption."
     }
   ],
   "services": [
@@ -2392,6 +2400,766 @@
         "Core module flow works with the agreed test data",
         "User roles and access permissions are set",
         "User guide and go-live notes are available"
+      ]
+    },
+    {
+      "sku": "BZ-062",
+      "slug": "website-maintenance-retainer",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Monthly website maintenance",
+      "summary": "Keep an existing website healthy with routine updates, monitoring, backups, and small fixes.",
+      "priceUsd": 19,
+      "priceNote": "Starting price per month for 1 website. Major feature changes are scoped separately.",
+      "turnaround": "3 business days",
+      "keywords": [
+        "website maintenance",
+        "website support",
+        "website backup",
+        "uptime monitoring",
+        "web upkeep",
+        "maintenance retainer"
+      ],
+      "deliverables": [
+        "Monthly maintenance plan and work scope (Stage 1)",
+        "Security, plugin, or dependency updates within scope",
+        "Scheduled backups and a basic restore check",
+        "Monthly work report and small bug fixes"
+      ],
+      "clientInputs": [
+        "Frontend, backend, or hosting access required for the work",
+        "List of small content changes and prioritized fixes",
+        "Agreed working hours and intervention limits"
+      ],
+      "exclusions": [
+        "New feature development beyond small fixes",
+        "Hosting, domain, or third-party service costs",
+        "Major recovery from platform changes or attacks"
+      ],
+      "acceptanceCriteria": [
+        "Monitoring and backups run on schedule",
+        "Agreed small fixes are completed and logged",
+        "Monthly report is delivered"
+      ]
+    },
+    {
+      "sku": "BZ-063",
+      "slug": "website-revamp",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Website revamp",
+      "summary": "Refresh an existing website without starting from zero: audit, structure and content fixes, through a better visitor experience.",
+      "priceUsd": 949,
+      "priceNote": "Starting price for 1 website with 1 main page package. A full rebuild is scoped separately.",
+      "turnaround": "30 business days",
+      "keywords": [
+        "website revamp",
+        "website redesign",
+        "website improvement",
+        "SEO audit",
+        "web copywriting",
+        "website analytics"
+      ],
+      "deliverables": [
+        "Current website audit and revamp goals (Stage 1)",
+        "Fixes to structure, navigation, content, and key visual elements",
+        "On-page SEO and analytics tracking improvements",
+        "Pre-release testing and a short maintenance guide"
+      ],
+      "clientInputs": [
+        "Access to the existing website, hosting, and analytics account",
+        "Text, photos, and brand assets to use",
+        "Business goals and priority page list"
+      ],
+      "exclusions": [
+        "Custom data clone or migration without a separate SKU",
+        "License, plugin, or advertising costs",
+        "Writing new content from scratch beyond scope"
+      ],
+      "acceptanceCriteria": [
+        "Priority pages are updated within scope",
+        "Basic on-page SEO fixes are applied",
+        "Website passes key function checks before release"
+      ]
+    },
+    {
+      "sku": "BZ-064",
+      "slug": "network-support-access-point",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Network support & access point",
+      "summary": "Fix internet connectivity and install access points at your business: troubleshooting, configuration, testing, and handover.",
+      "priceUsd": 99,
+      "priceNote": "Starting price for 2 on-site service visits. Access point hardware is purchased separately.",
+      "turnaround": "3 business days",
+      "keywords": [
+        "network repair",
+        "WiFi installation",
+        "access point",
+        "network troubleshooting",
+        "on-site support",
+        "router configuration"
+      ],
+      "deliverables": [
+        "Network check and visit plan (Stage 1)",
+        "On-site connection troubleshooting and repair",
+        "Installation and configuration of the agreed access point",
+        "Connection testing, documentation, and handover"
+      ],
+      "clientInputs": [
+        "Location and list of areas that need network coverage",
+        "Existing network devices and admin credentials",
+        "Examples of connection problems or user complaints"
+      ],
+      "exclusions": [
+        "Purchase of access point or router hardware",
+        "Structured cabling or room renovation",
+        "Internet subscription and ISP services"
+      ],
+      "acceptanceCriteria": [
+        "Connection works at the agreed test points",
+        "Access point is configured and documented",
+        "Client receives handover notes"
+      ]
+    },
+    {
+      "sku": "BZ-065",
+      "slug": "corporate-ai-training",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "Corporate AI training & mentoring",
+      "summary": "Upgrade your team with in-house AI training tailored to the topic, participant level, and business goal.",
+      "priceUsd": 129,
+      "priceNote": "Starting price per participant for 2 days per topic. In-house per-session packages are available; tax follows the agreement.",
+      "turnaround": "2 days per topic",
+      "keywords": [
+        "AI training",
+        "AI mentoring",
+        "in-house training",
+        "machine learning",
+        "AI for business",
+        "team upskilling"
+      ],
+      "deliverables": [
+        "Curriculum plan, participant level, and topic (Stage 1)",
+        "Training or mentoring sessions on the agreed schedule",
+        "Slide materials, hands-on exercises, and a final project",
+        "Participant understanding review and follow-up notes"
+      ],
+      "clientInputs": [
+        "Participant list with experience levels",
+        "Topics or business problems the team wants to master",
+        "Sample data or cases that may be used for exercises"
+      ],
+      "exclusions": [
+        "Official certification from an AI vendor",
+        "Accommodation, meals, and participant travel costs",
+        "Paid AI accounts or API access owned by participants"
+      ],
+      "acceptanceCriteria": [
+        "Curriculum and schedule are approved before the first session",
+        "Participants complete the agreed exercise or final project",
+        "Materials and evaluation notes are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-066",
+      "slug": "private-ai-data-mentoring",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "Private AI & data mentoring",
+      "summary": "One-on-one mentoring to build Python, data analysis, or business intelligence foundations at your own pace.",
+      "priceUsd": 69,
+      "priceNote": "Starting price per participant per topic for 8 sessions. Tax follows the agreement.",
+      "turnaround": "8 sessions",
+      "keywords": [
+        "private mentoring",
+        "Python lessons",
+        "data mentoring",
+        "business intelligence",
+        "learning machine learning",
+        "one-on-one training"
+      ],
+      "deliverables": [
+        "Level assessment and learning plan (Stage 1)",
+        "8 private sessions per topic on the agreed schedule",
+        "Practical exercises or a final project with feedback",
+        "Material summary and next-step learning guidance"
+      ],
+      "clientInputs": [
+        "Learning goals and selected topic",
+        "Experience level and sample work or data owned by the participant",
+        "Available session times"
+      ],
+      "exclusions": [
+        "Management of a large data team or project",
+        "Certification, hardware, or paid service costs",
+        "Employment guarantee after mentoring"
+      ],
+      "acceptanceCriteria": [
+        "Learning plan is agreed before the first session",
+        "Participant completes the exercise or final project",
+        "Learning summary is handed over"
+      ]
+    },
+    {
+      "sku": "BZ-067",
+      "slug": "ai-webinar",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "AI webinar for teams",
+      "summary": "A focused AI webinar for your team: choose one topic, one outline, and discuss how to apply it to real work.",
+      "priceUsd": 129,
+      "priceNote": "Starting price per 60 to 90 minute session per 1 outline. VAT and withholding tax follow the agreement.",
+      "turnaround": "1 session of 60-90 minutes",
+      "keywords": [
+        "AI webinar",
+        "AI seminar",
+        "online training",
+        "AI for business",
+        "AI for HR",
+        "AI for creativity"
+      ],
+      "deliverables": [
+        "Topic, outline, and participant profile selection (Stage 1)",
+        "One 60 to 90 minute webinar session including Q&A",
+        "Slide materials and application examples",
+        "Recording or summary when agreed"
+      ],
+      "clientInputs": [
+        "Desired topic or outline",
+        "Participant count and backgrounds",
+        "Work cases the team wants to discuss"
+      ],
+      "exclusions": [
+        "Multi-day in-depth training",
+        "Paid webinar platform costs",
+        "Professional certification"
+      ],
+      "acceptanceCriteria": [
+        "Outline is approved before the session",
+        "Webinar runs on schedule",
+        "Materials are delivered to the client"
+      ]
+    },
+    {
+      "sku": "BZ-068",
+      "slug": "ai-consulting-prd",
+      "category": "ai-consulting-training",
+      "featured": false,
+      "title": "AI consulting & PRD",
+      "summary": "Turn an unclear business need into an AI opportunity map, solution options, and a PRD ready for your technical team.",
+      "priceUsd": 329,
+      "priceNote": "Starting price for 1 seven-day consulting engagement and 1 PRD. Enterprise-scale implementation studies are scoped separately.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "AI consulting",
+        "PRD",
+        "product requirements document",
+        "AI implementation study",
+        "AI discovery",
+        "AI strategy"
+      ],
+      "deliverables": [
+        "Discovery sessions and business problem mapping (Stage 1)",
+        "AI opportunity, risk, and data requirement mapping",
+        "PRD draft with goals, user flows, architecture, and data needs",
+        "Next-step recommendations and implementation priorities"
+      ],
+      "clientInputs": [
+        "Business process description and problem to solve",
+        "Examples of existing data, reports, or systems",
+        "Stakeholders available for discussions"
+      ],
+      "exclusions": [
+        "Production application development beyond consulting",
+        "Paid market research or third-party data",
+        "Guaranteed AI outcomes or investment decisions"
+      ],
+      "acceptanceCriteria": [
+        "Consulting and interview sessions are completed",
+        "PRD is delivered in the agreed format",
+        "Priority recommendations are actionable for the client team"
+      ]
+    },
+    {
+      "sku": "BZ-069",
+      "slug": "enterprise-ai-product-build",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Enterprise AI product build",
+      "summary": "Build an AI module or product for a core business process, from discovery and architecture through integration, deployment, and documentation.",
+      "priceUsd": 2999,
+      "priceNote": "Starting price for 1 AI module in 1 environment. Multi-module programs, data migration, and long-term support are scoped separately.",
+      "turnaround": "30 business days",
+      "keywords": [
+        "AI product development",
+        "enterprise AI application",
+        "AI product",
+        "AI platform",
+        "AI integration",
+        "custom AI"
+      ],
+      "deliverables": [
+        "Discovery, architecture, and module scope (Stage 1)",
+        "AI flow, backend, and user interface implementation",
+        "Agreed internal data and system integrations",
+        "Testing, deployment, documentation, and user training"
+      ],
+      "clientInputs": [
+        "Business process description and systems to connect",
+        "API or data access permitted for use",
+        "Product owner and key users for validation"
+      ],
+      "exclusions": [
+        "Server, storage, model API, or third-party service costs",
+        "Supporting every division without separate scopes",
+        "Routine operations support without a separate agreement"
+      ],
+      "acceptanceCriteria": [
+        "Module works on the agreed test scenario",
+        "Integrations and access permissions work",
+        "Documentation and training are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-070",
+      "slug": "ai-application-prototype",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "AI assistant & app prototype",
+      "summary": "Build a quickly testable AI prototype: a conversational assistant, automated planner, or another AI flow to validate the idea.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 AI flow and 1 interface. Production integration and large-scale data are scoped separately.",
+      "turnaround": "21 business days",
+      "keywords": [
+        "AI prototype",
+        "AI assistant",
+        "custom AI application",
+        "AI MVP",
+        "AI chatbot",
+        "AI proof of concept"
+      ],
+      "deliverables": [
+        "Use case scope and conversation flow (Stage 1)",
+        "Interface prototype with the agreed AI flow",
+        "Integration with one available API or data source",
+        "Scenario testing, demo, and next-step development guide"
+      ],
+      "clientInputs": [
+        "Use case and users who will try the prototype",
+        "Data or API sources permitted for access",
+        "Examples of good inputs and outputs"
+      ],
+      "exclusions": [
+        "Production AI accuracy guarantees",
+        "Model API and hosting costs",
+        "A complete mobile or desktop app beyond the prototype"
+      ],
+      "acceptanceCriteria": [
+        "Prototype demo works on the agreed scenario",
+        "Outputs can be reviewed by the client",
+        "Prototype code and development notes are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-071",
+      "slug": "ml-model-support-revision",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "ML model support & revision",
+      "summary": "Support an existing prediction model: fix behavior, update data or features, and review the change before it is used again.",
+      "priceUsd": 699,
+      "priceNote": "Starting price for 1 model and 1 revision cycle. Full-scale changes are scoped as a separate development SKU.",
+      "turnaround": "5 business days",
+      "keywords": [
+        "ML model revision",
+        "model maintenance",
+        "model support",
+        "model drift",
+        "model validation",
+        "prediction model fixes"
+      ],
+      "deliverables": [
+        "Short audit of the model, data, and reported issues (Stage 1)",
+        "Revision of preprocessing, features, or model parameters",
+        "Evaluation before and after the change",
+        "Change notes and monitoring recommendations"
+      ],
+      "clientInputs": [
+        "Running code, model, or endpoint",
+        "Evaluation data and a description of the issue",
+        "Environment access to test the change"
+      ],
+      "exclusions": [
+        "Building a new model from scratch",
+        "Primary data collection or data purchase",
+        "Production accuracy improvement guarantees"
+      ],
+      "acceptanceCriteria": [
+        "Change is reproducible on test data",
+        "Report compares metrics before and after",
+        "Code changes and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-072",
+      "slug": "model-stress-testing",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Predictive model stress testing",
+      "summary": "Test how a prediction model holds up under stressed assumptions, degraded data, and relevant extreme conditions.",
+      "priceUsd": 899,
+      "priceNote": "Starting price for 1 model and 1 stress test scenario set.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "stress testing",
+        "scenario testing",
+        "prediction model",
+        "model stress test",
+        "risk analysis",
+        "backtesting"
+      ],
+      "deliverables": [
+        "Scenario and test variable definition (Stage 1)",
+        "Stress test simulation using the available model",
+        "Sensitivity analysis, model limits, and results per scenario",
+        "Concise report and a findings discussion session"
+      ],
+      "clientInputs": [
+        "Model or pipeline to test",
+        "Input data and scenario assumptions",
+        "Ranges or extreme conditions to test"
+      ],
+      "exclusions": [
+        "Model development or retraining from scratch",
+        "Paid market or external data",
+        "Credit eligibility or investment decision guarantees"
+      ],
+      "acceptanceCriteria": [
+        "Agreed scenarios are run",
+        "Report includes results, assumptions, and interpretation limits",
+        "Simulation code or workbook is handed over"
+      ]
+    },
+    {
+      "sku": "BZ-073",
+      "slug": "prediction-api-alert",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Prediction API & alert system",
+      "summary": "Expose prediction results through an API that other applications can call, with thresholds and notifications.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 model or prediction source and 1 alert channel.",
+      "turnaround": "10 business days",
+      "keywords": [
+        "prediction API",
+        "alert system",
+        "webhook",
+        "model integration",
+        "prediction monitoring",
+        "API endpoint"
+      ],
+      "deliverables": [
+        "API contract, prediction source, and alert rules (Stage 1)",
+        "Prediction endpoint implementation and input validation",
+        "Threshold rules and notification delivery to the agreed channel",
+        "API documentation, call examples, and monitoring guide"
+      ],
+      "clientInputs": [
+        "Model or prediction results to expose",
+        "Required input data and output format",
+        "Alert channel and threshold rules"
+      ],
+      "exclusions": [
+        "New prediction model development",
+        "Hosting, gateway, or notification service costs",
+        "Integrating many systems within one scope without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Endpoint returns predictions for test requests",
+        "Alert is sent when the test rule is met",
+        "API documentation and code examples are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-074",
+      "slug": "image-dataset-collection",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Image dataset collection & labeling",
+      "summary": "Prepare a training-ready image dataset: sample collection, label guidelines, annotation, and quality checks.",
+      "priceUsd": 259,
+      "priceNote": "Starting price for 1 label schema and 1 collection source. Sample count and location coverage are set in the scope.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "dataset collection",
+        "image labeling",
+        "data annotation",
+        "AI dataset",
+        "computer vision",
+        "data quality"
+      ],
+      "deliverables": [
+        "Collection plan, label schema, and reference label examples (Stage 1)",
+        "Collection or validation of data samples within scope",
+        "Annotation, augmentation when relevant, and consistency checks",
+        "Final dataset with version and quality notes"
+      ],
+      "clientInputs": [
+        "Objects or conditions the dataset must contain",
+        "Label criteria and examples of borderline cases",
+        "Permission to collect data and access locations if needed"
+      ],
+      "exclusions": [
+        "Personal or copyrighted data without permission",
+        "Travel and accommodation to collection sites",
+        "Model training without a separate SKU"
+      ],
+      "acceptanceCriteria": [
+        "Dataset meets the agreed label schema",
+        "Quality review samples meet the defined threshold",
+        "Dataset and version documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-075",
+      "slug": "prototype-testing-documentation",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Prototype testing & documentation",
+      "summary": "Turn an existing prototype into clear test evidence: scenarios, execution, findings, and a product test document.",
+      "priceUsd": 399,
+      "priceNote": "Starting price for 1 prototype and 1 test document package.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "product test document",
+        "prototype testing",
+        "prototype validation",
+        "test plan",
+        "technical documentation",
+        "function testing"
+      ],
+      "deliverables": [
+        "Test plan and document format (Stage 1)",
+        "Execution of functional test scenarios on the prototype",
+        "Findings log, pass or fail status, and test evidence",
+        "Final product test document and results summary"
+      ],
+      "clientInputs": [
+        "Prototype, sample, or access to the tools to test",
+        "Required functions and pass criteria",
+        "Document format or template used by the team"
+      ],
+      "exclusions": [
+        "Hardware assembly or repair",
+        "Official safety, medical, or regulatory certification",
+        "Mass production testing"
+      ],
+      "acceptanceCriteria": [
+        "Agreed test scenarios are executed",
+        "Findings and evidence are recorded",
+        "Test document is delivered in the agreed format"
+      ]
+    },
+    {
+      "sku": "BZ-076",
+      "slug": "sports-analytics-dashboard",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "Sports analytics & dashboard",
+      "summary": "Turn match or player data into performance analytics and a dashboard usable for tactical evaluation.",
+      "priceUsd": 199,
+      "priceNote": "Starting price for 1 dataset and 1 core dashboard.",
+      "turnaround": "7 business days",
+      "keywords": [
+        "sports analytics",
+        "performance dashboard",
+        "athlete data",
+        "match statistics",
+        "performance analysis",
+        "sports data"
+      ],
+      "deliverables": [
+        "Metric, user, and data source definition (Stage 1)",
+        "Performance data cleaning and joining",
+        "Statistical analysis and performance visualization",
+        "Dashboard or report with a reading guide"
+      ],
+      "clientInputs": [
+        "Match, player, or event data the client may use",
+        "Performance metrics to calculate",
+        "Decision questions the analysis should answer"
+      ],
+      "exclusions": [
+        "Direct field data collection",
+        "Automatic video tracking beyond scope",
+        "Match outcome predictions or victory guarantees"
+      ],
+      "acceptanceCriteria": [
+        "Metrics are calculated per the agreed definitions",
+        "Dashboard can be filtered on test data",
+        "Report and metric definitions are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-077",
+      "slug": "workforce-timekeeper-app",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Timekeeper & workforce app",
+      "summary": "Build a timekeeper MVP to manage users, workers, schedules, and job details on web or mobile.",
+      "priceUsd": 449,
+      "priceNote": "Starting price for a single-flow MVP and 1 platform. Multi-role backend and other integrations are scoped separately.",
+      "turnaround": "30 business days",
+      "keywords": [
+        "timekeeper app",
+        "workforce management",
+        "attendance app",
+        "shift scheduling",
+        "workforce app",
+        "app MVP"
+      ],
+      "deliverables": [
+        "Role, workflow, and MVP scope mapping (Stage 1)",
+        "User, worker, and job detail management implementation",
+        "Web or mobile interface for the core flow",
+        "Testing, source code, and installation guide"
+      ],
+      "clientInputs": [
+        "Desired roles and workflow structure",
+        "Sample worker, schedule, or job data",
+        "Web or mobile platform preference"
+      ],
+      "exclusions": [
+        "Full payroll or payslip app without a separate SKU",
+        "Hosting, app store, or notification delivery costs",
+        "Physical attendance machine integration"
+      ],
+      "acceptanceCriteria": [
+        "Core flow works on a test device or environment",
+        "Basic roles and access rights work",
+        "Build and documentation are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-078",
+      "slug": "electrical-wiring-schematic",
+      "category": "web-app-engineering",
+      "featured": false,
+      "title": "Electrical wiring schematic",
+      "summary": "Create clear wiring schematics and electrical diagrams for a prototype, panel, or product documentation.",
+      "priceUsd": 19,
+      "priceNote": "Starting price for 1 diagram and 1 complexity level. Licensed engineering drawings are separate.",
+      "turnaround": "2 business days",
+      "keywords": [
+        "wiring schematic",
+        "electrical diagram",
+        "wiring diagram",
+        "engineering drawing",
+        "electronics documentation",
+        "prototype"
+      ],
+      "deliverables": [
+        "Circuit, component, and diagram format details (Stage 1)",
+        "Wiring schematic or electrical diagram",
+        "Label and connection consistency check",
+        "Source file or printable PDF"
+      ],
+      "clientInputs": [
+        "Component list, pinout, or circuit notes",
+        "Reference diagram or internal standard used",
+        "Desired file format"
+      ],
+      "exclusions": [
+        "Electrical safety testing or certification",
+        "PCB design and production layout",
+        "Physical device assembly"
+      ],
+      "acceptanceCriteria": [
+        "Diagram contains the agreed components and connections",
+        "Labels and final files are readable",
+        "Diagram files are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-079",
+      "slug": "whatsapp-crm-implementation",
+      "category": "ai-agents-automation",
+      "featured": false,
+      "title": "WhatsApp CRM & AI implementation",
+      "summary": "Implement a WhatsApp-based CRM: shared inbox, customer database, AI chatbot, knowledge base, and RAG for sales or service teams.",
+      "priceUsd": 449,
+      "priceNote": "Starting price for 1 service flow, 1 WhatsApp number, and 1 agent group. Meta, hosting, and AI model API costs are separate.",
+      "turnaround": "20 business days",
+      "keywords": [
+        "WhatsApp CRM",
+        "WhatsApp Business API",
+        "shared inbox",
+        "CRM",
+        "AI chatbot",
+        "RAG"
+      ],
+      "deliverables": [
+        "Service flow, roles, and WhatsApp Business API integration map (Stage 1)",
+        "Multi-agent shared inbox, contact management, and customer CRM",
+        "AI chatbot, knowledge base, and RAG for first-level questions",
+        "Dashboard, deployment, documentation, and user training"
+      ],
+      "clientInputs": [
+        "WhatsApp Business API access or a business account that meets policy",
+        "Agent role list and escalation rules",
+        "SOP or FAQ material for the knowledge base"
+      ],
+      "exclusions": [
+        "Meta or WhatsApp, hosting, and LLM API costs",
+        "ERP or SAP and other omnichannel integrations outside scope",
+        "Guaranteed correct AI answers for every question"
+      ],
+      "acceptanceCriteria": [
+        "Incoming message flow can be handled by more than one agent",
+        "AI chatbot answers test questions from the knowledge base",
+        "Documentation and training are handed over"
+      ]
+    },
+    {
+      "sku": "BZ-080",
+      "slug": "api-ocr-ktp",
+      "category": "data-ai-engineering",
+      "featured": false,
+      "title": "ID card OCR API",
+      "summary": "Access an ID card OCR API that extracts identity fields from JPEG, PNG, or WebP images into JSON. Billed per successful request.",
+      "priceUsd": 0.02,
+      "priceNote": "Price per successful request. High volume and SLA may be agreed separately; VAT follows applicable rules.",
+      "turnaround": "1 business day",
+      "keywords": [
+        "ID card OCR API",
+        "ID card OCR",
+        "identity data extraction",
+        "identity API",
+        "document verification",
+        "OCR API"
+      ],
+      "deliverables": [
+        "ID card OCR API access with API key and endpoint documentation",
+        "JSON output fields such as ID number, name, address, and other agreed fields",
+        "Image format, size limit, and error handling guide",
+        "Basic technical support for endpoint integration"
+      ],
+      "clientInputs": [
+        "Estimated successful requests per month",
+        "Required ID card fields",
+        "Account and test environment to access the API"
+      ],
+      "exclusions": [
+        "Client system integration and application development",
+        "SMS OTP and other third-party services",
+        "Storage of ID card images or data by the provider"
+      ],
+      "acceptanceCriteria": [
+        "API can be called with the provided API key",
+        "JSON response includes the agreed ID card fields on sample tests",
+        "Endpoint documentation and quota are available"
       ]
     }
   ]
