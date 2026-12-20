@@ -78,6 +78,11 @@ function validateCatalogs(idData, enData) {
       for (const key of ["sku", "slug", "category", "title", "summary", priceKey, "turnaround"]) {
         if (!svc[key]) throw new Error(`[${label}] Service missing required field ${key}: ${JSON.stringify(svc)}`);
       }
+      if (svc.partnerRef) {
+        for (const key of ["title", "text", "cta", "href"]) {
+          if (!svc.partnerRef[key]) throw new Error(`[${label}] ${svc.sku}: partnerRef missing ${key}`);
+        }
+      }
       if (!catIds.has(svc.category)) throw new Error(`[${label}] ${svc.sku}: unknown category ${svc.category}`);
       if (seenSkus.has(svc.sku)) throw new Error(`[${label}] Duplicate SKU: ${svc.sku}`);
       if (seenSlugs.has(svc.slug)) throw new Error(`[${label}] Duplicate slug: ${svc.slug}`);
@@ -720,6 +725,14 @@ function renderServiceDetailPage(localeKey, loc, data, svc, category, siblings, 
   const description = ui.detailDesc(svc, priceDisplay);
   const ogImage = `${SITE}/assets/img/og/banner_sku-${localeKey}-${svc.slug}.webp`;
   const directWa = waLink(meta.whatsappNumber, ui.detailWaText(svc, priceDisplay));
+  const partnerNote = svc.partnerRef
+    ? `
+            <aside class="bz-partner-note">
+              <h2>${escapeHtml(svc.partnerRef.title)}</h2>
+              <p>${escapeHtml(svc.partnerRef.text)}</p>
+              <a href="${escapeHtml(svc.partnerRef.href)}" class="bz-btn bz-btn-ghost bz-btn-sm" target="_blank" rel="noopener noreferrer">${escapeHtml(svc.partnerRef.cta)}</a>
+            </aside>`
+    : "";
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -797,7 +810,7 @@ ${renderHeader(localeKey, loc, meta, "services", pathSuffix)}
             </nav>
 
             <h1>${escapeHtml(svc.title)}</h1>
-            <p class="bz-detail-summary">${escapeHtml(svc.summary)}</p>
+            <p class="bz-detail-summary">${escapeHtml(svc.summary)}</p>${partnerNote}
 
             <section class="bz-detail-block">
               <h2>${escapeHtml(ui.secDeliverables)}</h2>

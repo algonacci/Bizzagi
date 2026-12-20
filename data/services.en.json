@@ -83,7 +83,7 @@
       "name": "Web & App Engineering",
       "shortName": "Web & App",
       "icon": "ri-code-s-slash-line",
-      "description": "Landing pages, product launch & waitlist pages, multi-page corporate websites, web app MVPs, CI/CD hosting setup, and speed optimization."
+      "description": "Landing page design, product launch & waitlist pages, B2B website design, web app MVPs, CI/CD hosting setup, and speed optimization."
     },
     {
       "id": "growth-digital-ops",
@@ -124,15 +124,15 @@
       "slug": "one-page-landing-page",
       "category": "web-app-engineering",
       "featured": true,
-      "title": "One-page landing page",
-      "summary": "A conversion-focused single page that clearly explains your offer and drives qualified leads straight to WhatsApp or booking.",
+      "title": "Landing page design service",
+      "summary": "A landing page design service for teams that need one focused page to explain the offer and route qualified leads to WhatsApp or booking.",
       "priceUsd": 49,
       "priceNote": "Starting price (USD estimate). Domain and paid hosting excluded.",
       "turnaround": "3 business days",
-      "keywords": ["landing page", "one page", "website", "conversion", "promo", "sales page"],
+      "keywords": ["landing page design service", "landing page design", "landing page", "landing page designer", "conversion", "sales page"],
       "deliverables": [
-        "Written page outline and conversion copy structure (Stage 1)",
-        "Responsive HTML/CSS/JS build optimized for mobile and desktop",
+        "Written landing page outline and conversion copy structure (Stage 1)",
+        "Responsive landing page build in HTML/CSS/JS for mobile and desktop",
         "Core on-page SEO tags (title, meta description, Open Graph, canonical)",
         "WhatsApp CTA or lead form integration",
         "Deployment guide or initial setup to Vercel / Netlify"
@@ -192,15 +192,15 @@
       "slug": "company-profile-website",
       "category": "web-app-engineering",
       "featured": true,
-      "title": "Multi-page company profile website",
-      "summary": "Fast, credible corporate website (up to 5 core pages) built to perform on both Google Search and AI answer engines.",
+      "title": "B2B website design",
+      "summary": "B2B website design for a fast, credible site of up to 5 core pages, built to perform on Google Search and AI answer engines.",
       "priceUsd": 159,
       "priceNote": "Starting price for up to 5 core pages. Domain excluded.",
       "turnaround": "7 business days",
-      "keywords": ["company profile", "corporate website", "multi page", "web development"],
+      "keywords": ["b2b website design agency", "b2b website design", "b2b website", "website design", "web development"],
       "deliverables": [
         "Information architecture & written blueprint for up to 5 pages (Home, About, Services, Portfolio, Contact)",
-        "Fast, responsive modern static web build",
+        "Fast, responsive B2B website build",
         "Baseline SEO & GEO setup: sitemap.xml, robots.txt, llms.txt, and Organization JSON-LD",
         "WhatsApp contact, map embed, and inquiry form integration",
         "Git repository handoff and production deployment"
@@ -266,6 +266,12 @@
       "priceNote": "Starting price for 1 core business workflow (up to 4 CRUD modules + auth).",
       "turnaround": "14 business days",
       "keywords": ["web app", "mvp", "dashboard", "crud", "internal tool", "portal"],
+      "partnerRef": {
+        "title": "Need a dynamic web app with CRUD and a database?",
+        "text": "Megalogic builds dynamic web apps with CRUD and databases. Bizzagi can route your request to that team.",
+        "cta": "Visit Megalogic",
+        "href": "https://megalogic.id/"
+      },
       "deliverables": [
         "Technical specification, database schema, and core workflow wireframe (Stage 1)",
         "Full-stack web app with user authentication and basic role permissions",
