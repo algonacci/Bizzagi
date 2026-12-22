@@ -10,6 +10,6 @@ export const sectionTitleP = "m-0 text-[2.25rem] font-bold uppercase font-poppin
 
 export const footerLinkList = "list-none p-0 m-0";
 export const footerLinkItem = "py-2.5 px-0 flex items-center first:pt-0";
-export const footerLinkIcon = "shrink-0 pr-0.5 text-brand text-[1.125rem] leading-none";
+export const footerLinkIcon = "shrink-0 box-content pr-0.5 text-brand text-[1.125rem] leading-none";
 export const footerLinkA = "text-white [transition:0.3s] inline-block leading-none hover:text-brand";
 export const footerH4 = "text-[1rem] font-semibold text-white relative pb-3";

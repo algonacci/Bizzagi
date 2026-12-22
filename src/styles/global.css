@@ -249,6 +249,45 @@
   .gp :where(figure) {
     margin: 0 0 1rem;
   }
+  .gp :where(blockquote) {
+    margin: 0 0 1rem;
+  }
+  .gp :where(hr) {
+    margin: 1rem 0;
+    color: inherit;
+    border: 0;
+    border-top: 1px solid;
+    opacity: 0.25;
+  }
+  .gp :where(small) {
+    font-size: 0.875em;
+  }
+  .gp :where(pre, code, kbd, samp) {
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 1em;
+  }
+  .gp :where(pre) {
+    display: block;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    overflow: auto;
+    font-size: 0.875em;
+  }
+  .gp :where(code) {
+    font-size: 0.875em;
+    color: #d63384;
+    word-wrap: break-word;
+  }
+  .gp :where(a > code, pre code) {
+    color: inherit;
+  }
+  .gp :where(table) {
+    caption-side: bottom;
+    border-collapse: collapse;
+  }
+  .gp :where(th) {
+    text-align: inherit;
+  }
   .gp :where(img, svg) {
     vertical-align: middle;
   }

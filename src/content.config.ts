@@ -6,7 +6,7 @@ import { z } from "astro/zod";
 
 const SOURCE = resolve("blog-src");
 
-// Content Hub writes front matter as plain `key: value` lines (titles may contain ": "), which YAML rejects, so parse it the way scripts/blog.mjs did.
+// Content Hub writes front matter as plain `key: value` lines (titles may contain ": "), which YAML rejects, so parse it the way the old scripts/blog.mjs did.
 function parseFile(file: string) {
   const raw = readFileSync(join(SOURCE, file), "utf8");
   const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
