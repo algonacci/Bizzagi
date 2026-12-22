@@ -1,0 +1,71 @@
+---
+import BlogShell from "@/components/blog/BlogShell.astro";
+import SeoHead from "@/components/blog/SeoHead.astro";
+import { coverSrc, formatDate, getPosts } from "@/lib/blog";
+import { container, sectionTitleH2, sectionTitleP } from "@/lib/gp";
+import { SITE } from "@/lib/site";
+
+const posts = await getPosts();
+const url = `${SITE}/blog`;
+const description =
+  "Artikel dan panduan digital marketing dari Bizzagi: SEO, social media marketing, iklan digital, dan content marketing untuk bisnis Indonesia.";
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: "Blog", item: url },
+    ],
+  },
+];
+---
+
+<BlogShell title="Blog | Bizzagi">
+  <SeoHead slot="head" title="Blog | Bizzagi" description={description} url={url} image={`${SITE}/assets/img/BIZZAGI.png`} schemas={schemas} />
+  <section class="blog-content pt-[120px] px-0 pb-[60px] max-md:pt-[100px] max-md:pb-9">
+    <div class={container}>
+      <div class="pb-[30px]">
+        <h2 class={`${sectionTitleH2} text-brand-deep! font-semibold! leading-[1.25]! mb-[0.65rem]! after:w-16! after:h-0.5! after:bg-brand-strong!`}>Blog</h2>
+        <p
+          class={`${sectionTitleP} normal-case! text-[clamp(1.75rem,3.3vw,2.75rem)]! leading-[1.18] tracking-[-0.035em] text-balance max-w-[28ch]`}
+        >
+          Panduan digital marketing untuk bisnis Indonesia
+        </p>
+      </div>
+      <div class="grid grid-cols-3 gap-6 max-lg:grid-cols-2 max-md:grid-cols-1 max-md:gap-4">
+        {
+          posts.map((post) => (
+            <div>
+              <article class="group/card text-ink border border-[#dce2db] rounded-xl overflow-hidden h-full [transition:border-color_0.18s_ease] hover:border-brand-deep focus-within:outline-3 focus-within:outline-solid focus-within:outline-brand-deep focus-within:outline-offset-3">
+                <a href={`/blog/${post.slug}`} class="text-inherit hover:text-inherit flex flex-col h-full max-md:block max-md:p-4">
+                  {post.cover && (
+                    <img
+                      src={coverSrc(post.cover.url, 800)}
+                      width="800"
+                      height="450"
+                      alt={post.cover.alt}
+                      loading="lazy"
+                      decoding="async"
+                      class="max-w-full h-auto w-full aspect-video object-cover max-md:float-right max-md:w-[24%] max-md:aspect-square max-md:mt-0 max-md:mr-0 max-md:mb-2 max-md:ml-3 max-md:rounded-lg"
+                    />
+                  )}
+                  <div class="flex flex-col flex-1 p-5 max-md:block max-md:p-0">
+                    <p class="mb-0 text-[#596359] text-[0.85rem]">
+                      <time datetime={post.date}>{formatDate(post.date)}</time> &middot; {post.readingMinutes} menit baca
+                    </p>
+                    <h2 class="mt-2 mb-0 [font:600_1.25rem/1.35_Poppins,sans-serif] tracking-[-0.02em] text-balance group-hover/card:text-brand-deep group-focus-visible/card:text-brand-deep max-md:text-[1.125rem]">
+                      {post.title}
+                    </h2>
+                    <p class="mt-2 text-[#465146] text-[0.9375rem] leading-[1.6] max-md:clear-both max-md:mb-2.5">{post.description}</p>
+                    <span class="mt-auto text-brand-deep font-semibold text-[0.9rem]">Baca artikel &rarr;</span>
+                  </div>
+                </a>
+              </article>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BlogShell>

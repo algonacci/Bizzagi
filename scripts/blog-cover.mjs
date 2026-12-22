@@ -8,7 +8,7 @@
 //
 // Unsplash API guidelines this follows: images are hotlinked from images.unsplash.com,
 // the download endpoint is pinged when a photo is chosen, and every photo is
-// credited to its photographer with UTM links (rendered by BlogPost).
+// credited to its photographer with UTM links (rendered by src/pages/blog/[slug].astro).
 // To pick a different photo, delete the cover_* lines and change cover_query.
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
