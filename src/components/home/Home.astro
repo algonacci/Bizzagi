@@ -1,0 +1,520 @@
+---
+import Icon from "@/components/Icon.astro";
+import Footer from "@/components/gp/Footer.astro";
+import Header from "@/components/gp/Header.astro";
+import LegacyLayout from "@/layouts/LegacyLayout.astro";
+import { clients, featureIcons, heroIcons, heroLabels, pillarAnchors, pillarIcons, portfolio, skuSlugs, team, type HomeCopy } from "@/data/home";
+import { container, gy4, row, sectionTitle, sectionTitleH2, sectionTitleP } from "@/lib/gp";
+import { organizationSchema } from "@/lib/site";
+
+interface Props {
+  copy: HomeCopy;
+}
+
+const { copy: t } = Astro.props;
+const p = t.prefix;
+const asset = (path: string) => `${t.base}assets/img/${path}`;
+const decode = (html: string) => html.replace(/&amp;/g, "&").replace(/&middot;/g, "·").replace(/&rarr;/g, "→");
+const navHrefs = ["#hero", "#about", `${p}/services`, "#portfolio", "#team", "#contact", "/blog"];
+const title = decode(t.title);
+
+const col = {
+  half: "lg:w-1/2 lg:flex-[0_0_auto]",
+};
+const pillarCols = [
+  "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]",
+  "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]",
+  "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]",
+  "lg:w-1/2 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]",
+  "lg:w-1/2 lg:flex-[0_0_auto] md:w-full md:flex-[0_0_auto]",
+];
+const footerServices = [
+  ...pillarAnchors.map((anchor, i) => ({
+    href: `${p}/services#${anchor}`,
+    label: ["Web & App Engineering", "Growth & Digital Operations", "Marketplace Optimization", "Security & Technical Audits", "AI Agents & Automation"][i],
+  })),
+  { href: `${p}/services/one-page-landing-page`, label: "BZ-001 Landing Page" },
+  { href: `${p}/services/technical-seo-audit`, label: "BZ-007 Technical SEO + GEO" },
+  { href: `${p}/services/ai-whatsapp-support-agent`, label: "BZ-023 AI WhatsApp Agent" },
+];
+const contactInfo = "[&_h4]:pl-[60px] [&_h4]:text-[22px] [&_h4]:font-semibold [&_h4]:mb-[5px] [&_h4]:text-ink [&_p]:pl-[60px] [&_p]:mb-0 [&_p]:text-[0.875rem] [&_p]:text-[#484848]";
+const contactIcon = "text-[1.25rem] bg-brand text-ink float-left w-11 h-11 flex justify-center items-center rounded-[4px] [transition:all_0.3s_ease-in-out]";
+const formControl =
+  "block w-full py-1.5 px-3 text-[0.875rem] font-normal leading-normal text-[#212529] bg-white bg-clip-padding border border-[#ced4da] appearance-none rounded-[4px] [transition:border-color_0.15s_ease-in-out,box-shadow_0.15s_ease-in-out] placeholder:text-[#6c757d] focus:text-[#212529] focus:bg-white focus:border-brand focus:outline-0 focus:shadow-none";
+---
+
+<LegacyLayout lang={t.lang} title={title} hotjar>
+  <Fragment slot="icons"><link href={`${t.base}assets/img/bizzagi_logomark.png`} rel="icon" /></Fragment>
+  <Fragment slot="head">
+    <link rel="canonical" href={t.canonical} />
+    <link rel="alternate" hreflang="id" href="https://bizzagi.com/" />
+    <link rel="alternate" hreflang="en" href="https://bizzagi.com/en" />
+    <link rel="alternate" hreflang="x-default" href="https://bizzagi.com/" />
+    <meta name="title" content={title} />
+    <meta name="description" content={t.description} />
+    <meta name="keywords" content={t.keywords} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={t.canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:site_name" content="Bizzagi" />
+    <meta property="og:locale" content={t.ogLocale} />
+    <meta property="og:locale:alternate" content={t.ogLocaleAlternate} />
+    <meta property="og:description" content={t.description} />
+    <meta property="og:image" content={t.ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={t.canonical} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={t.description} />
+    <meta name="twitter:image" content={t.ogImage} />
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema(t.lang))} />
+  </Fragment>
+
+  <Header
+    logoHref={t.homeHref}
+    logoImg={asset("New_bizzagi.png")}
+    nav={t.nav.map((label, i) => ({ href: navHrefs[i], label, scrollto: navHrefs[i].startsWith("#"), active: i === 0 }))}
+  >
+    <div slot="cta" class="inline-flex items-center gap-2.5">
+      <div
+        class="inline-flex items-center h-9 p-[3px] rounded-[5px] border border-white/24 bg-[rgba(15,18,15,0.65)] font-poppins text-[0.75rem] font-semibold [&>*]:inline-flex [&>*]:items-center [&>*]:justify-center [&>*]:h-full [&>*]:px-[9px] [&>*]:rounded-[3px] [&>*]:text-white/78 [&>*]:[transition:color_0.2s_ease,background_0.2s_ease] [&>a:hover]:text-white [&>.is-current]:bg-brand [&>.is-current]:text-[#0b0e0b]"
+        aria-label={t.langAria}
+      >
+        {
+          t.lang === "en"
+            ? [<a href="/" hreflang="id" lang="id">ID</a>, " ", <span class="is-current" aria-current="true">EN</span>]
+            : [<span class="is-current" aria-current="true">ID</span>, " ", <a href="/en" hreflang="en" lang="en">EN</a>]
+        }
+      </div>
+      <a
+        href={`${p}/services`}
+        class="get-started-btn text-white rounded-[4px] pt-[7px] px-[25px] pb-2 whitespace-nowrap [transition:0.3s] text-[0.875rem] inline-block border-2 border-brand hover:bg-brand-strong hover:text-[#343a40] max-992:px-5 max-992:mr-[15px]"
+        >{t.catalogCta}</a
+      >
+    </div>
+  </Header>
+
+  <section
+    id="hero"
+    class="flex items-center justify-center w-full h-screen bg-[url(/assets/img/hero-bg.jpg)] bg-top bg-cover relative min-1024:bg-fixed max-768:h-auto before:content-[''] before:bg-black/60 before:absolute before:inset-0"
+  >
+    <div class:list={[container, "relative pt-[74px] text-center"]} data-aos="fade-up">
+      <div class:list={[row, "justify-center"]} data-aos="fade-up" data-aos-delay="150">
+        <div class="xl:w-2/3 xl:flex-[0_0_auto] lg:w-full lg:flex-[0_0_auto]">
+          <h1 class="m-0 text-[56px] font-bold leading-[64px] text-white font-poppins max-768:text-[28px] max-768:leading-9">
+            {t.heroH1}<span class="text-brand">.</span>
+          </h1>
+          <h2 class="text-white/90 mt-2.5 mb-0 mx-0 text-[1.5rem] max-768:text-[1.25rem] max-768:leading-6">{t.heroH2}</h2>
+        </div>
+      </div>
+
+      <div class:list={[row, gy4, "mt-12 justify-center"]} data-aos="zoom-in" data-aos-delay="250">
+        {
+          heroIcons.map((icon, i) => (
+            <div class="xl:w-1/6 xl:flex-[0_0_auto] md:w-1/3 md:flex-[0_0_auto]">
+              <div class="py-[30px] px-5 [transition:ease-in-out_0.3s] border border-white/30 h-full text-center hover:border-brand">
+                <div class="h-[37px] text-[32px] leading-none"><Icon name={icon} class="align-top text-brand" /></div>
+                <h3 class="font-bold mt-2.5 mb-0 mx-0 p-0 text-[1.25rem] leading-[26px]">
+                  <a href={`${p}/services#${pillarAnchors[i]}`} class="text-white [transition:ease-in-out_0.3s] hover:text-brand" set:html={heroLabels[i]} />
+                </h3>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <section id="about" class="about">
+      <div class={container} data-aos="fade-up">
+        <div class={row}>
+          <div class:list={[col.half, "order-1 lg:order-2"]} data-aos="fade-left" data-aos-delay="100">
+            <img src={asset("about.jpg")} class="max-w-full h-auto" alt="About Bizzagi" />
+          </div>
+          <div class:list={[col.half, "pt-6 lg:pt-0 order-2 lg:order-1"]} data-aos="fade-right" data-aos-delay="100">
+            <h3 class="font-bold text-[28px] font-poppins" set:html={t.aboutH3} />
+            <p class="italic">{t.aboutLead}</p>
+            <ul class="list-none p-0">
+              {
+                t.aboutList.map((item) => (
+                  <li class="pt-0 pr-0 pb-2 pl-[26px] relative">
+                    <Icon name="ri-check-double-line" class="absolute text-[1.25rem] left-0 top-0.5 text-brand" /> <Fragment set:html={item} />
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="mb-0">{t.aboutOutro}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clients" class="pt-5">
+      <div class={container} data-aos="zoom-in">
+        <div class="clients-slider overflow-hidden relative" data-carousel>
+          <div class="flex items-center [transition-property:transform] will-change-transform" data-carousel-track>
+            {
+              clients.map((client) => (
+                <div class="shrink-0" data-carousel-slide>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src={asset(`clients/${client.file}`)}
+                    class="max-w-full h-auto opacity-50 [transition:0.3s] grayscale hover:grayscale-0 hover:opacity-100"
+                    alt={client.alt}
+                  />
+                </div>
+              ))
+            }
+          </div>
+          <div class="mt-5 relative bottom-2.5 text-center" data-carousel-dots></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="pt-5">
+      <div class={container} data-aos="fade-up">
+        <div class={row}>
+          <div class:list={["image bg-center bg-no-repeat bg-cover min-h-[400px]", col.half]} style={`background-image: url('${asset("features.jpg")}')`} data-aos="fade-right">
+          </div>
+          <div class={col.half} data-aos="fade-left" data-aos-delay="100">
+            {
+              t.features.map(([heading, text], i) => (
+                <div class:list={["pl-[15px]", i === 0 ? "mt-12 lg:mt-0" : "mt-12"]} data-aos="zoom-in" data-aos-delay="150">
+                  <Icon name={featureIcons[i]} class="text-[3rem] float-left text-brand" />
+                  <h4 class="text-[1.25rem] font-bold mt-[5px] mr-0 mb-2.5 ml-[60px]" set:html={heading} />
+                  <p class="text-[15px] text-[#848484] ml-[60px]">{text}</p>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class={container} data-aos="fade-up">
+        <div class={sectionTitle}>
+          <h2 class={sectionTitleH2}>{t.servicesTitle[0]}</h2>
+          <p class={sectionTitleP}>{t.servicesTitle[1]}</p>
+        </div>
+        <div class:list={[row, gy4]}>
+          {
+            t.pillars.map(([heading, text, meta], i) => (
+              <div class:list={[pillarCols[i], "flex items-stretch"]} data-aos="zoom-in" data-aos-delay={String(100 + i * 50)}>
+                <div class="w-full text-left border border-[#ebebeb] pt-8 px-[26px] pb-8 rounded-lg [transition:all_ease-in-out_0.3s] bg-white flex flex-col justify-between hover:border-white hover:shadow-[0px_0_25px_0_rgba(0,0,0,0.1)] hover:-translate-y-2.5">
+                  <div>
+                    <div class="mt-0 mx-0 mb-[18px] w-[52px] h-[52px] bg-brand rounded-[4px] flex items-center justify-center [transition:0.3s]">
+                      <Icon name={pillarIcons[i]} class="text-ink text-[28px] [transition:ease-in-out_0.3s]" />
+                    </div>
+                    <h4 class="font-bold mb-2.5 text-[1.25rem]">
+                      <a href={`${p}/services#${pillarAnchors[i]}`} class="text-ink [transition:ease-in-out_0.3s] hover:text-brand-deep" set:html={heading} />
+                    </h4>
+                    <p class="leading-6 text-[0.875rem] mb-0" set:html={text} />
+                  </div>
+                  <div class="mt-[18px] pt-3.5 border-t border-[#eeeeee] flex items-center justify-between text-[13px] font-semibold text-brand-deep">
+                    <span class="text-[#555555] font-medium" set:html={meta} />
+                    <a href={`${p}/services#${pillarAnchors[i]}`} class="text-brand-deep hover:text-brand-deeper hover:underline" set:html={t.pillarCta} />
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+        <div class="mt-9 py-[34px] px-8 rounded-[10px] bg-board text-[#f3f5f2] border border-brand/20 max-576:py-6 max-576:px-[18px]" data-aos="fade-up" data-aos-delay="150">
+          <div class="flex flex-wrap items-end justify-between gap-4 pb-[18px] border-b border-white/14">
+            <div>
+              <div class="font-poppins-open text-[0.75rem] font-semibold tracking-widest uppercase text-brand mb-1.5" set:html={t.boardEyebrow} />
+              <h3 class="m-0 text-white text-[1.5rem] font-bold">{t.boardH3}</h3>
+              <p class="mt-1.5 mb-0 mx-0 text-[#a6b0a4] text-[0.875rem]">{t.boardSub}</p>
+            </div>
+          </div>
+          <ul class="list-none m-0 p-0">
+            {
+              t.skus.map(([name, price], i) => (
+                <li class="border-b border-white/11">
+                  <a
+                    href={`${p}/services/${skuSlugs[i][1]}`}
+                    class="grid grid-cols-[78px_minmax(0,1fr)_auto] items-center gap-x-[18px] gap-y-2 py-3.5 px-2 text-[#f3f5f2] [transition:background_0.18s_ease] hover:bg-brand/8 hover:text-white max-576:grid-cols-[minmax(0,1fr)] max-576:gap-[3px]"
+                  >
+                    <span class="font-cascadia text-[13px] font-semibold text-brand">{skuSlugs[i][0]}</span>
+                    <span class="text-[15px] font-medium" set:html={name} />
+                    <span class="font-poppins-open tabular-nums text-[0.875rem] font-semibold whitespace-nowrap max-576:text-brand">{price}</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <div class="mt-[22px] flex flex-wrap items-center gap-3">
+            <a
+              href={`${p}/services`}
+              class="inline-flex items-center gap-2 py-[11px] px-[22px] rounded-md bg-brand text-[#0b0e0b] text-[0.875rem] font-bold [transition:background_0.2s_ease] hover:bg-brand-strong hover:text-[#0b0e0b]"
+              set:html={t.boardAll}
+            />
+            <a
+              href={`${p}/terms`}
+              class="inline-flex items-center gap-2 py-2.5 px-[18px] rounded-md border border-white/28 text-[#f3f5f2] text-[0.875rem] font-semibold [transition:border-color_0.2s_ease,color_0.2s_ease] hover:border-brand hover:text-brand"
+              set:html={t.boardTerms}
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="bg-[linear-gradient(rgba(2,2,2,0.5),rgba(0,0,0,0.5)),url(/assets/img/cta-bg.jpg)] bg-fixed bg-center bg-cover py-[60px] px-0">
+      <div class={container} data-aos="zoom-in">
+        <div class="text-center">
+          <h3 class="text-white text-[28px] font-bold">{t.ctaH3}</h3>
+          <p class="text-white">{t.ctaP}</p>
+          <a
+            class="font-raleway font-semibold text-[1rem] tracking-[1px] inline-block py-2 px-7 rounded-[4px] [transition:0.5s] mt-2.5 border-2 border-white text-white hover:bg-brand hover:border-brand hover:text-ink me-2"
+            href={`${p}/services`}>{t.ctaCatalog}</a
+          >
+          <a
+            class="font-raleway font-semibold text-[1rem] tracking-[1px] inline-block py-2 px-7 rounded-[4px] [transition:0.5s] mt-2.5 border-2 border-white text-white hover:bg-brand hover:border-brand hover:text-ink"
+            href={t.ctaWaHref}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t.ctaWa}</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <div class={container} data-aos="fade-up">
+        <div class={sectionTitle}>
+          <h2 class={sectionTitleH2}>{t.portfolioTitle[0]}</h2>
+          <p class={sectionTitleP} set:html={t.portfolioTitle[1]} />
+        </div>
+        <div class={row} data-aos="fade-up" data-aos-delay="100">
+          <div class="flex justify-center">
+            <ul id="portfolio-flters" class="p-0 mt-0 mx-auto mb-5 list-none text-center">
+              {
+                t.filters.map((label, i) => (
+                  <li
+                    data-filter={["*", ".filter-seo", ".filter-campaign", ".filter-socmed", ".filter-web"][i]}
+                    class:list={[
+                      i === 0 && "filter-active",
+                      "cursor-pointer inline-block pt-2 px-[15px] pb-2.5 text-[0.875rem] font-semibold leading-none uppercase text-body mb-[5px] [transition:all_0.3s_ease-in-out] rounded-[3px] hover:text-ink hover:bg-brand [&.filter-active]:text-ink [&.filter-active]:bg-brand last:mr-0",
+                    ]}
+                  >
+                    {label}
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+        <div class:list={[row, "portfolio-container relative"]} data-aos="fade-up" data-aos-delay="200" data-masonry>
+          {
+            portfolio.map((item) => (
+              <div class:list={["lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto] portfolio-item mb-[30px]", item.filter]}>
+                <div class="group/wrap [transition:0.3s] relative overflow-hidden z-1 bg-ink/60 before:content-[''] before:bg-ink/60 before:absolute before:inset-0 before:[transition:all_ease-in-out_0.3s] before:z-2 before:opacity-0 hover:before:opacity-100">
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src={asset(`portfolio/${item.image}.webp`)}
+                    class="max-w-full h-auto [transition:all_ease-in-out_0.3s] group-hover/wrap:scale-120"
+                    alt=""
+                  />
+                  <div class="opacity-0 absolute inset-0 z-3 [transition:all_ease-in-out_0.3s] flex flex-col justify-end items-start p-5 group-hover/wrap:opacity-100">
+                    <h4 class="text-[1.25rem] text-white font-semibold">{item.title}</h4>
+                    <p class="text-white/70 text-[0.875rem] uppercase p-0 m-0 italic">{item.kind}</p>
+                    <div class="text-center z-4">
+                      <a
+                        href={asset(`portfolio/${item.image}.webp`)}
+                        data-gallery="portfolioGallery"
+                        class="portfolio-lightbox text-white mt-0 mr-[5px] mb-0 ml-0 text-[28px] inline-block [transition:0.3s] hover:text-brand"
+                        title={item.lightboxTitle}
+                      >
+                        <Icon name="bx-plus" />
+                      </a>
+                      <a href={`${t.base}portfolio-details.html`} title="More Details" class="text-white mt-0 mr-[5px] mb-0 ml-0 text-[28px] inline-block [transition:0.3s] hover:text-brand">
+                        <Icon name="bx-link" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section id="counts" class="counts">
+      <div class={container} data-aos="fade-up">
+        <div class={row}>
+          <div
+            class="image xl:w-5/12 xl:flex-[0_0_auto] flex items-stretch justify-center lg:justify-start bg-[url(/assets/img/counts-img.jpg)] bg-center bg-no-repeat bg-cover min-h-[400px] max-991:text-center"
+            data-aos="fade-right"
+            data-aos-delay="100"
+          >
+          </div>
+          <div class="xl:w-7/12 xl:flex-[0_0_auto] !ps-0 lg:!ps-12 lg:!pe-1 flex items-stretch" data-aos="fade-left" data-aos-delay="100">
+            <div class="py-[30px] px-0 flex flex-col justify-center">
+              <h3 class="font-bold text-[34px] text-ink">{t.countsH3}</h3>
+              <p class="mb-0">{t.countsP}</p>
+              <div class={row}>
+                {
+                  t.counts.map(([strong, rest], i) => (
+                    <div class="md:w-1/2 md:flex-[0_0_auto] md:flex md:items-stretch">
+                      <div class="py-5 px-0 w-full">
+                        <Icon name={i === 0 ? "bi-emoji-smile" : "bi-journal-richtext"} class="block text-[2.25rem] text-brand float-left" />
+                        <span data-counter-end={i === 0 ? "65" : "85"} data-counter-duration="2" class="text-[2.25rem] leading-[30px] block font-bold text-ink ml-[50px]"></span>
+                        <p class="pt-[15px] px-0 pb-0 mt-0 mr-0 mb-0 ml-[50px] font-raleway text-[0.875rem] text-[#3b3b3b]">
+                          <strong>{strong}</strong> {rest}
+                        </p>
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="bg-white py-[60px] px-0">
+      <div class={container} data-aos="fade-up">
+        <div class={sectionTitle}>
+          <h2 class={sectionTitleH2}>{t.teamTitle[0]}</h2>
+          <p class={sectionTitleP}>{t.teamTitle[1]}</p>
+        </div>
+        <div class:list={[row, "justify-center"]}>
+          {
+            team.map((member) => (
+              <div class="lg:w-1/4 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto] flex items-center" data-aos="fade-up" data-aos-delay={member.delay}>
+                <div class="group/member mb-5 overflow-hidden rounded-[5px] bg-white shadow-[0px_2px_15px_rgba(0,0,0,0.1)]">
+                  <div class="relative overflow-hidden">
+                    <img loading="lazy" decoding="async" src={asset(`team/${member.image}.webp`)} class="max-w-full h-auto" alt={member.alt} />
+                    <div class="absolute left-0 bottom-[30px] right-0 opacity-0 [transition:ease-in-out_0.3s] text-center group-hover/member:opacity-100 group-hover/member:bottom-[15px]">
+                      {(
+                        [
+                          [member.twitter, "bi-twitter"],
+                          ["#", "bi-facebook"],
+                          ["#", "bi-instagram"],
+                          ["#", "bi-linkedin"],
+                        ] as const
+                      ).map(([href, icon]) => (
+                        <a
+                          href={href}
+                          class="my-0 mx-[3px] rounded-[4px] w-9 h-9 bg-white/80 [transition:ease-in-out_0.3s] text-[#484848] inline-flex justify-center items-center text-[1.125rem] hover:text-ink hover:bg-brand"
+                        >
+                          <Icon name={icon} />
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                  <div class="py-[25px] px-[15px]">
+                    <h4 class="font-bold mb-[5px] text-[1.125rem] text-ink">{member.name}</h4>
+                    <span class="block text-[13px] font-normal text-[#aaaaaa]">{member.role}</span>
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class={container} data-aos="fade-up">
+        <div class={sectionTitle}>
+          <h2 class={sectionTitleH2}>{t.contactTitle[0]}</h2>
+          <p class={sectionTitleP}>{t.contactTitle[1]}</p>
+        </div>
+        <div>
+          <iframe
+            style="border: 0; width: 100%; height: 270px"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.6591830399225!2d106.78929841413706!3d-6.176359362240449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f65f73d4c9cb%3A0x144ec1e5914e9cc3!2sAPL%20Tower%2C%20RT.3%2FRW.5%2C%20Tj.%20Duren%20Sel.%2C%20Kec.%20Grogol%20petamburan%2C%20Kota%20Jakarta%20Barat%2C%20Daerah%20Khusus%20Ibukota%20Jakarta%2011470!5e0!3m2!1sid!2sid!4v1640794746998!5m2!1sid!2sid"
+            frameborder="0"
+            allowfullscreen></iframe>
+        </div>
+        <div class:list={[row, "mt-12"]}>
+          <div class="lg:w-1/3 lg:flex-[0_0_auto]">
+            <div class:list={["w-full bg-white", contactInfo]}>
+              <div>
+                <Icon name="bi-geo-alt" class={`${contactIcon} p-3`} />
+                <h4>{t.contactLabels[0]}</h4>
+                <p>Jl. Letjen S. Parman No.28</p>
+                <p>Grogol Petamburan</p>
+                <p>Kota Jakarta Barat</p>
+                <p>Daerah Khusus Ibukota Jakarta 11470</p>
+              </div>
+              <div class="mt-10">
+                <Icon name="bi-envelope" class={`${contactIcon} p-3`} />
+                <h4>{t.contactLabels[1]}</h4>
+                <p>bizzagi.id@gmail.com</p>
+              </div>
+              <div class="mt-10">
+                <Icon name="bi-phone" class={`${contactIcon} p-3`} />
+                <h4>{t.contactLabels[2]}</h4>
+                <p>+62 812 9985 1190</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-2/3 lg:flex-[0_0_auto] mt-12 lg:mt-0">
+            <form action={`${t.base}forms/contact.php`} method="post" role="form" class="php-email-form w-full bg-white" data-contact-form>
+              <div class={row}>
+                <div class="md:w-1/2 md:flex-[0_0_auto] pb-2">
+                  <input type="text" name="name" class={`${formControl} h-11`} id="name" placeholder={t.form.name} required />
+                </div>
+                <div class="md:w-1/2 md:flex-[0_0_auto] pb-2 mt-4 md:mt-0">
+                  <input type="email" class={`${formControl} h-11`} name="email" id="email" placeholder={t.form.email} required />
+                </div>
+              </div>
+              <div class="pb-2 mt-4">
+                <input type="text" class={`${formControl} h-11`} name="subject" id="subject" placeholder={t.form.subject} required />
+              </div>
+              <div class="pb-2 mt-4">
+                <textarea class={`${formControl} py-2.5 px-3`} name="message" rows="5" placeholder={t.form.message} required></textarea>
+              </div>
+              <div class="my-4">
+                <div
+                  class="loading hidden bg-white text-center p-[15px] [&.is-visible]:block before:content-[''] before:inline-block before:rounded-full before:w-6 before:h-6 before:mt-0 before:mr-2.5 before:-mb-1.5 before:ml-0 before:border-[3px] before:border-[#18d26e] before:border-t-[#eee] before:animate-spin"
+                >
+                  {t.form.loading}
+                </div>
+                <div class="error-message hidden text-white bg-[#ed3c0d] text-left p-[15px] font-semibold [&.is-visible]:block"></div>
+                <div class="sent-message hidden text-white bg-[#18d26e] text-center p-[15px] font-semibold [&.is-visible]:block">
+                  {t.form.sent}
+                </div>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="bg-brand border-0 py-2.5 px-6 text-ink [transition:0.4s] rounded-[4px] hover:bg-brand-strong">{t.form.submit}</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer
+    brand="Bizzagi"
+    infoClass="lg:w-1/4 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]"
+    social
+    columns={[
+      { title: t.footerLinksTitle, class: "lg:w-1/6 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: t.footerLinks.map(([href, label]) => ({ href, label })) },
+      { title: t.footerServicesTitle, class: "lg:w-1/4 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: footerServices },
+    ]}
+    newsletter={{ title: "Our Newsletter", text: t.newsletterText }}
+  >
+    <br />
+    <p>
+      Jl. Letjen S. Parman No.28 <br />
+      Grogol Petamburan Kota Jakarta Barat Daerah Khusus Ibukota Jakarta 11470
+      <br /><br />
+      <strong>Phone:</strong> +62 812 9985 1190<br />
+      <strong>Email:</strong> bizzagi.id@gmail.com<br />
+    </p>
+  </Footer>
+</LegacyLayout>

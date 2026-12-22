@@ -1,0 +1,22 @@
+---
+import { container } from "@/lib/gp";
+
+interface Props {
+  id?: string;
+  title: string;
+}
+
+const { id, title } = Astro.props;
+---
+
+<section id={id} class="breadcrumbs py-[15px] px-0 bg-[whitesmoke] min-h-10 mt-[74px] max-992:mt-[68px]">
+  <div class={container}>
+    <div class="flex justify-between items-center max-992:block">
+      <h2 class="text-[28px] font-normal">{title}</h2>
+      <ol class="flex flex-wrap list-none p-0 m-0 max-992:block">
+        <li class="max-992:inline-block"><a href="index.html">Home</a></li>
+        <li class="pl-2.5 before:inline-block before:pr-2.5 before:text-[#2f2f2f] before:content-['/'] max-992:inline-block">{title}</li>
+      </ol>
+    </div>
+  </div>
+</section>
