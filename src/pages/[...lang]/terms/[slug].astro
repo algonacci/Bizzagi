@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import CatalogLayout from "@/layouts/CatalogLayout.astro";
 import { LOCALES, catalogs, priceOf, type Category, type LocaleKey, type Service } from "@/lib/catalog";
+import { skuOgImage } from "@/lib/og-banner";
 import { SITE, escapeHtml, waLink } from "@/lib/site";
 import * as c from "@/lib/ui";
 
@@ -53,7 +54,7 @@ const sections = [
   pathSuffix={pathSuffix}
   title={ui.svcTermsTitle(svc)}
   description={ui.svcTermsDesc(svc)}
-  ogImage={`${SITE}/assets/img/og/banner_sku-${locale}-${svc.slug}.webp`}
+  ogImage={skuOgImage("terms", locale, svc.slug)}
   activeNav="terms"
   schemas={schemas}
 >

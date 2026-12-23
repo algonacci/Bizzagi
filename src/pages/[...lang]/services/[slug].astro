@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import CatalogLayout from "@/layouts/CatalogLayout.astro";
 import { LOCALES, catalogs, makeMetaTitle, priceOf, type Category, type LocaleKey, type Service } from "@/lib/catalog";
+import { skuOgImage } from "@/lib/og-banner";
 import { ORG_ID, SITE, escapeHtml, waLink } from "@/lib/site";
 import * as c from "@/lib/ui";
 
@@ -71,7 +72,7 @@ const orderTitle = "m-0 mb-3.5 font-serif font-semibold text-[1.2rem] tracking-[
   title={makeMetaTitle(`${svc.sku} – `, svc.title)}
   description={ui.detailDesc(svc, priceDisplay)}
   keywords={(svc.keywords || []).join(", ")}
-  ogImage={`${SITE}/assets/img/og/banner_sku-${locale}-${svc.slug}.webp`}
+  ogImage={skuOgImage("services", locale, svc.slug)}
   activeNav="services"
   schemas={schemas}
 >
