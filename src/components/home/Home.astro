@@ -81,7 +81,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
     logoImg={asset("New_bizzagi.png")}
     nav={t.nav.map((label, i) => ({ href: navHrefs[i], label, scrollto: navHrefs[i].startsWith("#"), active: i === 0 }))}
   >
-    <div slot="cta" class="inline-flex items-center gap-2.5">
+    <div slot="cta" class="inline-flex items-center gap-2.5 max-480:gap-1.5">
       <div
         class="inline-flex items-center h-9 p-[3px] rounded-[5px] border border-white/24 bg-[rgba(15,18,15,0.65)] font-poppins text-[0.75rem] font-semibold [&>*]:inline-flex [&>*]:items-center [&>*]:justify-center [&>*]:h-full [&>*]:px-[9px] [&>*]:rounded-[3px] [&>*]:text-white/78 [&>*]:[transition:color_0.2s_ease,background_0.2s_ease] [&>a:hover]:text-white [&>.is-current]:bg-brand [&>.is-current]:text-[#0b0e0b]"
         aria-label={t.langAria}
@@ -94,7 +94,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
       </div>
       <a
         href={`${p}/services`}
-        class="get-started-btn text-white rounded-[4px] pt-[7px] px-[25px] pb-2 whitespace-nowrap [transition:0.3s] text-[0.875rem] inline-block border-2 border-brand hover:bg-brand-strong hover:text-[#343a40] max-992:px-5 max-992:mr-[15px]"
+        class="get-started-btn text-white rounded-[4px] pt-[7px] px-[25px] pb-2 whitespace-nowrap [transition:0.3s] text-[0.875rem] inline-block border-2 border-brand hover:bg-brand-strong hover:text-[#343a40] max-992:px-5 max-992:mr-[15px] max-480:px-2.5 max-480:mr-2.5 max-[359px]:hidden"
         >{t.catalogCta}</a
       >
     </div>
