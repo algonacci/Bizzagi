@@ -160,7 +160,6 @@ const id = {
     ["/blog/social-media-marketing-untuk-bisnis", "Social Media Marketing untuk Bisnis"],
   ],
   footerServicesTitle: "Layanan Kami",
-  newsletterText: "Berlangganan email untuk update info terbaru dari kami",
 };
 
 type HomeCopy = typeof id;
@@ -264,7 +263,6 @@ const en: HomeCopy = {
     ["/blog/social-media-marketing-untuk-bisnis", "Social Media Marketing untuk Bisnis"],
   ],
   footerServicesTitle: "Our Services",
-  newsletterText: "Subscribe for productized service updates and guides",
 };
 
 export const home = { id, en };

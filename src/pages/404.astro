@@ -1,0 +1,22 @@
+---
+import BlogShell from "@/components/blog/BlogShell.astro";
+import { container } from "@/lib/gp";
+
+const primary = "inline-block rounded-[4px] border-2 border-brand bg-brand px-6 py-2.5 font-semibold text-ink [transition:0.3s] hover:border-brand-strong hover:bg-brand-strong hover:text-ink";
+const secondary = "inline-block rounded-[4px] border-2 border-ink px-6 py-2.5 font-semibold text-ink [transition:0.3s] hover:bg-ink hover:text-white";
+---
+
+<BlogShell title="Halaman tidak ditemukan | Bizzagi">
+  <meta slot="head" name="robots" content="noindex, follow" />
+  <section class="pt-[160px] pb-[100px] max-md:pt-[120px] max-md:pb-16">
+    <div class={container}>
+      <h1 class="m-0 max-w-[20ch] font-poppins text-[clamp(1.75rem,3.3vw,2.75rem)] leading-[1.18] font-bold text-balance text-ink">Halaman ini tidak ditemukan</h1>
+      <p class="mt-4 mb-0 max-w-[60ch]">Alamatnya mungkin salah ketik atau halamannya sudah dipindah. Coba mulai dari beranda atau katalog layanan.</p>
+      <p lang="en" class="mt-2 mb-0 max-w-[60ch]">This page does not exist. Go to the <a href="/en" class="text-ink underline">English homepage</a>.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="/" class={primary}>Ke beranda</a>
+        <a href="/services" class={secondary}>Lihat katalog layanan</a>
+      </div>
+    </div>
+  </section>
+</BlogShell>
