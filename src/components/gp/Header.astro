@@ -1,6 +1,7 @@
 ---
 import Icon from "@/components/Icon.astro";
 import { container } from "@/lib/gp";
+import { imageSize } from "@/lib/image-size";
 
 export type NavItem = { href: string; label: string; scrollto?: boolean; active?: boolean; dropdown?: boolean };
 
@@ -15,6 +16,7 @@ interface Props {
 
 const { inner = false, logoHref, logoImg, logoText, logoTag = "div", nav } = Astro.props;
 const Logo = logoTag;
+const logoSize = logoImg ? imageSize("New_bizzagi.png") : undefined;
 const link =
   "flex items-center justify-between py-2.5 pr-0 pl-[30px] text-[15px] font-semibold text-white whitespace-nowrap [transition:0.3s] hover:text-brand group-hover/li:text-brand [&.active]:text-brand [.navbar-mobile_&]:pl-5 [.navbar-mobile_&]:pr-5 [.navbar-mobile_&]:text-ink [.navbar-mobile_&]:hover:bg-brand [.navbar-mobile_&]:[&.active]:bg-brand [.navbar-mobile_&]:group-hover/li:bg-brand";
 const subLink =
@@ -33,7 +35,7 @@ const subLink =
       {
         logoImg ? (
           <a href={logoHref} class="text-white">
-            <img src={logoImg} alt="Logo Bizzagi" class="max-h-10 max-480:w-[104px]" />
+            <img src={logoImg} alt="Logo Bizzagi" width={logoSize?.width} height={logoSize?.height} class="h-auto w-auto max-h-10 max-480:w-[104px]" />
           </a>
         ) : (
           <a href={logoHref} class="text-white">

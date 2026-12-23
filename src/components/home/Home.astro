@@ -39,7 +39,7 @@ const footerServices = [
   { href: `${p}/services/technical-seo-audit`, label: "BZ-007 Technical SEO + GEO" },
   { href: `${p}/services/ai-whatsapp-support-agent`, label: "BZ-023 AI WhatsApp Agent" },
 ];
-const contactInfo = "[&_h4]:pl-[60px] [&_h4]:text-[22px] [&_h4]:font-semibold [&_h4]:mb-[5px] [&_h4]:text-ink [&_p]:pl-[60px] [&_p]:mb-0 [&_p]:text-[0.875rem] [&_p]:text-[#484848]";
+const contactInfo = "[&_h3]:pl-[60px] [&_h3]:text-[22px] [&_h3]:font-semibold [&_h3]:mb-[5px] [&_h3]:text-ink [&_p]:pl-[60px] [&_p]:mb-0 [&_p]:text-[0.875rem] [&_p]:text-[#484848]";
 const contactIcon = "text-[1.25rem] bg-brand text-ink float-left w-11 h-11 flex justify-center items-center rounded-[4px] [transition:all_0.3s_ease-in-out]";
 const formControl =
   "block w-full py-1.5 px-3 text-[0.875rem] font-normal leading-normal text-[#212529] bg-white bg-clip-padding border border-[#767f87] appearance-none rounded-[4px] [transition:border-color_0.15s_ease-in-out,box-shadow_0.15s_ease-in-out] focus:border-brand-deep focus:outline-1 focus:outline-brand-deep aria-invalid:border-[#b42318] aria-invalid:outline-[#b42318]";
@@ -136,7 +136,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
       <div class={container} data-aos="fade-up">
         <div class={row}>
           <div class:list={[col.half, "order-1 lg:order-2"]} data-aos="fade-left" data-aos-delay="100">
-            <img src={asset("about.jpg")} class="max-w-full h-auto" alt="About Bizzagi" />
+            <img src={asset("about.jpg")} {...imageSize("about.jpg")} class="max-w-full h-auto" alt="About Bizzagi" />
           </div>
           <div class:list={[col.half, "pt-6 lg:pt-0 order-2 lg:order-1"]} data-aos="fade-right" data-aos-delay="100">
             <h3 class="font-bold text-[28px] font-poppins" set:html={t.aboutH3} />
@@ -167,6 +167,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                     loading="lazy"
                     decoding="async"
                     src={asset(`clients/${client.file}`)}
+                    {...imageSize(`clients/${client.file}`)}
                     class="max-w-full h-auto opacity-50 [transition:0.3s] grayscale hover:grayscale-0 hover:opacity-100"
                     alt={client.alt}
                   />
@@ -214,9 +215,9 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                     <div class="mt-0 mx-0 mb-[18px] w-[52px] h-[52px] bg-brand rounded-[4px] flex items-center justify-center [transition:0.3s]">
                       <Icon name={pillarIcons[i]} class="text-ink text-[28px] [transition:ease-in-out_0.3s]" />
                     </div>
-                    <h4 class="font-bold mb-2.5 text-[1.25rem]">
+                    <h3 class="font-bold mb-2.5 text-[1.25rem]">
                       <a href={`${p}/services#${pillarAnchors[i]}`} class="text-ink [transition:ease-in-out_0.3s] hover:text-brand-deep" set:html={heading} />
-                    </h4>
+                    </h3>
                     <p class="leading-6 text-[0.875rem] mb-0" set:html={text} />
                   </div>
                   <div class="mt-[18px] pt-3.5 border-t border-[#eeeeee] flex items-center justify-between text-[13px] font-semibold text-brand-deep">
@@ -329,7 +330,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                     alt=""
                   />
                   <div class="opacity-0 absolute inset-0 z-3 [transition:all_ease-in-out_0.3s] flex flex-col justify-end items-start p-5 group-hover/wrap:opacity-100">
-                    <h4 class="text-[1.25rem] text-white font-semibold">{item.title}</h4>
+                    <h3 class="text-[1.25rem] text-white font-semibold">{item.title}</h3>
                     <p class="text-white/70 text-[0.875rem] uppercase p-0 m-0 italic">{item.kind}</p>
                     <div class="text-center z-4">
                       <a
@@ -340,7 +341,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                       >
                         <Icon name="bx-plus" />
                       </a>
-                      <a href={`${t.base}portfolio-details.html`} title="More Details" class="text-white mt-0 mr-[5px] mb-0 ml-0 text-[28px] inline-block [transition:0.3s] hover:text-brand">
+                      <a href="/portfolio-details" title="More Details" class="text-white mt-0 mr-[5px] mb-0 ml-0 text-[28px] inline-block [transition:0.3s] hover:text-brand">
                         <Icon name="bx-link" />
                       </a>
                     </div>
@@ -419,7 +420,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                     </div>
                   </div>
                   <div class="py-[25px] px-[15px]">
-                    <h4 class="font-bold mb-[5px] text-[1.125rem] text-ink">{member.name}</h4>
+                    <h3 class="font-bold mb-[5px] text-[1.125rem] text-ink">{member.name}</h3>
                     <span class="block text-[13px] font-normal text-[#aaaaaa]">{member.role}</span>
                   </div>
                 </div>
@@ -448,7 +449,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
             <div class:list={["w-full bg-white", contactInfo]}>
               <div>
                 <Icon name="bi-geo-alt" class={`${contactIcon} p-3`} />
-                <h4>{t.contactLabels[0]}</h4>
+                <h3>{t.contactLabels[0]}</h3>
                 <p>Jl. Letjen S. Parman No.28</p>
                 <p>Grogol Petamburan</p>
                 <p>Kota Jakarta Barat</p>
@@ -456,12 +457,12 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
               </div>
               <div class="mt-10">
                 <Icon name="bi-envelope" class={`${contactIcon} p-3`} />
-                <h4>{t.contactLabels[1]}</h4>
+                <h3>{t.contactLabels[1]}</h3>
                 <p>bizzagi.id@gmail.com</p>
               </div>
               <div class="mt-10">
                 <Icon name="bi-phone" class={`${contactIcon} p-3`} />
-                <h4>{t.contactLabels[2]}</h4>
+                <h3>{t.contactLabels[2]}</h3>
                 <p>+62 812 9985 1190</p>
               </div>
             </div>

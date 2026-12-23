@@ -2,6 +2,7 @@
 import "@/styles/global.css";
 import { LOCALES, catalogs, type LocaleKey } from "@/lib/catalog";
 import { SITE, organizationSchema, waLink } from "@/lib/site";
+import { imageSize } from "@/lib/image-size";
 import { btn, wrap } from "@/lib/ui";
 
 interface Props {
@@ -25,6 +26,7 @@ const footerWa = waLink(meta.whatsappNumber, ui.footerWaText);
 const idHref = pathSuffix || "/";
 const enHref = `/en${pathSuffix}`;
 const ldJson = [...schemas, organizationSchema("id")].map((schema) => JSON.stringify(schema));
+const logoSize = imageSize("New_bizzagi.png");
 
 const navBase =
   "text-[0.92rem] font-medium [transition:color_0.2s_ease] hover:text-bz-accent max-768:w-full max-768:py-[11px] max-768:px-0 max-768:border-b max-768:border-bz-border max-768:last:border-b-0";
@@ -81,7 +83,7 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
     <header class="sticky top-0 z-90 h-header bg-bz-header backdrop-blur-[14px] border-b border-bz-border">
       <div class:list={[wrap, "h-full flex items-center justify-between gap-5"]}>
         <a href={loc.homeHref} class="inline-flex items-center gap-2.5 shrink-0" aria-label={ui.brandAria}>
-          <img src="/assets/img/New_bizzagi.png" alt="Bizzagi" class="h-[30px] w-auto light:[filter:invert(1)_hue-rotate(180deg)_brightness(0.75)]" />
+          <img src="/assets/img/New_bizzagi.png" alt="Bizzagi" width={logoSize.width} height={logoSize.height} class="h-[30px] w-auto light:[filter:invert(1)_hue-rotate(180deg)_brightness(0.75)]" />
         </a>
 
         <nav
@@ -125,7 +127,7 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
       <div class:list={[wrap, "flex flex-wrap items-start justify-between gap-x-9 gap-y-6"]}>
         <div>
           <a href={loc.homeHref} class="inline-flex items-center gap-2.5 shrink-0" aria-label={ui.brandAria}>
-            <img src="/assets/img/New_bizzagi.png" alt="Bizzagi" class="h-[30px] w-auto light:[filter:invert(1)_hue-rotate(180deg)_brightness(0.75)]" />
+            <img src="/assets/img/New_bizzagi.png" alt="Bizzagi" width={logoSize.width} height={logoSize.height} class="h-[30px] w-auto light:[filter:invert(1)_hue-rotate(180deg)_brightness(0.75)]" />
           </a>
           <p class="mt-2.5 mb-1 mx-0 text-[0.9rem] text-bz-muted max-w-[44ch]">{ui.footerTagline(meta.legalEntity)}</p>
           <div class="text-[0.82rem] text-bz-faint">&copy; 2026 Bizzagi &middot; {meta.address}</div>

@@ -7,6 +7,7 @@ import { SITE } from "@/lib/site";
 
 const posts = await getPosts();
 const url = `${SITE}/blog`;
+const title = "Blog panduan digital marketing | Bizzagi";
 const description =
   "Artikel dan panduan digital marketing dari Bizzagi: SEO, social media marketing, iklan digital, dan content marketing untuk bisnis Indonesia.";
 const schemas = [
@@ -21,12 +22,12 @@ const schemas = [
 ];
 ---
 
-<BlogShell title="Blog | Bizzagi">
-  <SeoHead slot="head" title="Blog | Bizzagi" description={description} url={url} image={`${SITE}/assets/img/BIZZAGI.png`} schemas={schemas} />
+<BlogShell title={title}>
+  <SeoHead slot="head" title={title} description={description} url={url} image={`${SITE}/assets/img/BIZZAGI.png`} schemas={schemas} />
   <section class="blog-content pt-[120px] px-0 pb-[60px] max-md:pt-[100px] max-md:pb-9">
     <div class={container}>
       <div class="pb-[30px]">
-        <h2 class={`${sectionTitleH2} text-brand-deep! font-semibold! leading-[1.25]! mb-[0.65rem]! after:w-16! after:h-0.5! after:bg-brand-strong!`}>Blog</h2>
+        <h1 class={`${sectionTitleH2} text-brand-deep! font-semibold! leading-[1.25]! mb-[0.65rem]! after:w-16! after:h-0.5! after:bg-brand-strong!`}>Blog</h1>
         <p
           class={`${sectionTitleP} normal-case! text-[clamp(1.75rem,3.3vw,2.75rem)]! leading-[1.18] tracking-[-0.035em] text-balance max-w-[28ch]`}
         >
