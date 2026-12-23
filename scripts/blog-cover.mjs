@@ -36,7 +36,7 @@ const quote = (text) => `"${text.replace(/"/g, "'").replace(/\s+/g, " ").trim()}
 
 for (const file of readdirSync(SOURCE).filter((name) => name.endsWith(".md")).sort()) {
   const path = join(SOURCE, file);
-  const raw = readFileSync(path, "utf8");
+  const raw = readFileSync(path, "utf8").replace(/\r\n/g, "\n");
   const match = raw.match(/^---\n([\s\S]*?)\n---\n/);
   if (!match || /^cover:/m.test(match[1])) continue;
   const query = match[1].match(/^cover_query:\s*(.+)$/m)?.[1].replace(/^"(.*)"$/, "$1");

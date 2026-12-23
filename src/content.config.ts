@@ -6,9 +6,9 @@ import { z } from "astro/zod";
 
 const SOURCE = resolve("blog-src");
 
-// Content Hub writes front matter as plain `key: value` lines (titles may contain ": "), which YAML rejects, so parse it the way the old scripts/blog.mjs did.
+// Not YAML: hand-written titles may contain ": " without quotes.
 function parseFile(file: string) {
-  const raw = readFileSync(join(SOURCE, file), "utf8");
+  const raw = readFileSync(join(SOURCE, file), "utf8").replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
   const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!match) throw new Error(`blog-src/${file}: missing front matter`);
   const data = Object.fromEntries(
@@ -53,7 +53,7 @@ const blog = defineCollection({
       description: z.string().min(1, "front matter needs description").max(155, "description exceeds 155 characters"),
       date,
       keyword: z.string().min(1, "front matter needs keyword"),
-      updated: z.string().optional(),
+      updated: date.optional(),
       cover: z.string().optional(),
       cover_alt: z.string().optional(),
       cover_author: z.string().optional(),
@@ -61,7 +61,10 @@ const blog = defineCollection({
       cover_source_url: z.string().optional(),
       cover_query: z.string().optional(),
     })
-    .refine((data) => `${data.title} | Bizzagi`.length <= 60, { message: 'title + " | Bizzagi" exceeds 60 characters' }),
+    .refine((data) => `${data.title} | Bizzagi`.length <= 60, { message: 'title + " | Bizzagi" exceeds 60 characters' })
+    .refine((data) => !data.cover || (data.cover.startsWith("https://images.unsplash.com/") && data.cover_author && data.cover_author_url && data.cover_source_url), {
+      message: "cover must be an images.unsplash.com URL with cover_author, cover_author_url and cover_source_url",
+    }),
 });
 
 export const collections = { blog };
