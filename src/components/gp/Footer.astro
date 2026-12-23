@@ -9,11 +9,10 @@ interface Props {
   infoClass: string;
   columns: Column[];
   social?: boolean;
-  newsletter?: { title: string; text: string };
   credits?: boolean;
 }
 
-const { brand, infoClass, columns, social = false, newsletter, credits = false } = Astro.props;
+const { brand, infoClass, columns, social = false, credits = false } = Astro.props;
 const socialLink =
   "text-[1.125rem] inline-block bg-[#292929] text-white leading-none py-2 px-0 mr-1 rounded-[4px] text-center w-9 h-9 [transition:0.3s] hover:bg-brand hover:text-ink";
 const socials = [
@@ -61,21 +60,6 @@ const socials = [
               </ul>
             </div>
           ))
-        }
-        {
-          newsletter && (
-            <div class="lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]">
-              <h4 class={footerH4}>{newsletter.title}</h4>
-              <p class="mb-4">{newsletter.text}</p>
-              <form action="" method="post" class="mt-[30px] bg-white py-1.5 px-2.5 relative rounded-[4px]">
-                <input type="email" name="email" class="border-0 p-1 w-[calc(100%-110px)]" /><input
-                  type="submit"
-                  value="Subscribe"
-                  class="absolute top-0 -right-0.5 bottom-0 border-0 text-[1rem] py-0 px-5 bg-brand text-ink [transition:0.3s] rounded-[0_4px_4px_0] hover:bg-brand-strong"
-                />
-              </form>
-            </div>
-          )
         }
       </div>
     </div>
