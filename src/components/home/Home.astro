@@ -5,6 +5,7 @@ import Header from "@/components/gp/Header.astro";
 import LegacyLayout from "@/layouts/LegacyLayout.astro";
 import { clients, featureIcons, heroIcons, heroLabels, pillarAnchors, pillarIcons, portfolio, skuSlugs, team, type HomeCopy } from "@/data/home";
 import { container, gy4, row, sectionTitle, sectionTitleH2, sectionTitleP } from "@/lib/gp";
+import { catalogs } from "@/lib/catalog";
 import { imageSize } from "@/lib/image-size";
 import { organizationSchema } from "@/lib/site";
 
@@ -41,7 +42,8 @@ const footerServices = [
 const contactInfo = "[&_h4]:pl-[60px] [&_h4]:text-[22px] [&_h4]:font-semibold [&_h4]:mb-[5px] [&_h4]:text-ink [&_p]:pl-[60px] [&_p]:mb-0 [&_p]:text-[0.875rem] [&_p]:text-[#484848]";
 const contactIcon = "text-[1.25rem] bg-brand text-ink float-left w-11 h-11 flex justify-center items-center rounded-[4px] [transition:all_0.3s_ease-in-out]";
 const formControl =
-  "block w-full py-1.5 px-3 text-[0.875rem] font-normal leading-normal text-[#212529] bg-white bg-clip-padding border border-[#ced4da] appearance-none rounded-[4px] [transition:border-color_0.15s_ease-in-out,box-shadow_0.15s_ease-in-out] placeholder:text-[#6c757d] focus:text-[#212529] focus:bg-white focus:border-brand focus:outline-0 focus:shadow-none";
+  "block w-full py-1.5 px-3 text-[0.875rem] font-normal leading-normal text-[#212529] bg-white bg-clip-padding border border-[#767f87] appearance-none rounded-[4px] [transition:border-color_0.15s_ease-in-out,box-shadow_0.15s_ease-in-out] focus:border-brand-deep focus:outline-1 focus:outline-brand-deep aria-invalid:border-[#b42318] aria-invalid:outline-[#b42318]";
+const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
 ---
 
 <LegacyLayout lang={t.lang} title={title} hotjar>
@@ -465,34 +467,34 @@ const formControl =
             </div>
           </div>
           <div class="lg:w-2/3 lg:flex-[0_0_auto] mt-12 lg:mt-0">
-            <form action={`${t.base}forms/contact.php`} method="post" role="form" class="php-email-form w-full bg-white" data-contact-form>
+            <form class="w-full bg-white" data-contact-form data-wa-phone={catalogs.id.meta.whatsappNumber} data-intro={t.form.intro} data-missing={t.form.missing} data-bad-email={t.form.badEmail}>
               <div class={row}>
                 <div class="md:w-1/2 md:flex-[0_0_auto] pb-2">
-                  <input type="text" name="name" class={`${formControl} h-11`} id="name" placeholder={t.form.name} required />
+                  <label for="name" class={formLabel}>{t.form.name}</label>
+                  <input type="text" name="name" class={`${formControl} h-11`} id="name" autocomplete="name" required />
                 </div>
                 <div class="md:w-1/2 md:flex-[0_0_auto] pb-2 mt-4 md:mt-0">
-                  <input type="email" class={`${formControl} h-11`} name="email" id="email" placeholder={t.form.email} required />
+                  <label for="email" class={formLabel}>{t.form.email}</label>
+                  <input type="email" class={`${formControl} h-11`} name="email" id="email" autocomplete="email" required />
                 </div>
               </div>
               <div class="pb-2 mt-4">
-                <input type="text" class={`${formControl} h-11`} name="subject" id="subject" placeholder={t.form.subject} required />
+                <label for="subject" class={formLabel}>{t.form.subject}</label>
+                <input type="text" class={`${formControl} h-11`} name="subject" id="subject" required />
               </div>
               <div class="pb-2 mt-4">
-                <textarea class={`${formControl} py-2.5 px-3`} name="message" rows="5" placeholder={t.form.message} required></textarea>
+                <label for="message" class={formLabel}>{t.form.message}</label>
+                <textarea class={`${formControl} py-2.5 px-3`} name="message" id="message" rows="5" required></textarea>
               </div>
               <div class="my-4">
-                <div
-                  class="loading hidden bg-white text-center p-[15px] [&.is-visible]:block before:content-[''] before:inline-block before:rounded-full before:w-6 before:h-6 before:mt-0 before:mr-2.5 before:-mb-1.5 before:ml-0 before:border-[3px] before:border-[#18d26e] before:border-t-[#eee] before:animate-spin"
-                >
-                  {t.form.loading}
-                </div>
-                <div class="error-message hidden text-white bg-[#ed3c0d] text-left p-[15px] font-semibold [&.is-visible]:block"></div>
-                <div class="sent-message hidden text-white bg-[#18d26e] text-center p-[15px] font-semibold [&.is-visible]:block">
-                  {t.form.sent}
-                </div>
+                <p role="alert" id="contact-error" data-form-error class="hidden mb-0 text-white bg-[#b42318] text-left p-[15px] font-semibold [&.is-visible]:block"></p>
+                <p role="status" data-form-opening class="hidden mb-0 text-ink bg-[#e6f9e4] text-left p-[15px] [&.is-visible]:block">
+                  {t.form.opening}{" "}
+                  <a data-wa-link target="_blank" rel="noopener noreferrer" class="font-semibold underline text-brand-deeper">{t.form.fallback}</a>
+                </p>
               </div>
               <div class="text-center">
-                <button type="submit" class="bg-brand border-0 py-2.5 px-6 text-ink [transition:0.4s] rounded-[4px] hover:bg-brand-strong">{t.form.submit}</button>
+                <button type="submit" class="bg-brand border-0 min-h-11 py-2.5 px-6 text-ink [transition:0.4s] rounded-[4px] cursor-pointer hover:bg-brand-strong">{t.form.submit}</button>
               </div>
             </form>
           </div>

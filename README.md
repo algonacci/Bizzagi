@@ -21,7 +21,7 @@ Vercel menjalankan `npm ci` dan `npm run build`, lalu menyajikan `dist/` (lihat 
 - `src/pages/` halaman: beranda ID/EN, katalog `services`, `terms`, blog, `sitemap.xml`.
 - `data/services.json` (ID) dan `data/services.en.json` (EN) sumber katalog layanan.
 - `blog-src/*.md` sumber artikel blog.
-- `public/` file yang disajikan apa adanya (`/assets/img/...`, `robots.txt`, `llms.txt`, file verifikasi Google, `forms/`).
+- `public/` file yang disajikan apa adanya (`/assets/img/...`, `robots.txt`, `llms.txt`, file verifikasi Google).
 
 ## Menambah layanan
 
