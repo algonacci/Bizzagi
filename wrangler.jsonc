@@ -2,6 +2,7 @@
   "name": "bizzagi",
   "compatibility_date": "2026-12-21",
   "workers_dev": true,
+  "routes": [{ "pattern": "bizzagi.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     "html_handling": "drop-trailing-slash"
