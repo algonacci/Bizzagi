@@ -1,0 +1,11 @@
+/*
+  Strict-Transport-Security: max-age=63072000
+
+https://:host.sociopath-xyz.workers.dev/*
+  X-Robots-Tag: noindex
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

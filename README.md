@@ -14,7 +14,17 @@ npm run build    # hasil ke dist/
 npm run preview  # menyajikan dist/
 ```
 
-Vercel menjalankan `npm ci` dan `npm run build`, lalu menyajikan `dist/` (lihat `vercel.json`). HTML hasil build tidak di-commit.
+HTML hasil build tidak di-commit.
+
+## Hosting
+
+Hosting sedang dipindah ke Cloudflare Workers Static Assets. Sampai domain dialihkan, bizzagi.com tetap disajikan Vercel dari `main` (lihat `vercel.json`).
+
+```sh
+npm run deploy   # astro build, lalu wrangler deploy
+```
+
+Tidak ada skrip Worker, cron, D1, KV, atau R2: permintaan ke aset statis gratis dan tidak dihitung ke batas 100.000 permintaan per hari. Alamat `workers.dev` diberi `X-Robots-Tag: noindex` lewat `public/_headers`.
 
 ## Struktur
 

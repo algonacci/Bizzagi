@@ -10,6 +10,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "deploy": "astro build && npx wrangler@4 deploy",
     "check": "astro check",
     "astro": "astro"
   },
