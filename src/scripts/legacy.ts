@@ -1,4 +1,6 @@
-// Behaviour of the old Gp template (main.js) plus small replacements for AOS, Swiper, Isotope, GLightbox, PureCounter and validate.js.
+import { waLink } from "@/lib/site";
+
+// Behaviour of the old Gp template (main.js) plus small replacements for AOS, Swiper, Isotope, GLightbox and PureCounter.
 const $ = <T extends Element = HTMLElement>(selector: string) => document.querySelector<T>(selector);
 const $$ = <T extends Element = HTMLElement>(selector: string) => [...document.querySelectorAll<T>(selector)];
 
@@ -283,32 +285,35 @@ if (counters.length) {
   }
 }
 
-// Contact form (validate.js: POST to the form action, show loading, error or sent message).
+// Contact form: compose a WhatsApp message from the fields. window.open with noopener returns null, so the fallback link is always shown.
 for (const form of $$<HTMLFormElement>("[data-contact-form]")) {
-  const loading = form.querySelector(".loading");
-  const error = form.querySelector(".error-message");
-  const sent = form.querySelector(".sent-message");
-  const fail = (message: unknown) => {
-    loading?.classList.remove("is-visible");
-    if (error) error.innerHTML = String(message);
-    error?.classList.add("is-visible");
-  };
-  form.addEventListener("submit", async (event) => {
+  const { waPhone = "", intro = "", missing = "", badEmail = "" } = form.dataset;
+  const fields = [...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("input, textarea")];
+  const error = form.querySelector<HTMLElement>("[data-form-error]")!;
+  const opening = form.querySelector<HTMLElement>("[data-form-opening]")!;
+  const link = form.querySelector<HTMLAnchorElement>("[data-wa-link]")!;
+  const labelOf = (field: HTMLInputElement | HTMLTextAreaElement) => field.labels?.[0]?.textContent?.trim() ?? field.name;
+  form.noValidate = true;
+
+  form.addEventListener("submit", (event) => {
     event.preventDefault();
-    const action = form.getAttribute("action");
-    if (!action) return fail("The form action property is not set!");
-    loading?.classList.add("is-visible");
-    error?.classList.remove("is-visible");
-    sent?.classList.remove("is-visible");
-    try {
-      const response = await fetch(action, { method: "POST", body: new FormData(form), headers: { "X-Requested-With": "XMLHttpRequest" } });
-      const data = await response.text();
-      loading?.classList.remove("is-visible");
-      if (data.trim() !== "OK") throw new Error(data ? data : `Form submission failed and no error message returned from: ${action}`);
-      sent?.classList.add("is-visible");
-      form.reset();
-    } catch (err) {
-      fail(err);
+    const empty = fields.filter((field) => !field.value.trim());
+    const invalid = empty.length ? empty : fields.filter((field) => field.validity.typeMismatch);
+    for (const field of fields) {
+      field.removeAttribute("aria-invalid");
+      field.removeAttribute("aria-describedby");
     }
+    for (const field of invalid) {
+      field.setAttribute("aria-invalid", "true");
+      field.setAttribute("aria-describedby", error.id);
+    }
+    error.textContent = empty.length ? `${missing} ${empty.map(labelOf).join(", ")}.` : badEmail;
+    error.classList.toggle("is-visible", invalid.length > 0);
+    opening.classList.toggle("is-visible", !invalid.length);
+    if (invalid.length) return invalid[0].focus();
+
+    const lines = fields.map((field) => `${labelOf(field)}:${field instanceof HTMLTextAreaElement ? "\n" : " "}${field.value.trim()}`);
+    link.href = waLink(waPhone, [intro, "", ...lines].join("\n"));
+    window.open(link.href, "_blank", "noopener,noreferrer");
   });
 }
