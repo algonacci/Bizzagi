@@ -95,11 +95,13 @@ const subLink =
           )
         }
       </ul>
-      <i
-        class="mobile-nav-toggle not-italic text-white text-[28px] cursor-pointer hidden leading-none [transition:0.5s] max-991:block [.navbar-mobile_&]:absolute [.navbar-mobile_&]:top-[15px] [.navbar-mobile_&]:right-[15px]"
-        role="button"
-        tabindex="0"
-        ><Icon name="bi-list" class="[.navbar-mobile_&]:hidden" /><Icon name="bi-x" class="hidden [.navbar-mobile_&]:inline" /></i
+      <button
+        type="button"
+        class="mobile-nav-toggle p-0 border-0 bg-transparent text-white text-[28px] cursor-pointer hidden leading-none [transition:0.5s] max-991:block [.navbar-mobile_&]:absolute [.navbar-mobile_&]:top-[15px] [.navbar-mobile_&]:right-[15px]"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="navbar"
+        ><Icon name="bi-list" class="[.navbar-mobile_&]:hidden" /><Icon name="bi-x" class="hidden [.navbar-mobile_&]:inline" /></button
       >
     </nav>
 

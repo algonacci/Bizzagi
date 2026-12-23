@@ -1,3 +1,5 @@
+import { imageSize } from "@/lib/image-size";
+
 // Homepage copy per locale, taken verbatim from the former index.html and en/index.html.
 const portfolio = [
   ["porto-3", "filter-web", "100 Website Untuk UMKM", "Web development", "App 1"],
@@ -23,7 +25,7 @@ const portfolio = [
   ["porto-21", "", "Algigod", "Social Media Content", "App 1"],
   ["porto-22", "", "Seedhood", "Social Media Content", "App 1"],
   ["porto-23", "", "Algigod", "Social Media Content", "App 1"],
-].map(([image, filter, title, kind, lightboxTitle]) => ({ image, filter, title, kind, lightboxTitle }));
+].map(([image, filter, title, kind, lightboxTitle]) => ({ image, filter, title, kind, lightboxTitle, ...imageSize(`portfolio/${image}.webp`) }));
 
 const team = [
   ["eric", "Eric", "Eric Julianto", "Project Manager", "https://x.com/algonacci", "100"],

@@ -46,14 +46,6 @@ const t = isEn
     };
 
   const root = document.documentElement;
-const savedTheme = (() => {
-  try {
-    return localStorage.getItem("bizzagi-theme");
-  } catch {
-    return null;
-  }
-})();
-if (savedTheme === "light") root.setAttribute("data-theme", "light");
 
 const themeBtn = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
 const syncThemeIcon = () => {

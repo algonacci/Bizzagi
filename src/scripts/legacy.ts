@@ -12,7 +12,8 @@ const pageTop = (el: HTMLElement) => {
 };
 
 const scrollToHash = (hash: string) => {
-  const target = document.querySelector<HTMLElement>(hash);
+  // Ad and analytics hashes such as #gclid=x are not valid selectors.
+  const target = document.getElementById(hash.slice(1));
   if (!target) return;
   window.scrollTo({ top: target.offsetTop - (header?.offsetHeight ?? 0), behavior: "smooth" });
 };
@@ -32,7 +33,12 @@ const onScroll = () => {
 window.addEventListener("load", onScroll);
 document.addEventListener("scroll", onScroll);
 
-$(".mobile-nav-toggle")?.addEventListener("click", () => navbar?.classList.toggle("navbar-mobile"));
+const mobileToggle = $(".mobile-nav-toggle");
+const setMobileNav = (open: boolean) => {
+  navbar?.classList.toggle("navbar-mobile", open);
+  mobileToggle?.setAttribute("aria-expanded", String(open));
+};
+mobileToggle?.addEventListener("click", () => setMobileNav(!navbar?.classList.contains("navbar-mobile")));
 
 for (const link of $$<HTMLAnchorElement>(".navbar .dropdown > a")) {
   link.addEventListener("click", (event) => {
@@ -46,14 +52,14 @@ for (const link of $$<HTMLAnchorElement>(".scrollto")) {
   link.addEventListener("click", (event) => {
     if (!link.hash || !document.querySelector(link.hash)) return;
     event.preventDefault();
-    navbar?.classList.remove("navbar-mobile");
+    setMobileNav(false);
     scrollToHash(link.hash);
   });
 }
 
 window.addEventListener("load", () => {
-  if (window.location.hash) scrollToHash(window.location.hash);
   $("#preloader")?.remove();
+  if (window.location.hash) scrollToHash(window.location.hash);
 });
 
 // Reveal on scroll (AOS: offset 120px, once).
@@ -101,9 +107,10 @@ for (const carousel of $$("[data-carousel]")) {
     index = next;
     track.style.transitionDuration = animate ? "400ms" : "0ms";
     track.style.transform = `translate3d(${-(index + count) * step}px, 0, 0)`;
-    dots?.querySelectorAll("span").forEach((dot, i) => dot.classList.toggle("active", i === ((index % count) + count) % count));
+    dots?.querySelectorAll("button").forEach((dot, i) => dot.classList.toggle("active", i === ((index % count) + count) % count));
   };
-  track.addEventListener("transitionend", () => {
+  track.addEventListener("transitionend", (event) => {
+    if (event.target !== track) return;
     if (index >= count || index < 0) go(((index % count) + count) % count, false);
   });
   const restart = () => {
@@ -112,12 +119,12 @@ for (const carousel of $$("[data-carousel]")) {
   };
   if (dots) {
     originals.forEach((_, i) => {
-      const dot = document.createElement("span");
+      const dot = document.createElement("button");
+      dot.type = "button";
       dot.className =
         dots.dataset.dotStyle === "outline"
-          ? "inline-block mx-1 w-3 h-3 rounded-full bg-white border border-brand cursor-pointer [&.active]:bg-brand"
-          : "inline-block mx-1 w-3 h-3 rounded-full bg-[#ddd] cursor-pointer [&.active]:bg-brand";
-      dot.setAttribute("role", "button");
+          ? "inline-block mx-1 p-0 w-3 h-3 rounded-full bg-white border border-brand cursor-pointer [&.active]:bg-brand"
+          : "inline-block mx-1 p-0 border-0 w-3 h-3 rounded-full bg-[#ddd] cursor-pointer [&.active]:bg-brand";
       dot.setAttribute("aria-label", `Go to slide ${i + 1}`);
       dot.addEventListener("click", () => {
         go(i);
@@ -127,8 +134,16 @@ for (const carousel of $$("[data-carousel]")) {
     });
   }
   let startX: number | null = null;
-  track.addEventListener("pointerdown", (event) => (startX = event.clientX));
-  track.addEventListener("pointerup", (event) => {
+  // The track itself is translated off-screen, so the visible wrapper takes the gesture.
+  carousel.classList.add("touch-pan-y");
+  track.querySelectorAll("img").forEach((img) => (img.draggable = false));
+  carousel.addEventListener("pointerdown", (event) => {
+    if (dots?.contains(event.target as Node)) return;
+    startX = event.clientX;
+    carousel.setPointerCapture(event.pointerId);
+  });
+  carousel.addEventListener("pointercancel", () => (startX = null));
+  carousel.addEventListener("pointerup", (event) => {
     if (startX === null) return;
     const dx = event.clientX - startX;
     startX = null;
@@ -165,6 +180,7 @@ if (masonry) {
       item.style.opacity = show ? "1" : "0";
       item.style.transform = show ? "scale(1)" : "scale(0.001)";
       item.style.pointerEvents = show ? "" : "none";
+      item.inert = !show;
     }
     const columnWidth = items[0].offsetWidth;
     const columns = Math.max(1, Math.floor((masonry.clientWidth + 1) / columnWidth));
@@ -200,24 +216,28 @@ if (masonry) {
 // Portfolio lightbox (GLightbox: gallery, arrows, Esc).
 const galleryLinks = $$<HTMLAnchorElement>(".portfolio-lightbox");
 if (galleryLinks.length) {
-  const overlay = document.createElement("div");
-  overlay.className = "fixed inset-0 z-[999999] hidden items-center justify-center bg-black/90 [&.open]:flex";
-  overlay.setAttribute("role", "dialog");
-  overlay.setAttribute("aria-modal", "true");
+  const overlay = document.createElement("dialog");
+  overlay.className = "fixed inset-0 m-0 p-0 w-screen h-dvh max-w-none max-h-none border-0 flex-col items-center justify-center bg-black/90 open:flex";
+  overlay.setAttribute("aria-label", "Portfolio");
   overlay.innerHTML =
-    '<img class="max-w-[90vw] max-h-[90vh] object-contain" alt="" />' +
+    '<img class="max-w-[90vw] max-h-[85dvh] object-contain" alt="" />' +
+    '<p class="mt-3 mb-0 text-white text-center" aria-live="polite"></p>' +
     '<button type="button" data-lb="close" aria-label="Close" class="absolute top-4 right-4 w-9 h-9 border-0 bg-black/30 text-white text-[28px] leading-none cursor-pointer">&times;</button>' +
     '<button type="button" data-lb="prev" aria-label="Previous" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 border-0 bg-black/30 text-white text-[32px] leading-none cursor-pointer">&lsaquo;</button>' +
     '<button type="button" data-lb="next" aria-label="Next" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 border-0 bg-black/30 text-white text-[32px] leading-none cursor-pointer">&rsaquo;</button>';
   document.body.append(overlay);
   const image = overlay.querySelector("img")!;
+  const caption = overlay.querySelector("p")!;
   let current = 0;
   const show = (i: number) => {
     current = (i + galleryLinks.length) % galleryLinks.length;
     image.src = galleryLinks[current].href;
-    overlay.classList.add("open");
+    caption.textContent = galleryLinks[current].title;
+    if (overlay.open) return;
+    overlay.showModal();
+    document.documentElement.style.overflow = "hidden";
   };
-  const close = () => overlay.classList.remove("open");
+  overlay.addEventListener("close", () => (document.documentElement.style.overflow = ""));
   galleryLinks.forEach((link, i) =>
     link.addEventListener("click", (event) => {
       event.preventDefault();
@@ -228,11 +248,9 @@ if (galleryLinks.length) {
     const action = (event.target as HTMLElement).dataset.lb;
     if (action === "prev") show(current - 1);
     else if (action === "next") show(current + 1);
-    else if (event.target !== image) close();
+    else if (event.target !== image) overlay.close();
   });
-  document.addEventListener("keydown", (event) => {
-    if (!overlay.classList.contains("open")) return;
-    if (event.key === "Escape") close();
+  overlay.addEventListener("keydown", (event) => {
     if (event.key === "ArrowLeft") show(current - 1);
     if (event.key === "ArrowRight") show(current + 1);
   });

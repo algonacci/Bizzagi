@@ -5,6 +5,7 @@ import Header from "@/components/gp/Header.astro";
 import LegacyLayout from "@/layouts/LegacyLayout.astro";
 import { clients, featureIcons, heroIcons, heroLabels, pillarAnchors, pillarIcons, portfolio, skuSlugs, team, type HomeCopy } from "@/data/home";
 import { container, gy4, row, sectionTitle, sectionTitleH2, sectionTitleP } from "@/lib/gp";
+import { imageSize } from "@/lib/image-size";
 import { organizationSchema } from "@/lib/site";
 
 interface Props {
@@ -320,6 +321,8 @@ const formControl =
                     loading="lazy"
                     decoding="async"
                     src={asset(`portfolio/${item.image}.webp`)}
+                    width={item.width}
+                    height={item.height}
                     class="max-w-full h-auto [transition:all_ease-in-out_0.3s] group-hover/wrap:scale-120"
                     alt=""
                   />
@@ -394,7 +397,7 @@ const formControl =
               <div class="lg:w-1/4 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto] flex items-center" data-aos="fade-up" data-aos-delay={member.delay}>
                 <div class="group/member mb-5 overflow-hidden rounded-[5px] bg-white shadow-[0px_2px_15px_rgba(0,0,0,0.1)]">
                   <div class="relative overflow-hidden">
-                    <img loading="lazy" decoding="async" src={asset(`team/${member.image}.webp`)} class="max-w-full h-auto" alt={member.alt} />
+                    <img loading="lazy" decoding="async" src={asset(`team/${member.image}.webp`)} {...imageSize(`team/${member.image}.webp`)} class="max-w-full h-auto" alt={member.alt} />
                     <div class="absolute left-0 bottom-[30px] right-0 opacity-0 [transition:ease-in-out_0.3s] text-center group-hover/member:opacity-100 group-hover/member:bottom-[15px]">
                       {(
                         [
