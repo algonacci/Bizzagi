@@ -7,6 +7,7 @@ import { SITE } from "@/lib/site";
 
 const posts = await getPosts();
 const url = `${SITE}/blog`;
+const title = "Blog panduan digital marketing | Bizzagi";
 const description =
   "Artikel dan panduan digital marketing dari Bizzagi: SEO, social media marketing, iklan digital, dan content marketing untuk bisnis Indonesia.";
 const schemas = [
@@ -21,8 +22,8 @@ const schemas = [
 ];
 ---
 
-<BlogShell title="Blog | Bizzagi">
-  <SeoHead slot="head" title="Blog | Bizzagi" description={description} url={url} image={`${SITE}/assets/img/BIZZAGI.png`} schemas={schemas} />
+<BlogShell title={title}>
+  <SeoHead slot="head" title={title} description={description} url={url} image={`${SITE}/assets/img/BIZZAGI.png`} schemas={schemas} />
   <section class="blog-content pt-[120px] px-0 pb-[60px] max-md:pt-[100px] max-md:pb-9">
     <div class={container}>
       <div class="pb-[30px]">
