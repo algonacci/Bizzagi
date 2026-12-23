@@ -96,7 +96,7 @@ for (const carousel of $$("[data-carousel]")) {
 
   const layout = () => {
     const width = window.innerWidth;
-    const [perView, gap] = carousel.hasAttribute("data-carousel-single") ? [1, 0] : width >= 992 ? [6, 120] : width >= 640 ? [4, 80] : width >= 480 ? [3, 60] : [2, 40];
+    const [perView, gap] = width >= 992 ? [6, 120] : width >= 640 ? [4, 80] : width >= 480 ? [3, 60] : [2, 40];
     const slideWidth = (carousel.clientWidth - gap * (perView - 1)) / perView;
     for (const slide of slides) {
       slide.style.width = `${slideWidth}px`;
