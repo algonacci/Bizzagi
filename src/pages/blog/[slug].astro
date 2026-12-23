@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import BlogShell from "@/components/blog/BlogShell.astro";
 import SeoHead from "@/components/blog/SeoHead.astro";
-import { coverSrc, formatDate, getPosts, type BlogPost } from "@/lib/blog";
+import { coverSrc, formatDate, getPosts, shareSrc, type BlogPost } from "@/lib/blog";
 import { container, row } from "@/lib/gp";
 import { ORG_ID, SITE } from "@/lib/site";
 
@@ -22,7 +22,7 @@ interface Props {
 const { post, others } = Astro.props;
 const url = `${SITE}/blog/${post.slug}`;
 const title = `${post.title} | Bizzagi`;
-const ogImage = post.cover ? coverSrc(post.cover.url, 1200) : `${SITE}/assets/img/BIZZAGI.png`;
+const ogImage = post.cover ? shareSrc(post.cover.url) : `${SITE}/assets/img/og/banner_blog-id.webp`;
 const schemas = [
   {
     "@context": "https://schema.org",

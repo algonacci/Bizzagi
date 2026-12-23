@@ -35,6 +35,8 @@ export async function getPosts(): Promise<BlogPost[]> {
     .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
+export const shareSrc = (url: string) => `${url}&w=1200&h=630&q=75&fm=jpg&fit=crop`;
+
 export const coverSrc = (url: string, width: number) => `${url}&w=${width}&q=75&auto=format&fit=crop&ar=16:9`;
 
 export const formatDate = (date: string) =>
