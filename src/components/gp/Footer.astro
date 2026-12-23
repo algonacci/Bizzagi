@@ -30,7 +30,7 @@ const socials = [
       <div class={row}>
         <div class={infoClass}>
           <div class="mb-[30px] [&_p]:text-[0.875rem] [&_p]:leading-6 [&_p]:mb-0 [&_p]:font-raleway [&_p]:text-white">
-            <h3 class="text-[28px] mt-0 mx-0 mb-5 py-0.5 px-0 leading-none font-bold uppercase">{brand}<span class="text-brand">.</span></h3>
+            <h2 class="text-[28px] mt-0 mx-0 mb-5 py-0.5 px-0 leading-none font-bold uppercase">{brand}<span class="text-brand">.</span></h2>
             <slot />
             {
               social && (
@@ -50,7 +50,7 @@ const socials = [
         {
           columns.map((column) => (
             <div class:list={[column.class, "mb-[30px]"]}>
-              <h4 class={footerH4}>{column.title}</h4>
+              <h3 class={footerH4}>{column.title}</h3>
               <ul class={footerLinkList}>
                 {column.items.map((item) => (
                   <li class={footerLinkItem}>

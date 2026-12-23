@@ -7,6 +7,11 @@ import { container, gy4, row } from "@/lib/gp";
 
 const col = (lg: string) => `${lg} lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto] footer-links`;
 const links = (labels: string[]) => labels.map((label) => ({ href: "#", label }));
+const slides = [
+  { n: 1, width: 873, height: 885 },
+  { n: 2, width: 1302, height: 873 },
+  { n: 3, width: 800, height: 450 },
+];
 ---
 
 <LegacyLayout lang="en" title="Portfolio Details - Gp Bootstrap Template">
@@ -52,9 +57,9 @@ const links = (labels: string[]) => labels.map((label) => ({ href: "#", label })
             <div class="portfolio-details-slider overflow-hidden relative" data-carousel data-carousel-single>
               <div class="flex items-center [transition-property:transform]" data-carousel-track>
                 {
-                  [1, 2, 3].map((n) => (
+                  slides.map((slide) => (
                     <div class="shrink-0" data-carousel-slide>
-                      <img src={`assets/img/portfolio/portfolio-${n}.jpg`} alt="" class="w-full" />
+                      <img src={`assets/img/portfolio/portfolio-${slide.n}.jpg`} width={slide.width} height={slide.height} alt="" class="w-full" />
                     </div>
                   ))
                 }
