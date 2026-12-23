@@ -18,7 +18,7 @@ HTML hasil build tidak di-commit.
 
 ## Hosting
 
-Hosting sedang dipindah ke Cloudflare Workers Static Assets. Sampai domain dialihkan, bizzagi.com tetap disajikan Vercel dari `main` (lihat `vercel.json`).
+bizzagi.com disajikan Cloudflare Workers Static Assets (Worker `bizzagi`, lihat `wrangler.jsonc`). Merge ke `main` belum memicu deploy; situs berubah setelah perintah ini dijalankan.
 
 ```sh
 npm run deploy   # astro build, lalu wrangler deploy
