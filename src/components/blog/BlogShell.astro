@@ -1,0 +1,73 @@
+---
+import Footer from "@/components/gp/Footer.astro";
+import Header from "@/components/gp/Header.astro";
+import LegacyLayout from "@/layouts/LegacyLayout.astro";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+const nav = [
+  ["/#hero", "Home"],
+  ["/#about", "About"],
+  ["/#services", "Services"],
+  ["/#portfolio", "Portfolio"],
+  ["/#team", "Team"],
+  ["/#contact", "Contact"],
+  ["/blog", "Blog"],
+].map(([href, label]) => ({ href, label }));
+const col = "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]";
+---
+
+<LegacyLayout lang="id" title={title}>
+  <slot name="head" slot="head" />
+  <Header inner logoHref="/" logoImg="/assets/img/New_bizzagi.png" nav={nav}>
+    <a
+      slot="cta"
+      href="/#about"
+      class="get-started-btn text-white rounded-[4px] pt-[7px] px-[25px] pb-2 whitespace-nowrap [transition:0.3s] text-[0.875rem] inline-block border-2 border-brand hover:bg-brand-strong hover:text-[#343a40] max-992:px-5 max-992:mr-[15px]"
+      >Get Started</a
+    >
+  </Header>
+
+  <main id="main">
+    <slot />
+  </main>
+
+  <Footer
+    brand="Bizzagi"
+    infoClass={col}
+    columns={[
+      {
+        title: "Useful Links",
+        class: `${col} footer-links`,
+        items: [
+          { href: "/", label: "Home" },
+          { href: "/#about", label: "About us" },
+          { href: "/#services", label: "Services" },
+          { href: "/blog", label: "Blog" },
+        ],
+      },
+      {
+        title: "Our Services",
+        class: `${col} footer-links`,
+        items: [
+          { href: "/#services", label: "Social Media Marketing" },
+          { href: "/#services", label: "Search Engine Optimization" },
+          { href: "/#services", label: "Ads Management" },
+          { href: "/#services", label: "UI/UX & Graphic Design" },
+        ],
+      },
+    ]}
+  >
+    <br />
+    <p>
+      Jl. Letjen S. Parman No.28 <br />
+      Grogol Petamburan Kota Jakarta Barat Daerah Khusus Ibukota Jakarta 11470
+      <br /><br />
+      <strong>Phone:</strong> +62 812 9985 1190<br />
+      <strong>Email:</strong> bizzagi.id@gmail.com<br />
+    </p>
+  </Footer>
+</LegacyLayout>

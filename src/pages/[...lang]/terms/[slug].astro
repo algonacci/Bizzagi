@@ -1,0 +1,114 @@
+---
+import type { GetStaticPaths } from "astro";
+import CatalogLayout from "@/layouts/CatalogLayout.astro";
+import { LOCALES, catalogs, priceOf, type Category, type LocaleKey, type Service } from "@/lib/catalog";
+import { SITE, escapeHtml, waLink } from "@/lib/site";
+import * as c from "@/lib/ui";
+
+export const getStaticPaths = (() =>
+  (["id", "en"] as const).flatMap((locale) => {
+    const { categories, services } = catalogs[locale];
+    return services.map((svc) => ({
+      params: { lang: locale === "en" ? "en" : undefined, slug: svc.slug },
+      props: { locale, svc, category: categories.find((cat) => cat.id === svc.category)! },
+    }));
+  })) satisfies GetStaticPaths;
+
+interface Props {
+  locale: LocaleKey;
+  svc: Service;
+  category: Category;
+}
+
+const { locale, svc, category } = Astro.props;
+const loc = LOCALES[locale];
+const ui = loc.ui;
+const { meta } = catalogs[locale];
+const pathSuffix = `/terms/${svc.slug}`;
+const url = `${SITE}${loc.prefix}${pathSuffix}`;
+const priceDisplay = loc.formatPrice(priceOf(loc, svc));
+const orderWa = waLink(meta.whatsappNumber, ui.svcTermsWaText(svc));
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: ui.navHome, item: `${SITE}${loc.homeHref}` },
+      { "@type": "ListItem", position: 2, name: ui.navTerms, item: `${SITE}${loc.prefix}/terms` },
+      { "@type": "ListItem", position: 3, name: `${escapeHtml(svc.sku)} ${escapeHtml(svc.title)}`, item: url },
+    ],
+  },
+];
+const sections = [
+  [ui.tSec1, svc.deliverables, "text-bz-text"],
+  [ui.tSec2, svc.exclusions, "text-bz-muted"],
+  [ui.tSec3, svc.clientInputs, "text-bz-muted"],
+  [ui.tSec4, svc.acceptanceCriteria, "text-bz-text"],
+] as const;
+---
+
+<CatalogLayout
+  locale={locale}
+  pathSuffix={pathSuffix}
+  title={ui.svcTermsTitle(svc)}
+  description={ui.svcTermsDesc(svc)}
+  ogImage={`${SITE}/assets/img/og/banner_sku-${locale}-${svc.slug}.webp`}
+  activeNav="terms"
+  schemas={schemas}
+>
+  <main class="pt-12 pb-20">
+    <div class={c.wrap}>
+      <div class="max-w-[820px]">
+        <nav class={c.eyebrow} aria-label="Breadcrumb">
+          <a href={`${loc.prefix}/terms`} class="hover:text-bz-accent">{ui.navTerms}</a>
+          <span>/</span>
+          <a href={`${loc.prefix}/services/${svc.slug}`} class="text-bz-accent">{svc.sku}</a>
+        </nav>
+
+        <h1 class={`${c.serif} mt-3.5 mb-2.5 mx-0 text-[clamp(1.9rem,3.6vw,2.9rem)] leading-[1.12]`}>
+          {ui.svcTermsH1(svc.title)}
+        </h1>
+        <p class="m-0 text-bz-muted">{svc.summary}</p>
+
+        <div
+          class="flex flex-wrap gap-x-6 gap-y-2.5 mt-4 mb-7 mx-0 py-3.5 px-4 border border-bz-border rounded-lg bg-bz-panel font-mono text-[0.84rem] text-bz-muted [&_strong]:text-bz-text"
+        >
+          <div>{ui.metaSku}: <strong>{svc.sku}</strong></div>
+          <div>{ui.metaCat}: <strong>{category.name}</strong></div>
+          <div>{ui.metaFrom}: <strong>{priceDisplay}</strong></div>
+          <div>{ui.metaSla}: <strong>{svc.turnaround}</strong></div>
+          <div>{ui.metaEffective}: <strong>{meta.lastUpdated}</strong></div>
+        </div>
+
+        {
+          sections.map(([heading, items, tone]) => (
+            <section class={c.detailBlock}>
+              <h2 class={c.detailH2} set:html={heading} />
+              <ul class={c.plainList}>
+                {items.map((item) => (
+                  <li class={`${c.plainLi} ${tone}`}>{item}</li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+
+        <section class={c.detailBlock}>
+          <h2 class={c.detailH2} set:html={ui.tSec5} />
+          <ul class={c.plainList}>
+            <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRuleRev} />
+            <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRulePay(escapeHtml(meta.legalEntity))} />
+            <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRuleThird(escapeHtml(svc.priceNote))} />
+            <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRuleOwn} />
+          </ul>
+        </section>
+
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href={`${loc.prefix}/services/${svc.slug}`} class={c.btn("ghost")} set:html={ui.backToSku(escapeHtml(svc.sku))} />
+          <a href={orderWa} target="_blank" rel="noopener noreferrer" class={c.btn("wa")}>{ui.continueWa}</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</CatalogLayout>

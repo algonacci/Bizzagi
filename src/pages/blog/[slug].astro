@@ -1,0 +1,132 @@
+---
+import type { GetStaticPaths } from "astro";
+import BlogShell from "@/components/blog/BlogShell.astro";
+import SeoHead from "@/components/blog/SeoHead.astro";
+import { coverSrc, formatDate, getPosts, type BlogPost } from "@/lib/blog";
+import { container, row } from "@/lib/gp";
+import { ORG_ID, SITE } from "@/lib/site";
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post, others: posts.filter((item) => item.slug !== post.slug).slice(0, 3) },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  post: BlogPost;
+  others: BlogPost[];
+}
+
+const { post, others } = Astro.props;
+const url = `${SITE}/blog/${post.slug}`;
+const title = `${post.title} | Bizzagi`;
+const ogImage = post.cover ? coverSrc(post.cover.url, 1200) : `${SITE}/assets/img/BIZZAGI.png`;
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    headline: post.title,
+    description: post.description,
+    url,
+    mainEntityOfPage: url,
+    image: ogImage,
+    inLanguage: "id-ID",
+    datePublished: post.date,
+    dateModified: post.updated,
+    keywords: post.keyword,
+    author: { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE}/blog` },
+      { "@type": "ListItem", position: 3, name: post.title, item: url },
+    ],
+  },
+];
+const crumb = "[&+li]:pl-2 [&+li]:before:float-left [&+li]:before:pr-2 [&+li]:before:text-[#6c757d] [&+li]:before:content-['/']";
+const crumbLink = "text-brand-deep underline underline-offset-[3px]";
+const articleBody =
+  "mt-6 text-body leading-[1.8] text-[1.05rem] [&>*+*]:mt-5 [&_h2]:mt-10 [&_h2]:text-[1.6rem] [&_h2]:font-bold [&_h2]:text-ink [&_h3]:mt-8 [&_h3]:text-[1.25rem] [&_h3]:font-bold [&_h3]:text-ink [&_strong]:text-ink [&_a]:text-brand-deep [&_a]:underline [&_a]:underline-offset-[3px] [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_li+li]:mt-2 [&_code]:text-[0.9em] [&_code]:text-ink [&_code]:bg-[#f1f1f1] [&_code]:rounded-[0.35rem] [&_code]:py-[0.1rem] [&_code]:px-[0.35rem] [&_pre]:overflow-x-auto [&_pre]:border [&_pre]:border-[#e2e2e2] [&_pre]:rounded-xl [&_pre]:bg-[#f7f7f7] [&_pre]:p-5 [&_pre]:text-[0.875rem] [&_pre]:leading-[1.7] [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_blockquote]:border-l-[3px] [&_blockquote]:border-brand-strong [&_blockquote]:pl-4 [&_blockquote]:italic";
+---
+
+<BlogShell title={title}>
+  <SeoHead
+    slot="head"
+    title={title}
+    description={post.description}
+    url={url}
+    image={ogImage}
+    keywords={post.keyword}
+    article={{ published: post.date, modified: post.updated }}
+    schemas={schemas}
+  />
+  <section class="blog-content pt-[120px] px-0 pb-[60px]">
+    <div class={container}>
+      <div class:list={[row, "justify-center"]}>
+        <div class="lg:w-2/3 lg:flex-[0_0_auto]">
+          <nav aria-label="breadcrumb">
+            <ol class="flex flex-wrap p-0 mb-4 list-none bg-transparent pl-0">
+              <li class={crumb}><a href="/" class={crumbLink}>Home</a></li>
+              <li class={crumb}><a href="/blog" class={crumbLink}>Blog</a></li>
+              <li class={`${crumb} text-[#6c757d]`} aria-current="page">{post.title}</li>
+            </ol>
+          </nav>
+          <article>
+            <h1>{post.title}</h1>
+            <p class="text-[#6c6c6c] text-[0.85rem]">
+              Tim Bizzagi &middot; <time datetime={post.date}>{formatDate(post.date)}</time> &middot; {post.readingMinutes} menit baca
+            </p>
+            {
+              post.cover && (
+                <figure class="mt-6">
+                  <img
+                    src={coverSrc(post.cover.url, 1200)}
+                    srcset={`${coverSrc(post.cover.url, 720)} 720w, ${coverSrc(post.cover.url, 1200)} 1200w, ${coverSrc(post.cover.url, 1800)} 1800w`}
+                    sizes="(min-width: 768px) 720px, 100vw"
+                    width="1200"
+                    height="675"
+                    alt={post.cover.alt}
+                    fetchpriority="high"
+                    class="max-w-full h-auto rounded-[0.375rem]"
+                  />
+                  <figcaption class="text-[#6c6c6c] text-[0.8rem] mt-2">
+                    Foto oleh <a href={post.cover.authorUrl} target="_blank" rel="noopener noreferrer" class="text-body">{post.cover.author}</a> di <a
+                      href={post.cover.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-body">Unsplash</a
+                    >
+                  </figcaption>
+                </figure>
+              )
+            }
+            <div class={articleBody} set:html={post.html} />
+          </article>
+          {
+            others.length > 0 && (
+              <aside class="mt-12 pt-6 border-t border-white/12">
+                <h2 class="text-[1.3rem]">Artikel lain</h2>
+                <ul>
+                  {others.map((item) => (
+                    <li>
+                      <a href={`/blog/${item.slug}`} class="text-brand-deep font-semibold">
+                        {item.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            )
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+</BlogShell>

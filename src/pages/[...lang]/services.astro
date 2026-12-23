@@ -1,0 +1,264 @@
+---
+import type { GetStaticPaths } from "astro";
+import CatalogLayout from "@/layouts/CatalogLayout.astro";
+import { LOCALES, catalogs, priceOf, type LocaleKey } from "@/lib/catalog";
+import { localeParams } from "@/lib/paths";
+import { SITE, waLink } from "@/lib/site";
+import * as c from "@/lib/ui";
+
+export const getStaticPaths = (() => localeParams()) satisfies GetStaticPaths;
+
+interface Props {
+  locale: LocaleKey;
+}
+
+const { locale } = Astro.props;
+const loc = LOCALES[locale];
+const ui = loc.ui;
+const { meta, categories, services, process: processSteps, rules, faqs } = catalogs[locale];
+const pathSuffix = "/services";
+const url = `${SITE}${loc.prefix}${pathSuffix}`;
+const fallbackWa = waLink(meta.whatsappNumber, ui.fallbackWaText);
+const grouped = categories.map((cat) => ({ ...cat, items: services.filter((s) => s.category === cat.id) }));
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: ui.catalogItemListName,
+    url,
+    numberOfItems: services.length,
+    itemListElement: services.map((svc, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      url: `${SITE}${loc.prefix}/services/${svc.slug}`,
+      name: `${svc.sku} — ${svc.title}`,
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: ui.navHome, item: `${SITE}${loc.homeHref}` },
+      { "@type": "ListItem", position: 2, name: ui.navServices, item: url },
+    ],
+  },
+];
+
+const formInput =
+  "w-full bg-bz-elevated text-bz-text border border-bz-border-strong rounded-md font-sans text-[0.92rem] leading-[1.3] outline-none [transition:border-color_0.2s_ease,box-shadow_0.2s_ease] placeholder:text-bz-faint focus:border-bz-accent focus:shadow-[0_0_0_3px_rgba(111,255,99,0.14)] light:focus:shadow-[0_0_0_3px_rgba(20,122,11,0.14)] h-11";
+const stat = "py-[22px] px-6 border-r border-bz-border last:border-r-0 max-992:nth-2:border-r-0 max-992:nth-[-n+2]:border-b";
+---
+
+<CatalogLayout
+  locale={locale}
+  pathSuffix={pathSuffix}
+  title={ui.catalogTitle(services.length)}
+  description={ui.catalogDesc(services.length)}
+  ogImage={`${SITE}/assets/img/og/banner_services-${locale}.webp`}
+  activeNav="services"
+  schemas={schemas}
+>
+  <main>
+    <section class="pt-16 pb-10">
+      <div class={c.wrap}>
+        <div class={c.eyebrow} set:html={ui.heroEyebrow} />
+        <h1
+          class="mt-3.5 mb-[18px] mx-0 font-serif font-bold text-[clamp(2.25rem,4.6vw,3.55rem)] leading-[1.08] tracking-[-0.03em] max-w-[19ch] [&_em]:not-italic [&_em]:text-bz-accent"
+          set:html={ui.heroH1}
+        />
+        <p class="max-w-[64ch] mt-0 mx-0 mb-7 text-bz-muted text-[1.05rem]">{ui.heroLead}</p>
+        <div class="flex flex-wrap gap-3 items-center">
+          <a href="#catalog" class={c.btn("primary")} set:html={ui.heroExplore(services.length)} />
+          <a href="#how" class={c.btn("ghost")}>{ui.heroHow}</a>
+          <a href={fallbackWa} target="_blank" rel="noopener noreferrer" class={c.btn("wa")}>{ui.heroWa}</a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-4 border-y border-bz-border bg-bz-panel max-992:grid-cols-2" aria-label={ui.statsAria}>
+          {
+            [
+              [services.length, ui.statSkus],
+              [categories.length, ui.statCats],
+              ["100%", ui.statScope],
+              ["HITL", ui.statQa],
+            ].map(([value, label]) => (
+              <div class={stat}>
+                <div class="font-serif font-bold text-[clamp(1.85rem,3vw,2.45rem)] leading-[1.05] tracking-[-0.025em] text-bz-text">{value}</div>
+                <div class="mt-1.5 text-[0.85rem] text-bz-muted" set:html={String(label)} />
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <div class="sticky top-header z-70 bg-bz-header backdrop-blur-[14px] border-b border-bz-border py-3.5" id="catalog">
+      <div class={c.wrap}>
+        <div class="grid grid-cols-[minmax(0,1fr)_250px_auto] gap-2.5 items-center max-992:grid-cols-[minmax(0,1fr)_230px]">
+          <div class="relative flex items-center">
+            <span class="absolute left-3.5 text-bz-faint pointer-events-none inline-flex items-center" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                ><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg
+              >
+            </span>
+            <input
+              type="search"
+              class={`${formInput} pl-10 pr-[122px] [&::-webkit-search-cancel-button]:appearance-none`}
+              data-catalog-search
+              placeholder={ui.searchPlaceholder}
+              aria-label={ui.searchAria}
+            />
+            <div class="absolute right-2.5 inline-flex items-center gap-1.5">
+              <button
+                type="button"
+                class="w-6 h-6 border-none bg-transparent text-bz-muted text-[1.15rem] leading-none cursor-pointer hidden items-center justify-center rounded-[4px] [&.is-visible]:inline-flex hover:text-bz-text hover:bg-bz-hover"
+                data-catalog-clear
+                aria-label={ui.clearSearchAria}>&times;</button
+              >
+              <span
+                class="font-mono text-[0.76rem] text-bz-faint py-[3px] px-2 rounded-[4px] bg-bz-panel border border-bz-border whitespace-nowrap pointer-events-none"
+                data-catalog-count>{ui.skuCount(services.length)}</span
+              >
+            </div>
+          </div>
+
+          <div class="relative flex items-center">
+            <select class={`${formInput} appearance-none bg-none pl-3.5 pr-[38px] cursor-pointer`} data-catalog-category aria-label={ui.categoryAria}>
+              <option value="all">{ui.allCategories(categories.length)}</option>
+              {categories.map((cat) => <option value={cat.id}>{cat.index} — {cat.name}</option>)}
+            </select>
+            <span class="absolute right-[13px] text-bz-muted pointer-events-none inline-flex items-center" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </div>
+
+          <a href={fallbackWa} target="_blank" rel="noopener noreferrer" class={c.btn("wa", "toolbar", "max-992:col-span-full max-992:w-full")}>
+            {ui.toolbarWaLabel}
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="pt-11 pb-[72px]">
+      <div class={c.wrap}>
+        <div
+          class="hidden py-12 px-6 text-center border border-bz-border rounded-lg bg-bz-panel [&.is-visible]:block"
+          data-catalog-empty
+        >
+          <h3 class="m-0 mb-2 font-serif font-bold text-[1.5rem]">{ui.emptyTitle}</h3>
+          <p class="m-0 mb-5 text-bz-muted" set:html={ui.emptyBody} />
+          <a href={fallbackWa} target="_blank" rel="noopener noreferrer" class={c.btn("wa")}>{ui.emptyWa}</a>
+        </div>
+
+        {
+          grouped.map((cat) => (
+            <div class="pt-10 first:pt-0" id={cat.id} data-cat-section={cat.id}>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-3 pb-3.5 border-b border-bz-border-strong">
+                <div class="flex items-baseline gap-3.5">
+                  <span class="font-mono text-[0.88rem] text-bz-accent">{cat.index}</span>
+                  <h2 class="m-0 font-serif font-bold text-[clamp(1.5rem,2.5vw,2rem)] leading-[1.18] tracking-[-0.025em]">{cat.name}</h2>
+                </div>
+                <span class="font-mono [font-variant-numeric:tabular-nums] text-[0.84rem] text-bz-faint">{ui.skuCount(cat.items.length)}</span>
+              </div>
+              <p class="mt-2.5 mb-[18px] mx-0 max-w-[72ch] text-bz-muted text-[0.96rem]">{cat.description}</p>
+              <ul class={c.skuList}>
+                {cat.items.map((svc) => (
+                  <li class={c.skuItem} data-sku-item data-search={[svc.sku, svc.title, svc.summary, cat.name, ...(svc.keywords || [])].join(" ")}>
+                    <a href={`${loc.prefix}/services/${svc.slug}`} class={c.skuRow}>
+                      <span class={c.skuCode}>{svc.sku}</span>
+                      <span class={c.skuTitle}>{svc.title}</span>
+                      <span class={c.skuSla}>{svc.turnaround}</span>
+                      <span class={c.skuPrice}>
+                        {ui.fromPrefix} {loc.formatPrice(priceOf(loc, svc))}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="py-16 border-t border-bz-border" id="how">
+      <div class={c.wrap}>
+        <div class={c.bandHeadAccent}>
+          <h2 class={c.bandH2}>{ui.howTitle}</h2>
+          <p class={c.bandP}>{ui.howSub}</p>
+        </div>
+        <div class="grid grid-cols-4 gap-4 max-992:grid-cols-2 max-768:grid-cols-1">
+          {
+            processSteps.map((item) => (
+              <article class="p-[22px] border border-bz-border rounded-lg bg-bz-panel">
+                <div class="font-mono text-[0.85rem] text-bz-accent mb-3">{item.step}</div>
+                <h3 class="m-0 mb-2.5 font-serif font-semibold text-[1.2rem] leading-[1.28] tracking-[-0.015em]">{item.title}</h3>
+                <p class="m-0 text-[0.92rem] text-bz-muted">{item.description}</p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 border-t border-bz-border" id="rules">
+      <div class={c.wrap}>
+        <div class={c.bandHead}>
+          <h2 class={c.bandH2}>{ui.rulesTitle}</h2>
+          <p class={c.bandP}>{ui.rulesSub}</p>
+        </div>
+        <div class={c.rulesPanel}>
+          {
+            rules.map((rule) => (
+              <article class={c.ruleCol}>
+                <h3 class={c.ruleH3}>{rule.title}</h3>
+                <p class={c.ruleP}>{rule.description}</p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 border-t border-bz-border" id="faq">
+      <div class={c.wrap}>
+        <div class={c.bandHead}>
+          <h2 class={c.bandH2}>{ui.faqTitle}</h2>
+          <p class={c.bandP}>{ui.faqSub}</p>
+        </div>
+        <div class="border-t border-bz-border">
+          {
+            faqs.map((faq, i) => (
+              <div class="group/faq border-b border-bz-border" data-faq-item>
+                <button
+                  type="button"
+                  class="w-full flex items-center justify-between gap-4 py-[18px] px-1 bg-transparent border-none text-bz-text font-sans text-[1rem] font-medium text-left cursor-pointer hover:text-bz-accent"
+                  data-faq-trigger
+                  aria-expanded="false"
+                  aria-controls={`faq-a-${i}`}
+                >
+                  <span>{faq.q}</span>
+                  <span class="shrink-0 font-mono text-[1.25rem] text-bz-accent [transition:transform_0.2s_ease] group-[.is-open]/faq:rotate-45" aria-hidden="true">
+                    +
+                  </span>
+                </button>
+                <div class="hidden pt-0 px-1 pb-5 max-w-[72ch] text-bz-muted text-[0.95rem] group-[.is-open]/faq:block" id={`faq-a-${i}`}>
+                  {faq.a}
+                </div>
+              </div>
+            ))
+          }
+        </div>
+        <div class="mt-7 flex flex-wrap items-center gap-3.5">
+          <span class="text-bz-muted">{ui.faqPrompt}</span>
+          <a href={fallbackWa} target="_blank" rel="noopener noreferrer" class={c.btn("wa", "sm")}>{ui.faqWa}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</CatalogLayout>

@@ -1,0 +1,70 @@
+---
+import type { GetStaticPaths } from "astro";
+import CatalogLayout from "@/layouts/CatalogLayout.astro";
+import { LOCALES, catalogs, priceOf, type LocaleKey } from "@/lib/catalog";
+import { localeParams } from "@/lib/paths";
+import { SITE, escapeHtml } from "@/lib/site";
+import * as c from "@/lib/ui";
+
+export const getStaticPaths = (() => localeParams()) satisfies GetStaticPaths;
+
+interface Props {
+  locale: LocaleKey;
+}
+
+const { locale } = Astro.props;
+const loc = LOCALES[locale];
+const ui = loc.ui;
+const { meta, rules, services } = catalogs[locale];
+---
+
+<CatalogLayout
+  locale={locale}
+  pathSuffix="/terms"
+  title={ui.termsIndexTitle}
+  description={ui.termsIndexDesc}
+  ogImage={`${SITE}/assets/img/og/banner_terms-${locale}.webp`}
+  activeNav="terms"
+>
+  <main class="pt-12 pb-20">
+    <div class={c.wrap}>
+      <div class="max-w-[820px]">
+        <div class={c.eyebrow} set:html={ui.termsEyebrow(escapeHtml(meta.legalEntity))} />
+        <h1 class={`${c.serif} mt-3.5 mb-3.5 mx-0 text-[clamp(2rem,4vw,3.1rem)] leading-[1.1]`} set:html={ui.termsIndexH1} />
+        <p class="text-bz-muted mt-0 mx-0 mb-8">{ui.termsIndexSub}</p>
+      </div>
+
+      <div class={`${c.rulesPanel} mb-11`}>
+        {
+          rules.map((rule) => (
+            <article class={c.ruleCol}>
+              <h3 class={c.ruleH3}>{rule.title}</h3>
+              <p class={c.ruleP}>{rule.description}</p>
+            </article>
+          ))
+        }
+      </div>
+
+      <div class={c.bandHead}>
+        <h2 class={c.bandH2}>{ui.termsPerSkuH2}</h2>
+        <p class={c.bandP}>{ui.termsPerSkuSub}</p>
+      </div>
+      <ul class={c.skuList}>
+        {
+          services.map((svc) => (
+            <li class={c.skuItem}>
+              <a href={`${loc.prefix}/terms/${svc.slug}`} class={c.skuRow}>
+                <span class={c.skuCode}>{svc.sku}</span>
+                <span class={c.skuTitle}>
+                  {ui.termsRowPrefix} {svc.title}
+                </span>
+                <span class={c.skuSla}>{svc.turnaround}</span>
+                <span class={c.skuPrice}>{loc.formatPrice(priceOf(loc, svc))}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </main>
+</CatalogLayout>

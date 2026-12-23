@@ -1,0 +1,15 @@
+---
+import { icons, type IconName } from "@/lib/icons";
+
+interface Props {
+  name: IconName;
+  class?: string;
+}
+
+const { name, class: className } = Astro.props;
+const icon = icons[name];
+const [, , w, h] = icon.viewBox.split(" ").map(Number);
+const width = w === h ? "1em" : `${+(w / h).toFixed(4)}em`;
+---
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox={icon.viewBox} width={width} height="1em" fill="currentColor" aria-hidden="true" class:list={["shrink-0", className]} set:html={icon.body} />

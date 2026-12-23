@@ -1,0 +1,60 @@
+---
+import "@/styles/global.css";
+import Icon from "@/components/Icon.astro";
+
+interface Props {
+  lang: "id" | "en";
+  title: string;
+  hotjar?: boolean;
+}
+
+const { lang, title, hotjar = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang} class="gp">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    {
+      hotjar && (
+        <script is:inline>
+          (function (h, o, t, j, a, r) {
+            h.hj =
+              h.hj ||
+              function () {
+                (h.hj.q = h.hj.q || []).push(arguments);
+              };
+            h._hjSettings = { hjid: 3365934, hjsv: 6 };
+            a = o.getElementsByTagName("head")[0];
+            r = o.createElement("script");
+            r.async = 1;
+            r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+            a.appendChild(r);
+          })(window, document, "https://static.hotjar.com/c/hotjar-", ".js?sv=");
+        </script>
+      )
+    }
+    <script is:inline>document.documentElement.classList.add("reveal-ready");</script>
+    <slot name="icons"><link href="/assets/img/bizzagi_logomark.png" rel="icon" /></slot>
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      rel="stylesheet"
+    />
+    <title>{title}</title>
+    <slot name="head" />
+  </head>
+
+  <body>
+    <slot />
+
+    <div id="preloader" class="fixed inset-0 z-[9999] overflow-hidden bg-ink before:content-[''] before:fixed before:top-1/2 before:left-[calc(50%-30px)] before:border-[6px] before:border-brand before:border-y-ink before:rounded-full before:w-[60px] before:h-[60px] before:animate-spin"></div>
+    <a
+      href="#"
+      class="back-to-top fixed invisible opacity-0 right-[15px] bottom-[15px] z-[996] bg-brand w-10 h-10 rounded-[4px] [transition:all_0.4s] flex items-center justify-center text-[28px] text-ink leading-none hover:bg-ink hover:text-brand [&.active]:visible [&.active]:opacity-100"
+      ><Icon name="bi-arrow-up-short" /></a
+    >
+
+    <script src="../scripts/legacy.ts"></script>
+  </body>
+</html>
