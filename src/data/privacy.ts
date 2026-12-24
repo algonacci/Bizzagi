@@ -18,7 +18,7 @@ type Meta = { legalEntity: string; email: string; whatsappDisplay: string; addre
 
 const id = (m: Meta): PrivacyCopy => ({
   title: "Kebijakan Privasi | Bizzagi",
-  description: `Data apa yang diproses saat Anda membuka bizzagi.com, layanan pihak ketiga yang dimuat, dan cara memakai hak Anda menurut UU PDP. Dikelola ${m.legalEntity}.`,
+  description: `Data yang diproses saat Anda membuka bizzagi.com, layanan pihak ketiga yang dimuat, dan cara memakai hak Anda menurut UU PDP. Dikelola ${m.legalEntity}.`,
   eyebrow: `KEBIJAKAN PRIVASI &middot; ${m.legalEntity}`,
   h1: "Kebijakan privasi bizzagi.com",
   lead: "Halaman ini menjelaskan data apa yang diproses saat Anda membuka situs ini, siapa yang memprosesnya, dan apa yang bisa Anda minta dari kami.",
@@ -81,7 +81,7 @@ const id = (m: Meta): PrivacyCopy => ({
 
 const en = (m: Meta): PrivacyCopy => ({
   title: "Privacy Policy | Bizzagi",
-  description: `What data is processed when you visit bizzagi.com, which third-party services load, and how to use your rights under Indonesia's PDP Law. Run by ${m.legalEntity}.`,
+  description: `What bizzagi.com processes when you visit, which third-party services load, and your rights under Indonesia's PDP Law. Run by ${m.legalEntity}.`,
   eyebrow: `PRIVACY POLICY &middot; ${m.legalEntity}`,
   h1: "Privacy policy for bizzagi.com",
   lead: "This page explains what data is processed when you open this site, who processes it, and what you can ask of us.",
