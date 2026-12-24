@@ -1,4 +1,4 @@
-# Hash sha256 milik skrip inline di LegacyLayout dan CatalogLayout; hitung ulang bila isinya berubah.
+# Hash sha256 milik skrip inline di LegacyLayout dan CatalogLayout; npm run build gagal bila tidak cocok dengan hasil build.
 /*
   Strict-Transport-Security: max-age=63072000
   X-Content-Type-Options: nosniff
