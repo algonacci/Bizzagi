@@ -98,6 +98,7 @@ const LOCALE_DATA = {
       navPortfolio: "Portofolio",
       navBlog: "Blog",
       navContact: "Kontak",
+      navPrivacy: "Privasi",
       themeAria: "Beralih mode terang atau gelap",
       menuAria: "Buka menu navigasi",
       generalWaText: "Halo Tim Bizzagi, saya ingin konsultasi mengenai katalog layanan Bizzagi.",
@@ -170,6 +171,7 @@ const LOCALE_DATA = {
       phContact: "nama@perusahaan.com / 0812...",
       labelBrief: "Apa yang Anda butuhkan? Beberapa baris sudah cukup.",
       phBrief: "Ceritakan target hasil akhir, URL/toko saat ini, atau tenggat waktu yang diharapkan...",
+      formPrivacyHtml: (href: string) => `Situs ini tidak menyimpan isian form. Isian hanya disusun menjadi pesan WhatsApp di perangkat Anda. <a href="${href}">Kebijakan privasi</a>`,
       agreeHtml: (href: string, sku: string) =>
         `Saya telah membaca <a href="${href}">ketentuan &amp; ruang lingkup</a> untuk layanan ${sku}.`,
       btnSubmit: "Kirim permintaan via WhatsApp &rarr;",
@@ -227,6 +229,7 @@ const LOCALE_DATA = {
       navPortfolio: "Portfolio",
       navBlog: "Blog",
       navContact: "Contact",
+      navPrivacy: "Privacy",
       themeAria: "Toggle light or dark mode",
       menuAria: "Open navigation menu",
       generalWaText: "Hi Bizzagi Team, I would like to discuss Bizzagi's productized service catalog.",
@@ -299,6 +302,7 @@ const LOCALE_DATA = {
       phContact: "you@company.com / +62...",
       labelBrief: "What do you need? A few lines are enough.",
       phBrief: "Share your target outcome, existing URL/store, or desired timeline...",
+      formPrivacyHtml: (href: string) => `This site does not store the form. It only becomes a WhatsApp message on your device. <a href="${href}">Privacy policy</a>`,
       agreeHtml: (href: string, sku: string) =>
         `I have read the <a href="${href}">terms &amp; scope boundaries</a> for ${sku}.`,
       btnSubmit: "Send request via WhatsApp &rarr;",
