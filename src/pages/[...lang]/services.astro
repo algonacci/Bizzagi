@@ -32,7 +32,7 @@ const schemas = [
       "@type": "ListItem",
       position: idx + 1,
       url: `${SITE}${loc.prefix}/services/${svc.slug}`,
-      name: `${svc.sku} — ${svc.title}`,
+      name: `${svc.sku}: ${svc.title}`,
     })),
   },
   {
@@ -130,7 +130,7 @@ const stat = "py-[22px] px-6 border-r border-bz-border last:border-r-0 max-992:n
           <div class="relative flex items-center">
             <select class={`${formInput} appearance-none bg-none pl-3.5 pr-[38px] cursor-pointer`} data-catalog-category aria-label={ui.categoryAria}>
               <option value="all">{ui.allCategories(categories.length)}</option>
-              {categories.map((cat) => <option value={cat.id}>{cat.index} — {cat.name}</option>)}
+              {categories.map((cat) => <option value={cat.id}>{cat.index}: {cat.name}</option>)}
             </select>
             <span class="absolute right-[13px] text-bz-muted pointer-events-none inline-flex items-center" aria-hidden="true">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>

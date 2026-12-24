@@ -12,7 +12,7 @@ const t = isEn
         `Opening WhatsApp… If it did not open automatically, <a href="${url}" target="_blank" rel="noopener noreferrer" style="color:var(--bz-accent);text-decoration:underline">click here</a>.`,
       waLines: ({ sku, title, price, name, contact, brief }: Record<string, string>) => [
         `Hi Bizzagi Team, I would like to order a service:`,
-        `SKU: ${sku} — ${title}`,
+        `SKU: ${sku} (${title})`,
         `Starting price: ${price}`,
         `Name: ${name}`,
         `Contact: ${contact}`,
@@ -34,7 +34,7 @@ const t = isEn
         `Membuka WhatsApp… Jika tidak terbuka otomatis, <a href="${url}" target="_blank" rel="noopener noreferrer" style="color:var(--bz-accent);text-decoration:underline">klik di sini</a>.`,
       waLines: ({ sku, title, price, name, contact, brief }: Record<string, string>) => [
         `Halo Tim Bizzagi, saya ingin memesan layanan:`,
-        `SKU: ${sku} — ${title}`,
+        `SKU: ${sku} (${title})`,
         `Harga mulai: ${price}`,
         `Nama: ${name}`,
         `Kontak: ${contact}`,

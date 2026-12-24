@@ -29,7 +29,7 @@
     {
       "step": "04",
       "title": "Settle & receive full handoff",
-      "description": "Once the invoice is paid in full, all final artifacts—source code, documentation, deployment access, or audit reports—transfer completely to you."
+      "description": "Once the invoice is paid in full, all final artifacts (source code, documentation, deployment access, or audit reports) transfer completely to you."
     }
   ],
   "rules": [
@@ -65,7 +65,7 @@
     },
     {
       "q": "Do we own 100% of the source code and deliverables?",
-      "a": "Yes. Upon full payment, every deliverable agreed in the SKU—including custom source code, repositories, automation workflows, or audit reports—belongs exclusively to your organization."
+      "a": "Yes. Upon full payment, every deliverable agreed in the SKU, including custom source code, repositories, automation workflows, or audit reports, belongs exclusively to your organization."
     },
     {
       "q": "How do Security & Penetration Testing engagements work?",
@@ -490,7 +490,7 @@
       "category": "growth-digital-ops",
       "featured": false,
       "title": "Meta Ads (FB & IG) campaign setup & optimization",
-      "summary": "Clean Meta Ads architecture from day one—complete with pixel/event tracking, audience structure, ad copy, and 14-day tuning.",
+      "summary": "Clean Meta Ads architecture from day one, complete with pixel/event tracking, audience structure, ad copy, and 14-day tuning.",
       "priceUsd": 99,
       "priceNote": "Service fee for setup & 14-day initial optimization. Ad spend paid directly by client.",
       "turnaround": "4 business days",
@@ -691,7 +691,7 @@
       "category": "marketplace-commerce",
       "featured": true,
       "title": "End-to-end Shopee store audit & optimization",
-      "summary": "Restructure your Shopee storefront—from layout decoration and categories to promo mechanics—to lift buyer conversion.",
+      "summary": "Restructure your Shopee storefront, from layout decoration and categories to promo mechanics, to lift buyer conversion.",
       "priceUsd": 99,
       "priceNote": "Starting price for 1 Shopee store (includes up to 20 priority product listings).",
       "turnaround": "4 business days",
@@ -931,7 +931,7 @@
       "category": "security-audits",
       "featured": false,
       "title": "Repository code, dependency & secret security audit",
-      "summary": "Scan your codebase and Git history for leaked API keys, vulnerable CVE packages, and risky code patterns—with a prioritized fix roadmap.",
+      "summary": "Scan your codebase and Git history for leaked API keys, vulnerable CVE packages, and risky code patterns, with a prioritized fix roadmap.",
       "priceUsd": 129,
       "priceNote": "Starting price for 1 repository (up to 50,000 lines of code).",
       "turnaround": "3 business days",
@@ -1177,7 +1177,7 @@
       "category": "ai-agents-automation",
       "featured": false,
       "title": "Internal AI knowledge base & SOP assistant (RAG)",
-      "summary": "Private team assistant that answers questions from company SOPs, project docs, and policies—always backed by verifiable source citations.",
+      "summary": "Private team assistant that answers questions from company SOPs, project docs, and policies, always backed by verifiable source citations.",
       "priceUsd": 299,
       "priceNote": "Starting price for up to 100 text/PDF documents. Hosting & LLM API usage separate.",
       "turnaround": "10 business days",
@@ -1271,7 +1271,7 @@
       "deliverables": [
         "Pipeline workflow design, brand style rules, and automated QA validator (Stage 1)",
         "Evidence-grounded drafting pipeline citing official brand URLs/docs",
-        "Human-in-the-Loop gate (outputs Draft PR or CMS draft—never blind auto-publish)",
+        "Human-in-the-Loop gate (outputs Draft PR or CMS draft; never blind auto-publish)",
         "Automated SEO metadata validation (title length, description, heading hierarchy)",
         "Job execution guide and prompt customization documentation"
       ],

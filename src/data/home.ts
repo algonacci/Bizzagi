@@ -87,7 +87,7 @@ const id = {
     "Quality gate &amp; verifikasi manusia (HITL) sebelum setiap deliverable diserahkan penuh.",
   ],
   aboutOutro:
-    "Fokus kami sederhana: Anda membayar hasil kerja yang selesai dan bisa diverifikasi—bukan sekadar akses dashboard yang tetap harus Anda kerjakan sendiri.",
+    "Fokus kami sederhana: Anda membayar hasil kerja yang selesai dan bisa diverifikasi, bukan sekadar akses dashboard yang tetap harus Anda kerjakan sendiri.",
   features: [
     ["Katalog SKU &amp; Scope Tertulis", "Setiap layanan memiliki kode SKU, daftar deliverables, dan batasan ruang lingkup jelas sejak awal sebelum eksekusi."],
     ["Workflow Deterministik", "Didukung boilerplate teruji dan pipeline otomasi sehingga hasil konsisten, cepat, dan terukur."],
@@ -191,7 +191,7 @@ const en: HomeCopy = {
     "End-to-end capabilities across Web Engineering, Technical SEO, Marketplace Optimization, Security Audits, and AI Automation.",
     "Deterministic quality gates &amp; human-in-the-loop (HITL) checks before every final deliverable handoff.",
   ],
-  aboutOutro: "Our focus is simple: you pay for completed, verifiable work— not another software dashboard your team still has to operate themselves.",
+  aboutOutro: "Our focus is simple: you pay for completed, verifiable work, not another software dashboard your team still has to operate themselves.",
   features: [
     ["Standardized SKUs &amp; Written Scopes", "Every service carries a clear SKU code, concrete deliverables, and explicit scope boundaries before work begins."],
     ["Deterministic Workflows", "Backed by proven boilerplates and automated execution pipelines for consistent, fast, and predictable delivery."],
