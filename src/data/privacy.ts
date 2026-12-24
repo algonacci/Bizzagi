@@ -47,6 +47,7 @@ const id = (m: Meta): PrivacyCopy => ({
         "<strong>Google Fonts</strong>: menyediakan huruf yang dipakai situs. Saat huruf dimuat, Google menerima alamat IP dan jenis browser Anda.",
         "<strong>Google Maps</strong>: peta lokasi kantor di bagian Kontak beranda. Peta ini dimuat dari Google, yang menerima alamat IP Anda dan dapat memasang cookie miliknya.",
         "<strong>WhatsApp</strong>: hanya dibuka bila Anda menekan tombol atau tautan WhatsApp. Percakapan selanjutnya tunduk pada kebijakan WhatsApp.",
+        "<strong>Unsplash</strong>: menyediakan sebagian foto di halaman blog. Foto dimuat langsung dari Unsplash, yang menerima alamat IP dan jenis browser Anda.",
       ],
     },
     {
@@ -54,6 +55,7 @@ const id = (m: Meta): PrivacyCopy => ({
       body: [
         "Form di beranda dan di halaman layanan tidak dikirim ke server kami. Isian Anda disusun menjadi pesan oleh browser, lalu WhatsApp dibuka di perangkat Anda. Pesan baru sampai kepada kami setelah Anda sendiri menekan kirim di WhatsApp.",
         "Bila Anda menghubungi kami lewat WhatsApp atau email, kami menerima isi pesan, nama, nomor, atau alamat email yang Anda kirim. Data itu kami pakai untuk menjawab pertanyaan, menyusun penawaran, dan menjalankan pesanan Anda.",
+        "Data itu kami simpan selama dibutuhkan untuk menjawab pesan dan menjalankan pesanan Anda. Anda bisa meminta penghapusannya kapan saja lewat kontak di bagian 6.",
       ],
     },
     {
@@ -110,6 +112,7 @@ const en = (m: Meta): PrivacyCopy => ({
         "<strong>Google Fonts</strong>: supplies the typefaces the site uses. When they load, Google receives your IP address and browser type.",
         "<strong>Google Maps</strong>: the office map in the Contact section of the home page. It loads from Google, which receives your IP address and may set its own cookies.",
         "<strong>WhatsApp</strong>: opens only when you press a WhatsApp button or link. The conversation that follows falls under WhatsApp's policy.",
+        "<strong>Unsplash</strong>: supplies some of the photos on blog pages. They load straight from Unsplash, which receives your IP address and browser type.",
       ],
     },
     {
@@ -117,6 +120,7 @@ const en = (m: Meta): PrivacyCopy => ({
       body: [
         "The forms on the home page and on service pages are not sent to our servers. Your browser turns what you type into a message and opens WhatsApp on your device. The message only reaches us after you press send in WhatsApp yourself.",
         "When you contact us through WhatsApp or email, we receive the message, name, number, or email address you send. We use it to answer your questions, prepare a quote, and carry out your order.",
+        "We keep it for as long as we need it to answer you and carry out your order. You can ask us to delete it at any time through the contacts in section 6.",
       ],
     },
     {
