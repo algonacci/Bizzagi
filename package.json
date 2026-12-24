@@ -12,7 +12,8 @@
     "preview": "astro preview",
     "deploy": "astro build && npx wrangler@4 deploy",
     "check": "astro check",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "astro": "^7.5.3"

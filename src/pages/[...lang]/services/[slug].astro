@@ -205,6 +205,7 @@ const orderTitle = "m-0 mb-3.5 font-serif font-semibold text-[1.2rem] tracking-[
               />
             </label>
             <button type="submit" class={c.btn("primary", "md", "w-full")} set:html={ui.btnSubmit} />
+            <p class="mt-2.5 mb-0 mx-0 text-[0.8rem] text-bz-muted [&_a]:text-bz-accent [&_a]:underline [&_a]:underline-offset-2" set:html={ui.formPrivacyHtml(`${loc.prefix}/privacy`)} />
             <div
               class="mt-2.5 text-[0.84rem] text-bz-muted min-h-[1.2em] data-[state=error]:text-bz-danger data-[state=success]:text-bz-accent"
               data-form-status

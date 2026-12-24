@@ -98,12 +98,13 @@ const LOCALE_DATA = {
       navPortfolio: "Portofolio",
       navBlog: "Blog",
       navContact: "Kontak",
+      navPrivacy: "Privasi",
       themeAria: "Beralih mode terang atau gelap",
       menuAria: "Buka menu navigasi",
       generalWaText: "Halo Tim Bizzagi, saya ingin konsultasi mengenai katalog layanan Bizzagi.",
       footerWaText: "Halo Tim Bizzagi, saya ingin bertanya tentang layanan dan harga Bizzagi.",
       footerTagline: (legal: string | number) =>
-        `Service-as-a-Software dari ${legal} — layanan digital, engineering, audit keamanan, dan otomasi AI dengan ruang lingkup tertulis dan harga terbuka.`,
+        `Service-as-a-Software dari ${legal}: layanan digital, engineering, audit keamanan, dan otomasi AI dengan ruang lingkup tertulis dan harga terbuka.`,
       footerChatWa: "Chat WhatsApp",
       catalogTitle: (count: string | number) => `Katalog ${count} Layanan & Harga Terbuka | Bizzagi`,
       catalogDesc: (count: string | number) =>
@@ -146,7 +147,7 @@ const LOCALE_DATA = {
       detailDesc: (svc: Service, price: string) =>
         fitText(`${svc.summary} Mulai ${price}, estimasi ${svc.turnaround}, scope tertulis & quality gate.`, 155),
       detailWaText: (svc: Service, price: string) =>
-        `Halo Tim Bizzagi, saya tertarik memesan layanan ${svc.sku} — ${svc.title} (Mulai ${price}). Boleh dibantu proses Tahap 1?`,
+        `Halo Tim Bizzagi, saya tertarik memesan layanan ${svc.sku} (${svc.title}), mulai ${price}. Boleh dibantu proses Tahap 1?`,
       secDeliverables: "Apa yang Anda dapatkan",
       secQa: "Kriteria selesai (Quality Gate)",
       secInputs: "Yang dibutuhkan dari Anda sebelum mulai",
@@ -170,6 +171,7 @@ const LOCALE_DATA = {
       phContact: "nama@perusahaan.com / 0812...",
       labelBrief: "Apa yang Anda butuhkan? Beberapa baris sudah cukup.",
       phBrief: "Ceritakan target hasil akhir, URL/toko saat ini, atau tenggat waktu yang diharapkan...",
+      formPrivacyHtml: (href: string) => `Situs ini tidak menyimpan isian form. Isian hanya disusun menjadi pesan WhatsApp di perangkat Anda. <a href="${href}">Kebijakan privasi</a>`,
       agreeHtml: (href: string, sku: string) =>
         `Saya telah membaca <a href="${href}">ketentuan &amp; ruang lingkup</a> untuk layanan ${sku}.`,
       btnSubmit: "Kirim permintaan via WhatsApp &rarr;",
@@ -182,7 +184,7 @@ const LOCALE_DATA = {
         "Setiap SKU di Bizzagi berjalan dengan aturan inti yang sama agar hasil kerja dapat diprediksi, bebas biaya tersembunyi, dan jelas batas tanggung jawabnya.",
       termsPerSkuH2: "Ketentuan spesifik per SKU",
       termsPerSkuSub: "Pilih SKU untuk melihat daftar In-Scope, Out-of-Scope, dan Acceptance Criteria.",
-      termsRowPrefix: "Ketentuan —",
+      termsRowPrefix: "Ketentuan:",
       svcTermsTitle: (svc: Service) => makeMetaTitle(`Ketentuan ${svc.sku}: `, svc.title),
       svcTermsDesc: (svc: Service) =>
         fitText(`Ruang lingkup tertulis, pengecualian out-of-scope, aturan revisi & serah terima untuk ${svc.sku} ${svc.title} Bizzagi.`, 155),
@@ -227,12 +229,13 @@ const LOCALE_DATA = {
       navPortfolio: "Portfolio",
       navBlog: "Blog",
       navContact: "Contact",
+      navPrivacy: "Privacy",
       themeAria: "Toggle light or dark mode",
       menuAria: "Open navigation menu",
       generalWaText: "Hi Bizzagi Team, I would like to discuss Bizzagi's productized service catalog.",
       footerWaText: "Hi Bizzagi Team, I have a question about Bizzagi's services and pricing.",
       footerTagline: (legal: string | number) =>
-        `Service-as-a-Software by ${legal} — engineering, growth operations, security audits, and AI automation delivered with written scopes and transparent starting prices.`,
+        `Service-as-a-Software by ${legal}: engineering, growth operations, security audits, and AI automation delivered with written scopes and transparent starting prices.`,
       footerChatWa: "Chat on WhatsApp",
       catalogTitle: (count: string | number) => `${count} Productized IT & AI Services (USD) | Bizzagi`,
       catalogDesc: (count: string | number) =>
@@ -241,7 +244,7 @@ const LOCALE_DATA = {
       heroEyebrow: "SERVICE-AS-A-SOFTWARE &middot; TRANSPARENT PRICING",
       heroH1: "Every Bizzagi service, <em>in one price sheet.</em>",
       heroLead:
-        "We sell completed, verifiable work—not another dashboard your team has to operate or weeks of opaque agency quoting. Every SKU below ships with a written scope, quality gate, transparent USD estimate, and clear terms.",
+        "We sell completed, verifiable work, not another dashboard your team has to operate or weeks of opaque agency quoting. Every SKU below ships with a written scope, quality gate, transparent USD estimate, and clear terms.",
       heroExplore: (count: string | number) => `Browse ${count} service SKUs &darr;`,
       heroHow: "How it works",
       heroWa: "Chat on WhatsApp",
@@ -275,7 +278,7 @@ const LOCALE_DATA = {
       detailDesc: (svc: Service, price: string) =>
         fitText(`${svc.summary} From ${price}, ${svc.turnaround}, written scope & quality gate.`, 155),
       detailWaText: (svc: Service, price: string) =>
-        `Hi Bizzagi Team, I'd like to order ${svc.sku} — ${svc.title} (From ${price}). Can we start Stage 1?`,
+        `Hi Bizzagi Team, I'd like to order ${svc.sku} (${svc.title}), from ${price}. Can we start Stage 1?`,
       secDeliverables: "What you get",
       secQa: "Acceptance criteria (Quality Gate)",
       secInputs: "What we need from you to start",
@@ -299,6 +302,7 @@ const LOCALE_DATA = {
       phContact: "you@company.com / +62...",
       labelBrief: "What do you need? A few lines are enough.",
       phBrief: "Share your target outcome, existing URL/store, or desired timeline...",
+      formPrivacyHtml: (href: string) => `This site does not store the form. It only becomes a WhatsApp message on your device. <a href="${href}">Privacy policy</a>`,
       agreeHtml: (href: string, sku: string) =>
         `I have read the <a href="${href}">terms &amp; scope boundaries</a> for ${sku}.`,
       btnSubmit: "Send request via WhatsApp &rarr;",
@@ -311,7 +315,7 @@ const LOCALE_DATA = {
         "Every Bizzagi SKU follows the same core guardrails so delivery stays predictable, free of hidden fees, and crystal clear on accountability.",
       termsPerSkuH2: "Per-SKU written terms",
       termsPerSkuSub: "Select any SKU to inspect its exact In-Scope, Out-of-Scope, and Acceptance Criteria.",
-      termsRowPrefix: "Terms —",
+      termsRowPrefix: "Terms:",
       svcTermsTitle: (svc: Service) => makeMetaTitle(`Terms ${svc.sku}: `, svc.title),
       svcTermsDesc: (svc: Service) =>
         fitText(`Written scope, out-of-scope exclusions, revision rules & handoff terms for Bizzagi ${svc.sku} ${svc.title}.`, 155),

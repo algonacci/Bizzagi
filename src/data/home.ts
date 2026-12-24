@@ -29,12 +29,12 @@ const portfolio = [
 
 const team = [
   ["eric", "Eric", "Eric Julianto", "Project Manager", "https://x.com/algonacci", "100"],
-  ["alifio", "Alifio", "Alifio Wibisono", "Marketing Officer", "#", "100"],
-  ["ijal", "Ijal", "Safrizal Ardana Ardiyansa", "Project Manager", "#", "100"],
-  ["doni", "Doni", "Doni Wirawan", "Graphic Designer", "#", "200"],
-  ["idham", "Idham", "Idham Ar Rasyid", "Interaction Designer", "#", "200"],
-  ["daffa", "Idham", "Daffa Yusuf", "Interaction Designer", "#", "200"],
-].map(([image, alt, name, role, twitter, delay]) => ({ image, alt, name, role, twitter, delay }));
+  ["alifio", "Alifio", "Alifio Wibisono", "Marketing Officer", "", "100"],
+  ["ijal", "Ijal", "Safrizal Ardana Ardiyansa", "Project Manager", "", "100"],
+  ["doni", "Doni", "Doni Wirawan", "Graphic Designer", "", "200"],
+  ["idham", "Idham", "Idham Ar Rasyid", "Interaction Designer", "", "200"],
+  ["daffa", "Idham", "Daffa Yusuf", "Interaction Designer", "", "200"],
+].map(([image, alt, name, role, x, delay]) => ({ image, alt, name, role, x, delay }));
 
 const clients = [
   ["SOUVIA.webp", "Souvia"],
@@ -87,7 +87,7 @@ const id = {
     "Quality gate &amp; verifikasi manusia (HITL) sebelum setiap deliverable diserahkan penuh.",
   ],
   aboutOutro:
-    "Fokus kami sederhana: Anda membayar hasil kerja yang selesai dan bisa diverifikasi—bukan sekadar akses dashboard yang tetap harus Anda kerjakan sendiri.",
+    "Fokus kami sederhana: Anda membayar hasil kerja yang selesai dan bisa diverifikasi, bukan sekadar akses dashboard yang tetap harus Anda kerjakan sendiri.",
   features: [
     ["Katalog SKU &amp; Scope Tertulis", "Setiap layanan memiliki kode SKU, daftar deliverables, dan batasan ruang lingkup jelas sejak awal sebelum eksekusi."],
     ["Workflow Deterministik", "Didukung boilerplate teruji dan pipeline otomasi sehingga hasil konsisten, cepat, dan terukur."],
@@ -134,6 +134,7 @@ const id = {
   teamTitle: ["Tim", "Kenali Tim Kami"],
   contactTitle: ["Kontak", "Hubungi Kami"],
   contactLabels: ["Lokasi:", "Email:", "Telepon:"],
+  mapTitle: "Peta lokasi kantor Bizzagi di Grogol Petamburan, Jakarta Barat",
   form: {
     name: "Nama",
     email: "Email",
@@ -145,12 +146,14 @@ const id = {
     badEmail: "Format email belum benar. Contoh: nama@perusahaan.com",
     opening: "Membuka WhatsApp di tab baru. Pesan baru terkirim setelah Anda menekan tombol kirim di sana.",
     fallback: "Tab tidak muncul? Buka WhatsApp",
+    privacy: 'Situs ini tidak menyimpan isian form. Isian hanya disusun menjadi pesan WhatsApp di perangkat Anda. <a href="/privacy">Baca kebijakan privasi</a>',
   },
   footerLinksTitle: "Tautan Penting",
   footerLinks: [
     ["/", "Beranda"],
     ["/services", "Katalog Layanan (117 SKU)"],
     ["/terms", "Ketentuan Layanan"],
+    ["/privacy", "Kebijakan Privasi"],
     ["/en", "English Version"],
     ["/blog", "Blog"],
     ["/blog/jasa-pembuatan-website", "Website untuk Kampanye"],
@@ -190,7 +193,7 @@ const en: HomeCopy = {
     "End-to-end capabilities across Web Engineering, Technical SEO, Marketplace Optimization, Security Audits, and AI Automation.",
     "Deterministic quality gates &amp; human-in-the-loop (HITL) checks before every final deliverable handoff.",
   ],
-  aboutOutro: "Our focus is simple: you pay for completed, verifiable work— not another software dashboard your team still has to operate themselves.",
+  aboutOutro: "Our focus is simple: you pay for completed, verifiable work, not another software dashboard your team still has to operate themselves.",
   features: [
     ["Standardized SKUs &amp; Written Scopes", "Every service carries a clear SKU code, concrete deliverables, and explicit scope boundaries before work begins."],
     ["Deterministic Workflows", "Backed by proven boilerplates and automated execution pipelines for consistent, fast, and predictable delivery."],
@@ -237,6 +240,7 @@ const en: HomeCopy = {
   teamTitle: ["Team", "Meet Our Team"],
   contactTitle: ["Contact", "Contact Us"],
   contactLabels: ["Location:", "Email:", "Phone:"],
+  mapTitle: "Map of the Bizzagi office in Grogol Petamburan, West Jakarta",
   form: {
     name: "Name",
     email: "Email",
@@ -248,12 +252,14 @@ const en: HomeCopy = {
     badEmail: "Check the email format. Example: name@company.com",
     opening: "Opening WhatsApp in a new tab. Your message is only sent once you press send there.",
     fallback: "No new tab? Open WhatsApp",
+    privacy: 'This site does not store what you type here. It only becomes a WhatsApp message on your device. <a href="/en/privacy">Read the privacy policy</a>',
   },
   footerLinksTitle: "Useful Links",
   footerLinks: [
     ["/en", "Home"],
     ["/en/services", "Service Catalog (117 SKUs)"],
     ["/en/terms", "Service Terms"],
+    ["/en/privacy", "Privacy Policy"],
     ["/", "Versi Bahasa Indonesia"],
     ["/blog", "Blog"],
     ["/blog/jasa-pembuatan-website", "Website untuk Kampanye"],

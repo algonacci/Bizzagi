@@ -29,7 +29,7 @@
     {
       "step": "04",
       "title": "Lunasi & serah terima penuh",
-      "description": "Setelah pelunasan penuh, seluruh hasil kerja—kode sumber, dokumentasi, akses deployment, atau laporan audit—diserahkan sepenuhnya ke tangan Anda."
+      "description": "Setelah pelunasan penuh, seluruh hasil kerja (kode sumber, dokumentasi, akses deployment, atau laporan audit) diserahkan sepenuhnya ke tangan Anda."
     }
   ],
   "rules": [
@@ -65,7 +65,7 @@
     },
     {
       "q": "Apakah kode sumber dan aset menjadi milik klien sepenuhnya?",
-      "a": "Ya. Setelah pembayaran lunas, seluruh deliverable yang disepakati pada SKU—termasuk source code, repositori, konfigurasi workflow, atau laporan audit—menjadi hak milik penuh klien."
+      "a": "Ya. Setelah pembayaran lunas, seluruh deliverable yang disepakati pada SKU, termasuk source code, repositori, konfigurasi workflow, atau laporan audit, menjadi hak milik penuh klien."
     },
     {
       "q": "Bagaimana prosedur untuk layanan Security & Penetration Testing?",
@@ -501,7 +501,7 @@
       "category": "growth-digital-ops",
       "featured": false,
       "title": "Setup & optimasi iklan Meta (FB & IG Ads)",
-      "summary": "Struktur kampanye Meta Ads yang rapi sejak hari pertama—lengkap dengan pixel tracking, audiens, copy iklan, dan rencana pengujian.",
+      "summary": "Struktur kampanye Meta Ads yang rapi sejak hari pertama, lengkap dengan pixel tracking, audiens, copy iklan, dan rencana pengujian.",
       "priceIdr": 1500000,
       "priceNote": "Harga jasa setup & 14 hari optimasi awal. Saldo iklan (ad spend) dibayar langsung oleh klien.",
       "turnaround": "4 hari kerja",
@@ -665,7 +665,7 @@
       "category": "growth-digital-ops",
       "featured": false,
       "title": "Desain UI/UX halaman produk & kit visual Figma",
-      "summary": "Desain antarmuka Figma siap potong untuk developer—lengkap dengan sistem warna, tipografi, komponen, dan versi mobile.",
+      "summary": "Desain antarmuka Figma siap potong untuk developer, lengkap dengan sistem warna, tipografi, komponen, dan versi mobile.",
       "priceIdr": 2000000,
       "priceNote": "Harga awal untuk hingga 5 layar utama (desktop + mobile) di Figma.",
       "turnaround": "5 hari kerja",
@@ -705,7 +705,7 @@
       "category": "marketplace-commerce",
       "featured": true,
       "title": "Audit & optimasi toko Shopee menyeluruh",
-      "summary": "Rapikan struktur toko Shopee Anda—dari dekorasi etalase, kategori produk, hingga mekanik promo—untuk mendorong konversi.",
+      "summary": "Rapikan struktur toko Shopee Anda, dari dekorasi etalase, kategori produk, hingga mekanik promo, untuk mendorong konversi.",
       "priceIdr": 1500000,
       "priceNote": "Harga awal untuk 1 toko Shopee (termasuk pembenahan hingga 20 produk prioritas).",
       "turnaround": "4 hari kerja",
@@ -948,7 +948,7 @@
       "category": "security-audits",
       "featured": false,
       "title": "Audit kode, dependensi & rahasia repositori",
-      "summary": "Pindai repositori Anda dari kebocoran API key, paket rentan (CVE), dan pola kode berisiko—disertai rencana perbaikan prioritas.",
+      "summary": "Pindai repositori Anda dari kebocoran API key, paket rentan (CVE), dan pola kode berisiko, disertai rencana perbaikan prioritas.",
       "priceIdr": 2000000,
       "priceNote": "Harga awal untuk 1 repositori (hingga 50.000 baris kode).",
       "turnaround": "3 hari kerja",

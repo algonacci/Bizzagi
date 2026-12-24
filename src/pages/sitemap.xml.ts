@@ -2,6 +2,7 @@ import type { APIRoute } from "astro";
 import { catalogs } from "@/lib/catalog";
 import { getPosts } from "@/lib/blog";
 import { SITE } from "@/lib/site";
+import { PRIVACY_UPDATED } from "@/data/privacy";
 
 export const GET: APIRoute = async () => {
   const { meta, services } = catalogs.id;
@@ -32,6 +33,7 @@ export const GET: APIRoute = async () => {
     ...services.map((svc) => bilingual(`/services/${svc.slug}`, `/en/services/${svc.slug}`, "weekly", "0.85")),
     bilingual("/terms", "/en/terms", "monthly", "0.50"),
     ...services.map((svc) => bilingual(`/terms/${svc.slug}`, `/en/terms/${svc.slug}`, "monthly", "0.45")),
+    bilingual("/privacy", "/en/privacy", "yearly", "0.30", PRIVACY_UPDATED),
     url(`${SITE}/blog`, latestDate, "weekly", "0.80"),
     ...posts.map((post) => url(`${SITE}/blog/${post.slug}`, post.updated, "monthly", "0.70")),
   ];

@@ -12,7 +12,7 @@ interface Props {
   description: string;
   keywords?: string;
   ogImage: string;
-  activeNav: "services" | "terms";
+  activeNav: "services" | "terms" | "privacy";
   schemas?: unknown[];
 }
 
@@ -139,6 +139,7 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
           <a href="/blog" class={footerLink}>{ui.navBlog}</a>
           <a href={`${loc.homeHref}#portfolio`} class={footerLink}>{ui.navPortfolio}</a>
           <a href={`${loc.homeHref}#contact`} class={footerLink}>{ui.navContact}</a>
+          <a href={`${loc.prefix}/privacy`} class={footerLink}>{ui.navPrivacy}</a>
           <a href={footerWa} target="_blank" rel="noopener noreferrer" class="text-bz-wa [transition:color_0.2s_ease]">{ui.footerChatWa}</a>
         </div>
       </div>

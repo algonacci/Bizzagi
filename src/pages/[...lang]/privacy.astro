@@ -1,0 +1,67 @@
+---
+import type { GetStaticPaths } from "astro";
+import CatalogLayout from "@/layouts/CatalogLayout.astro";
+import { LOCALES, catalogs, type LocaleKey } from "@/lib/catalog";
+import { localeParams } from "@/lib/paths";
+import { SITE } from "@/lib/site";
+import { PRIVACY_UPDATED, privacyCopy } from "@/data/privacy";
+import * as c from "@/lib/ui";
+
+export const getStaticPaths = (() => localeParams()) satisfies GetStaticPaths;
+
+interface Props {
+  locale: LocaleKey;
+}
+
+const { locale } = Astro.props;
+const loc = LOCALES[locale];
+const { meta } = catalogs[locale];
+const t = privacyCopy(locale, meta);
+const updated = new Date(`${PRIVACY_UPDATED}T00:00:00Z`).toLocaleDateString(locale === "en" ? "en-US" : "id-ID", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const prose = "[&_a]:text-bz-accent [&_a]:underline [&_a]:underline-offset-2";
+---
+
+<CatalogLayout
+  locale={locale}
+  pathSuffix="/privacy"
+  title={t.title}
+  description={t.description}
+  ogImage={`${SITE}/assets/img/og/banner_home-${locale}.webp`}
+  activeNav="privacy"
+>
+  <main class="pt-12 pb-20">
+    <div class={c.wrap}>
+      <div class="max-w-[820px]">
+        <div class={c.eyebrow} set:html={t.eyebrow} />
+        <h1 class={`${c.serif} mt-3.5 mb-3.5 mx-0 text-[clamp(2rem,4vw,3.1rem)] leading-[1.1]`}>{t.h1}</h1>
+        <p class="text-bz-muted mt-0 mx-0 mb-2">{t.lead}</p>
+        <p class="font-mono text-[0.8rem] text-bz-faint mt-0 mx-0 mb-4">
+          {t.updatedLabel}: <time datetime={PRIVACY_UPDATED}>{updated}</time>
+        </p>
+
+        {
+          t.sections.map((section) => (
+            <section class={c.detailBlock}>
+              <h2 class={c.detailH2}>{section.title}</h2>
+              {section.body.map((paragraph) => (
+                <p class={`mt-0 mx-0 mb-3.5 text-[0.98rem] leading-[1.65] ${prose}`} set:html={paragraph} />
+              ))}
+              {section.list && (
+                <ul class={c.plainList}>
+                  {section.list.map((item) => (
+                    <li class={`${c.plainLi} leading-[1.6] ${prose}`} set:html={item} />
+                  ))}
+                </ul>
+              )}
+            </section>
+          ))
+        }
+      </div>
+    </div>
+  </main>
+</CatalogLayout>

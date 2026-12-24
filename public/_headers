@@ -1,5 +1,11 @@
+# Hash sha256 milik skrip inline di LegacyLayout dan CatalogLayout; npm run build gagal bila tidak cocok dengan hasil build.
 /*
   Strict-Transport-Security: max-age=63072000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-ruhtH9Xbw5vKc3XDMzv9CqxRodpv3f3dbYiY1dWMh3k=' 'sha256-tt7NbVkSaOsdJSsOenvFEsfJSs5JV1D8MdyRAc6SdKI=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self' https://cloudflareinsights.com; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
 
 https://:host.sociopath-xyz.workers.dev/*
   X-Robots-Tag: noindex
