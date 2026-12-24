@@ -5,10 +5,9 @@ import Icon from "@/components/Icon.astro";
 interface Props {
   lang: "id" | "en";
   title: string;
-  hotjar?: boolean;
 }
 
-const { lang, title, hotjar = false } = Astro.props;
+const { lang, title } = Astro.props;
 ---
 
 <!doctype html>
@@ -16,25 +15,6 @@ const { lang, title, hotjar = false } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    {
-      hotjar && (
-        <script is:inline>
-          (function (h, o, t, j, a, r) {
-            h.hj =
-              h.hj ||
-              function () {
-                (h.hj.q = h.hj.q || []).push(arguments);
-              };
-            h._hjSettings = { hjid: 3365934, hjsv: 6 };
-            a = o.getElementsByTagName("head")[0];
-            r = o.createElement("script");
-            r.async = 1;
-            r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
-            a.appendChild(r);
-          })(window, document, "https://static.hotjar.com/c/hotjar-", ".js?sv=");
-        </script>
-      )
-    }
     <script is:inline>document.documentElement.classList.add("reveal-ready");</script>
     <slot name="icons"><link href="/assets/img/bizzagi_logomark.png" rel="icon" /></slot>
     <link
