@@ -134,6 +134,7 @@ const id = {
   teamTitle: ["Tim", "Kenali Tim Kami"],
   contactTitle: ["Kontak", "Hubungi Kami"],
   contactLabels: ["Lokasi:", "Email:", "Telepon:"],
+  mapTitle: "Peta lokasi kantor Bizzagi di Grogol Petamburan, Jakarta Barat",
   form: {
     name: "Nama",
     email: "Email",
@@ -237,6 +238,7 @@ const en: HomeCopy = {
   teamTitle: ["Team", "Meet Our Team"],
   contactTitle: ["Contact", "Contact Us"],
   contactLabels: ["Location:", "Email:", "Phone:"],
+  mapTitle: "Map of the Bizzagi office in Grogol Petamburan, West Jakarta",
   form: {
     name: "Name",
     email: "Email",
