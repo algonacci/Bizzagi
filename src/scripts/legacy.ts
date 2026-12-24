@@ -42,14 +42,6 @@ const setMobileNav = (open: boolean) => {
 };
 mobileToggle?.addEventListener("click", () => setMobileNav(!navbar?.classList.contains("navbar-mobile")));
 
-for (const link of $$<HTMLAnchorElement>(".navbar .dropdown > a")) {
-  link.addEventListener("click", (event) => {
-    if (!navbar?.classList.contains("navbar-mobile")) return;
-    event.preventDefault();
-    link.nextElementSibling?.classList.toggle("dropdown-active");
-  });
-}
-
 for (const link of $$<HTMLAnchorElement>(".scrollto")) {
   link.addEventListener("click", (event) => {
     if (!link.hash || !document.querySelector(link.hash)) return;

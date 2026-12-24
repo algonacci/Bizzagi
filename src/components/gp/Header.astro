@@ -3,7 +3,7 @@ import Icon from "@/components/Icon.astro";
 import { container } from "@/lib/gp";
 import { imageSize } from "@/lib/image-size";
 
-export type NavItem = { href: string; label: string; scrollto?: boolean; active?: boolean; dropdown?: boolean };
+export type NavItem = { href: string; label: string; scrollto?: boolean; active?: boolean };
 
 interface Props {
   inner?: boolean;
@@ -19,8 +19,6 @@ const Logo = logoTag;
 const logoSize = logoImg ? imageSize("New_bizzagi.png") : undefined;
 const link =
   "flex items-center justify-between py-2.5 pr-0 pl-[30px] text-[15px] font-semibold text-white whitespace-nowrap [transition:0.3s] hover:text-brand group-hover/li:text-brand [&.active]:text-brand [.navbar-mobile_&]:pl-5 [.navbar-mobile_&]:pr-5 [.navbar-mobile_&]:text-ink [.navbar-mobile_&]:hover:bg-brand [.navbar-mobile_&]:[&.active]:bg-brand [.navbar-mobile_&]:group-hover/li:bg-brand";
-const subLink =
-  "flex items-center justify-between py-2.5 px-5 text-[0.875rem] normal-case text-ink font-normal whitespace-nowrap [transition:0.3s] hover:bg-brand group-hover/sub:bg-brand";
 ---
 
 <header
@@ -53,48 +51,13 @@ const subLink =
         class="m-0 p-0 flex list-none items-center max-991:hidden [.navbar-mobile_&]:block [.navbar-mobile_&]:absolute [.navbar-mobile_&]:top-[55px] [.navbar-mobile_&]:right-[15px] [.navbar-mobile_&]:bottom-[15px] [.navbar-mobile_&]:left-[15px] [.navbar-mobile_&]:py-2.5 [.navbar-mobile_&]:px-0 [.navbar-mobile_&]:bg-white [.navbar-mobile_&]:overflow-y-auto [.navbar-mobile_&]:[transition:0.3s]"
       >
         {
-          nav.map((item) =>
-            item.dropdown ? (
-              <li class="dropdown group/li relative">
-                <a href="#" class={link}>
-                  <span>Drop Down</span> <Icon name="bi-chevron-down" class="text-[0.75rem] leading-none ml-[5px]" />
-                </a>
-                <ul class="block absolute left-3.5 top-[calc(100%+30px)] m-0 py-2.5 px-0 z-[99] opacity-0 invisible bg-white shadow-[0px_0px_30px_rgba(127,137,161,0.25)] [transition:0.3s] list-none group-hover/li:opacity-100 group-hover/li:top-full group-hover/li:visible [.navbar-mobile_&]:static [.navbar-mobile_&]:hidden [.navbar-mobile_&]:my-2.5 [.navbar-mobile_&]:mx-5 [.navbar-mobile_&]:opacity-100 [.navbar-mobile_&]:visible [.navbar-mobile_&]:shadow-[0px_0px_30px_rgba(127,137,161,0.25)] [&.dropdown-active]:block!">
-                  <li class="min-w-[200px]">
-                    <a href="#" class={subLink}>Drop Down 1</a>
-                  </li>
-                  <li class="dropdown group/sub relative min-w-[200px]">
-                    <a href="#" class={subLink}>
-                      <span>Deep Drop Down</span>
-                      <Icon name="bi-chevron-right" class="text-[0.75rem]" />
-                    </a>
-                    <ul class="block absolute top-0 left-[-90%] m-0 py-2.5 px-0 z-[99] opacity-0 invisible bg-white shadow-[0px_0px_30px_rgba(127,137,161,0.25)] [transition:0.3s] list-none min-[1367px]:left-[calc(100%-30px)] group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:left-[-100%] min-[1367px]:group-hover/sub:left-full [.navbar-mobile_&]:static [.navbar-mobile_&]:hidden [&.dropdown-active]:block!">
-                      {[1, 2, 3, 4, 5].map((n) => (
-                        <li class="min-w-[200px]">
-                          <a href="#" class={subLink}>
-                            Deep Drop Down {n}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </li>
-                  {[2, 3, 4].map((n) => (
-                    <li class="min-w-[200px]">
-                      <a href="#" class={subLink}>
-                        Drop Down {n}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ) : (
-              <li class="group/li relative">
-                <a class:list={["nav-link", item.scrollto && "scrollto", item.active && "active", link]} href={item.href}>
-                  {item.label}
-                </a>
-              </li>
-            ),
-          )
+          nav.map((item) => (
+            <li class="group/li relative">
+              <a class:list={["nav-link", item.scrollto && "scrollto", item.active && "active", link]} href={item.href}>
+                {item.label}
+              </a>
+            </li>
+          ))
         }
       </ul>
       <button

@@ -29,12 +29,12 @@ const portfolio = [
 
 const team = [
   ["eric", "Eric", "Eric Julianto", "Project Manager", "https://x.com/algonacci", "100"],
-  ["alifio", "Alifio", "Alifio Wibisono", "Marketing Officer", "#", "100"],
-  ["ijal", "Ijal", "Safrizal Ardana Ardiyansa", "Project Manager", "#", "100"],
-  ["doni", "Doni", "Doni Wirawan", "Graphic Designer", "#", "200"],
-  ["idham", "Idham", "Idham Ar Rasyid", "Interaction Designer", "#", "200"],
-  ["daffa", "Idham", "Daffa Yusuf", "Interaction Designer", "#", "200"],
-].map(([image, alt, name, role, twitter, delay]) => ({ image, alt, name, role, twitter, delay }));
+  ["alifio", "Alifio", "Alifio Wibisono", "Marketing Officer", "", "100"],
+  ["ijal", "Ijal", "Safrizal Ardana Ardiyansa", "Project Manager", "", "100"],
+  ["doni", "Doni", "Doni Wirawan", "Graphic Designer", "", "200"],
+  ["idham", "Idham", "Idham Ar Rasyid", "Interaction Designer", "", "200"],
+  ["daffa", "Idham", "Daffa Yusuf", "Interaction Designer", "", "200"],
+].map(([image, alt, name, role, x, delay]) => ({ image, alt, name, role, x, delay }));
 
 const clients = [
   ["SOUVIA.webp", "Souvia"],

@@ -398,22 +398,16 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                 <div class="group/member mb-5 overflow-hidden rounded-[5px] bg-white shadow-[0px_2px_15px_rgba(0,0,0,0.1)]">
                   <div class="relative overflow-hidden">
                     <img loading="lazy" decoding="async" src={asset(`team/${member.image}.webp`)} {...imageSize(`team/${member.image}.webp`)} class="max-w-full h-auto" alt={member.alt} />
-                    <div class="absolute left-0 bottom-[30px] right-0 opacity-0 [transition:ease-in-out_0.3s] text-center group-hover/member:opacity-100 group-hover/member:bottom-[15px]">
-                      {(
-                        [
-                          [member.twitter, "bi-twitter"],
-                          ["#", "bi-facebook"],
-                          ["#", "bi-instagram"],
-                          ["#", "bi-linkedin"],
-                        ] as const
-                      ).map(([href, icon]) => (
+                    <div class="absolute left-0 bottom-[30px] right-0 opacity-0 [transition:ease-in-out_0.3s] text-center group-hover/member:opacity-100 group-hover/member:bottom-[15px] group-focus-within/member:opacity-100 group-focus-within/member:bottom-[15px]">
+                      {member.x && (
                         <a
-                          href={href}
+                          href={member.x}
+                          aria-label={`${member.name} ${t.lang === "en" ? "on" : "di"} X`}
                           class="my-0 mx-[3px] rounded-[4px] w-9 h-9 bg-white/80 [transition:ease-in-out_0.3s] text-[#484848] inline-flex justify-center items-center text-[1.125rem] hover:text-ink hover:bg-brand"
                         >
-                          <Icon name={icon} />
+                          <Icon name="bi-twitter" />
                         </a>
-                      ))}
+                      )}
                     </div>
                   </div>
                   <div class="py-[25px] px-[15px]">
@@ -504,7 +498,6 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
   <Footer
     brand="Bizzagi"
     infoClass="lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]"
-    social
     columns={[
       { title: t.footerLinksTitle, class: "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: t.footerLinks.map(([href, label]) => ({ href, label })) },
       { title: t.footerServicesTitle, class: "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: footerServices },
