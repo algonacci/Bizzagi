@@ -53,3 +53,20 @@ test("skrip tambahan yang hash-nya belum terdaftar dan hash di style-src menggag
   assert.match(missing[0], new RegExp(sha("b()").replace(/[+/]/g, "\\$&")));
   assert.deepEqual(stale, []);
 });
+
+test("skrip di dalam komentar atau elemen teks mentah tidak dihitung", () => {
+  const html = [
+    `<!-- <script>old()</script> -->`,
+    `<!--><script>a()</script>`,
+    `<textarea><script>example()</script></textarea>`,
+    `<TITLE><script>t()</script></TITLE >`,
+    `<style>/* <script>s()</script> */</style>`,
+    `<script>b()</script>`,
+  ].join("");
+  assert.deepEqual(extractInlineScripts(html), ["a()", "b()"]);
+});
+
+test("_headers dengan akhir baris CRLF tetap terbaca", () => {
+  const policies = scriptHashesFromHeaders("/*\r\n  Content-Security-Policy: script-src 'sha256-A='\r\n  X-Frame-Options: DENY\r\n");
+  assert.deepEqual([...policies[0].hashes], ["sha256-A="]);
+});

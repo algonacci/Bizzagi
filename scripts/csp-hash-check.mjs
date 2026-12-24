@@ -3,8 +3,7 @@ import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const SCRIPT_OPEN = /<script(?=[\s/>])/gi;
-const SCRIPT_CLOSE = /<\/script(?=[\s/>])[^>]*>/gi;
+const TOKEN = /<!--|<(script|textarea|title|style|xmp|iframe|noembed|noframes|noscript|plaintext)(?=[\s/>])/gi;
 const ATTR = /([^\s"'>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g;
 const DATA_TYPES = new Set(["application/json", "application/ld+json"]);
 const SCRIPT_DIRECTIVES = ["script-src-elem", "script-src", "default-src"];
@@ -27,18 +26,32 @@ function readOpenTag(html, from) {
   return null;
 }
 
+function commentEnd(html, from) {
+  const abrupt = html.startsWith(">", from) ? 1 : html.startsWith("->", from) ? 2 : 0;
+  if (abrupt) return from + abrupt;
+  const end = html.indexOf("-->", from);
+  return end < 0 ? html.length : end + 3;
+}
+
 export function extractInlineScripts(html) {
   const scripts = [];
-  SCRIPT_OPEN.lastIndex = 0;
-  let open;
-  while ((open = SCRIPT_OPEN.exec(html))) {
-    const tag = readOpenTag(html, SCRIPT_OPEN.lastIndex);
+  TOKEN.lastIndex = 0;
+  let token;
+  while ((token = TOKEN.exec(html))) {
+    if (!token[1]) {
+      TOKEN.lastIndex = commentEnd(html, TOKEN.lastIndex);
+      continue;
+    }
+    const name = token[1].toLowerCase();
+    if (name === "plaintext") break;
+    const tag = readOpenTag(html, TOKEN.lastIndex);
     if (!tag) break;
-    SCRIPT_CLOSE.lastIndex = tag.end;
-    const close = SCRIPT_CLOSE.exec(html);
-    const bodyEnd = close ? close.index : html.length;
-    SCRIPT_OPEN.lastIndex = close ? SCRIPT_CLOSE.lastIndex : html.length;
-    if (tag.attrs.has("src")) continue;
+    const close = new RegExp(`</${name}(?=[\\s/>])[^>]*>`, "gi");
+    close.lastIndex = tag.end;
+    const end = close.exec(html);
+    const bodyEnd = end ? end.index : html.length;
+    TOKEN.lastIndex = end ? close.lastIndex : html.length;
+    if (name !== "script" || tag.attrs.has("src")) continue;
     const type = (tag.attrs.get("type") ?? "").trim().toLowerCase();
     if (DATA_TYPES.has(type)) continue;
     scripts.push(html.slice(tag.end, bodyEnd));
@@ -48,7 +61,7 @@ export function extractInlineScripts(html) {
 
 export function scriptHashesFromHeaders(headers) {
   const policies = headers
-    .split("\n")
+    .split(/\r?\n/)
     .map((line) => line.match(/^\s*Content-Security-Policy(?:-Report-Only)?\s*:(.*)$/i)?.[1])
     .filter((value) => value !== undefined);
   if (!policies.length) throw new Error("public/_headers tidak memuat Content-Security-Policy");
