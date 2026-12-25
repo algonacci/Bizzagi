@@ -79,11 +79,11 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
   <Header
     logoHref={t.homeHref}
     logoImg={asset("New_bizzagi.png")}
-    nav={t.nav.map((label, i) => ({ href: navHrefs[i], label, scrollto: navHrefs[i].startsWith("#"), active: i === 0 }))}
+    nav={t.nav.map((label, i) => ({ href: navHrefs[i], label, hreflang: navHrefs[i] === "/blog" ? "id" : undefined, scrollto: navHrefs[i].startsWith("#"), active: i === 0 }))}
   >
     <div slot="cta" class="inline-flex items-center gap-2.5 max-480:gap-1.5">
       <div
-        class="inline-flex items-center h-9 p-[3px] rounded-[5px] border border-white/24 bg-[rgba(15,18,15,0.82)] font-poppins text-[0.75rem] font-semibold [&>*]:inline-flex [&>*]:items-center [&>*]:justify-center [&>*]:h-full [&>*]:px-[9px] [&>*]:rounded-[3px] [&>*]:text-white/78 [&>*]:[transition:color_0.2s_ease,background_0.2s_ease] [&>a:hover]:text-white [&>.is-current]:bg-brand [&>.is-current]:text-[#0b0e0b]"
+        class="inline-flex items-center h-9 max-768:h-11 p-[3px] max-768:p-px rounded-[5px] border border-white/24 bg-[rgba(15,18,15,0.82)] font-poppins text-[0.75rem] font-semibold [&>*]:inline-flex [&>*]:items-center [&>*]:justify-center [&>*]:h-full [&>*]:px-[9px] max-768:[&>*]:min-w-10 [&>*]:rounded-[3px] [&>*]:text-white/78 [&>*]:[transition:color_0.2s_ease,background_0.2s_ease] [&>a:hover]:text-white [&>.is-current]:bg-brand [&>.is-current]:text-[#0b0e0b]"
         aria-label={t.langAria}
       >
         {
@@ -330,7 +330,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
                     alt=""
                   />
                   <div class="opacity-0 absolute inset-0 z-3 [transition:all_ease-in-out_0.3s] flex flex-col justify-end items-start p-5 group-hover/wrap:opacity-100">
-                    <h3 class="text-[1.25rem] text-white font-semibold">{item.title}</h3>
+                    <h3 lang={item.titleLang} class="text-[1.25rem] text-white font-semibold">{item.title}</h3>
                     <p class="text-white/70 text-[0.875rem] uppercase p-0 m-0 italic">{item.kind}</p>
                     <div class="text-center z-4">
                       <a
@@ -501,7 +501,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
     brand="Bizzagi"
     infoClass="lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]"
     columns={[
-      { title: t.footerLinksTitle, class: "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: t.footerLinks.map(([href, label]) => ({ href, label })) },
+      { title: t.footerLinksTitle, class: "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: t.footerLinks },
       { title: t.footerServicesTitle, class: "lg:w-1/3 lg:flex-[0_0_auto] md:w-1/2 md:flex-[0_0_auto]", items: footerServices },
     ]}
   >
