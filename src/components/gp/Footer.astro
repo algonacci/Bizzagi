@@ -2,7 +2,7 @@
 import Icon from "@/components/Icon.astro";
 import { container, footerH4, footerLinkA, footerLinkIcon, footerLinkItem, footerLinkList, row } from "@/lib/gp";
 
-type Column = { title: string; class: string; items: { href: string; label: string }[] };
+type Column = { title: string; class: string; items: { href: string; label: string; hreflang?: string; lang?: string }[] };
 
 interface Props {
   brand: string;
@@ -31,7 +31,7 @@ const { brand, infoClass, columns, credits = false } = Astro.props;
               <ul class={footerLinkList}>
                 {column.items.map((item) => (
                   <li class={footerLinkItem}>
-                    <Icon name="bx-chevron-right" class={footerLinkIcon} /> <a href={item.href} class={footerLinkA}>{item.label}</a>
+                    <Icon name="bx-chevron-right" class={footerLinkIcon} /> <a href={item.href} hreflang={item.hreflang} lang={item.lang} class={footerLinkA}>{item.label}</a>
                   </li>
                 ))}
               </ul>

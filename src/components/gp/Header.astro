@@ -3,7 +3,7 @@ import Icon from "@/components/Icon.astro";
 import { container } from "@/lib/gp";
 import { imageSize } from "@/lib/image-size";
 
-export type NavItem = { href: string; label: string; scrollto?: boolean; active?: boolean };
+export type NavItem = { href: string; label: string; hreflang?: string; scrollto?: boolean; active?: boolean };
 
 interface Props {
   inner?: boolean;
@@ -53,7 +53,7 @@ const link =
         {
           nav.map((item) => (
             <li class="group/li relative">
-              <a class:list={["nav-link", item.scrollto && "scrollto", item.active && "active", link]} href={item.href}>
+              <a class:list={["nav-link", item.scrollto && "scrollto", item.active && "active", link]} href={item.href} hreflang={item.hreflang}>
                 {item.label}
               </a>
             </li>

@@ -25,14 +25,14 @@ const generalWa = waLink(meta.whatsappNumber, ui.generalWaText);
 const footerWa = waLink(meta.whatsappNumber, ui.footerWaText);
 const idHref = pathSuffix || "/";
 const enHref = `/en${pathSuffix}`;
-const ldJson = [...schemas, organizationSchema("id")].map((schema) => JSON.stringify(schema));
+const ldJson = [...schemas, organizationSchema(locale)].map((schema) => JSON.stringify(schema));
 const logoSize = imageSize("New_bizzagi.png");
 
 const navBase =
   "text-[0.92rem] font-medium [transition:color_0.2s_ease] hover:text-bz-accent max-768:w-full max-768:py-[11px] max-768:px-0 max-768:border-b max-768:border-bz-border max-768:last:border-b-0";
 const navLink = `${navBase} text-bz-muted`;
 const navActive = `${navBase} text-bz-accent`;
-const langItem = "inline-flex items-center justify-center h-full px-[9px] rounded-[4px] [transition:color_0.18s_ease,background_0.18s_ease]";
+const langItem = "inline-flex items-center justify-center h-full px-[9px] max-768:min-w-10 rounded-[4px] [transition:color_0.18s_ease,background_0.18s_ease]";
 const iconBtn =
   "items-center justify-center w-[38px] h-[38px] rounded-md border border-bz-border bg-transparent text-bz-text cursor-pointer [transition:border-color_0.2s_ease,color_0.2s_ease,background_0.2s_ease] hover:border-bz-accent hover:text-bz-accent";
 const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-accent";
@@ -95,13 +95,13 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
           <a href={`${loc.prefix}/services`} class={activeNav === "services" ? navActive : navLink}>{ui.navServices}</a>
           <a href={`${loc.prefix}/terms`} class={activeNav === "terms" ? navActive : navLink}>{ui.navTerms}</a>
           <a href={`${loc.homeHref}#portfolio`} class={navLink}>{ui.navPortfolio}</a>
-          <a href="/blog" class={navLink}>{ui.navBlog}</a>
+          <a href="/blog" hreflang="id" class={navLink}>{ui.navBlog}</a>
           <a href={`${loc.homeHref}#contact`} class={navLink}>{ui.navContact}</a>
         </nav>
 
         <div class="flex items-center gap-2.5">
           <div
-            class="inline-flex items-center h-[38px] p-[3px] rounded-md border border-bz-border bg-bz-panel font-mono text-[0.78rem] font-semibold"
+            class="inline-flex items-center h-[38px] max-768:h-11 p-[3px] max-768:p-px rounded-md border border-bz-border bg-bz-panel font-mono text-[0.78rem] font-semibold"
             aria-label={locale === "en" ? "Language switcher" : "Pilih bahasa"}
           >
             {
@@ -136,7 +136,7 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
         <div class="flex flex-wrap items-center gap-x-[22px] gap-y-3.5 text-[0.9rem]">
           <a href={`${loc.prefix}/services`} class={footerLink}>{ui.navServices}</a>
           <a href={`${loc.prefix}/terms`} class={footerLink}>{ui.navTerms}</a>
-          <a href="/blog" class={footerLink}>{ui.navBlog}</a>
+          <a href="/blog" hreflang="id" class={footerLink}>{ui.navBlog}</a>
           <a href={`${loc.homeHref}#portfolio`} class={footerLink}>{ui.navPortfolio}</a>
           <a href={`${loc.homeHref}#contact`} class={footerLink}>{ui.navContact}</a>
           <a href={`${loc.prefix}/privacy`} class={footerLink}>{ui.navPrivacy}</a>
