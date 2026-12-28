@@ -1,0 +1,12 @@
+---
+interface Props {
+  class: string;
+}
+
+const { class: link } = Astro.props;
+---
+
+<div class="mt-2 flex flex-wrap gap-x-5 text-sm">
+  <a class:list={[link, "inline-flex min-h-11 items-center"]} href="https://www.instagram.com/bizzagi" target="_blank" rel="noopener noreferrer">Instagram</a>
+  <a class:list={[link, "inline-flex min-h-11 items-center"]} href="https://www.linkedin.com/company/bizzagi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
