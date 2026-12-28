@@ -104,8 +104,8 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
     id="hero"
     class="flex items-center justify-center w-full h-screen bg-[url(/assets/img/hero-bg.jpg)] bg-top bg-cover relative min-1024:bg-fixed max-768:h-auto before:content-[''] before:bg-black/60 before:absolute before:inset-0"
   >
-    <div class:list={[container, "relative pt-[74px] text-center"]} data-aos="fade-up">
-      <div class:list={[row, "justify-center"]} data-aos="fade-up" data-aos-delay="150">
+    <div class:list={[container, "relative pt-[74px] text-center"]}>
+      <div class:list={[row, "justify-center"]}>
         <div class="xl:w-2/3 xl:flex-[0_0_auto] lg:w-full lg:flex-[0_0_auto]">
           <h1 class="m-0 text-[56px] font-bold leading-[64px] text-white font-poppins max-768:text-[28px] max-768:leading-9">
             {t.heroH1}<span class="text-brand">.</span>
@@ -114,7 +114,7 @@ const formLabel = "block mb-1.5 text-[0.875rem] font-semibold text-ink";
         </div>
       </div>
 
-      <div class:list={[row, gy4, "mt-12 justify-center"]} data-aos="zoom-in" data-aos-delay="250">
+      <div class:list={[row, gy4, "mt-12 justify-center"]}>
         {
           heroIcons.map((icon, i) => (
             <div class="xl:w-1/6 xl:flex-[0_0_auto] md:w-1/3 md:flex-[0_0_auto]">
