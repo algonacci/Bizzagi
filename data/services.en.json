@@ -270,7 +270,13 @@
         "All pages resolve via clean URLs with valid canonical tags",
         "Organization schema and sitemap.xml validate with zero errors",
         "Responsive layout passes mobile, tablet, and desktop QA checks"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "related": {
+        "href": "/en/geo-agency",
+        "text": "Selling B2B software? See how website, technical fixes, and articles work together.",
+        "cta": "GEO for B2B SaaS"
+      }
     },
     {
       "sku": "BZ-004",
@@ -441,7 +447,13 @@
         "Zero JSON-LD syntax errors and zero broken/conflicting canonicals",
         "sitemap.xml and robots.txt match live production URLs",
         "Changes delivered via documented Pull Request or commits"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "related": {
+        "href": "/en/geo-agency",
+        "text": "Selling B2B software? See how website, technical fixes, and articles work together.",
+        "cta": "GEO for B2B SaaS"
+      }
     },
     {
       "sku": "BZ-008",
@@ -482,7 +494,13 @@
         "Each article has a unique H1, clean H2/H3 structure, and zero fabricated claims",
         "Meta title and description lengths pass SEO truncation checks",
         "All internal links resolve to live service/blog pages"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "related": {
+        "href": "/en/geo-agency",
+        "text": "Selling B2B software? See how website, technical fixes, and articles work together.",
+        "cta": "GEO for B2B SaaS"
+      }
     },
     {
       "sku": "BZ-009",

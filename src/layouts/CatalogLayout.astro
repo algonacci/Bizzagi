@@ -13,17 +13,18 @@ interface Props {
   keywords?: string;
   ogImage: string;
   activeNav: "services" | "terms" | "privacy";
+  singleLocale?: boolean;
   schemas?: unknown[];
 }
 
-const { locale, pathSuffix, title, description, keywords, ogImage, activeNav, schemas = [] } = Astro.props;
+const { locale, pathSuffix, title, description, keywords, ogImage, activeNav, singleLocale = false, schemas = [] } = Astro.props;
 const loc = LOCALES[locale];
 const ui = loc.ui;
 const meta = catalogs[locale].meta;
 const url = `${SITE}${loc.prefix}${pathSuffix}`;
 const generalWa = waLink(meta.whatsappNumber, ui.generalWaText);
 const footerWa = waLink(meta.whatsappNumber, ui.footerWaText);
-const idHref = pathSuffix || "/";
+const idHref = singleLocale ? "/services" : pathSuffix || "/";
 const enHref = `/en${pathSuffix}`;
 const ldJson = [...schemas, organizationSchema(locale)].map((schema) => JSON.stringify(schema));
 const logoSize = imageSize("New_bizzagi.png");
@@ -53,9 +54,9 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
     />
     <title>{title}</title>
     <link rel="canonical" href={url} />
-    <link rel="alternate" hreflang="id" href={`${SITE}${pathSuffix}`} />
+    {!singleLocale && <link rel="alternate" hreflang="id" href={`${SITE}${pathSuffix}`} />}
     <link rel="alternate" hreflang="en" href={`${SITE}/en${pathSuffix}`} />
-    <link rel="alternate" hreflang="x-default" href={`${SITE}${pathSuffix}`} />
+    <link rel="alternate" hreflang="x-default" href={singleLocale ? url : `${SITE}${pathSuffix}`} />
     <meta name="title" content={title} />
     <meta name="description" content={description} />
     {keywords !== undefined && <meta name="keywords" content={keywords} />}

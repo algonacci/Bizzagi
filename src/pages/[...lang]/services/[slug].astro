@@ -1,9 +1,10 @@
 ---
 import type { GetStaticPaths } from "astro";
 import CatalogLayout from "@/layouts/CatalogLayout.astro";
+import FaqBlock from "@/components/FaqBlock.astro";
 import { LOCALES, catalogs, makeMetaTitle, priceOf, type Category, type LocaleKey, type Service } from "@/lib/catalog";
 import { skuOgImage } from "@/lib/og-banner";
-import { ORG_ID, SITE, escapeHtml, waLink } from "@/lib/site";
+import { ORG_ID, SITE, escapeHtml, faqSchema, waLink } from "@/lib/site";
 import * as c from "@/lib/ui";
 
 export const getStaticPaths = (() =>
@@ -60,7 +61,13 @@ const schemas = [
       { "@type": "ListItem", position: 3, name: escapeHtml(svc.title), item: url },
     ],
   },
+  ...(svc.guide ? [faqSchema(svc.guide.faqs)] : []),
 ];
+const options = svc.guide?.options.map((option) => {
+  const item = services.find(({ slug }) => slug === option.slug);
+  if (!item) throw new Error(`${svc.sku}: guide option ${option.slug} is not in the catalog`);
+  return { ...option, item };
+});
 
 const fieldLabel = "block mb-[5px] text-[0.84rem] text-bz-muted";
 const orderTitle = "m-0 mb-3.5 font-serif font-semibold text-[1.2rem] tracking-[-0.015em]";
@@ -69,8 +76,8 @@ const orderTitle = "m-0 mb-3.5 font-serif font-semibold text-[1.2rem] tracking-[
 <CatalogLayout
   locale={locale}
   pathSuffix={pathSuffix}
-  title={makeMetaTitle(`${svc.sku} – `, svc.title)}
-  description={ui.detailDesc(svc, priceDisplay)}
+  title={svc.guide?.metaTitle ?? makeMetaTitle(`${svc.sku} – `, svc.title)}
+  description={svc.guide?.metaDescription ?? ui.detailDesc(svc, priceDisplay)}
   keywords={(svc.keywords || []).join(", ")}
   ogImage={skuOgImage("services", locale, svc.slug)}
   activeNav="services"
@@ -133,6 +140,48 @@ const orderTitle = "m-0 mb-3.5 font-serif font-semibold text-[1.2rem] tracking-[
               }
             </ol>
           </section>
+
+          {
+            svc.guide && options && (
+              <>
+                <section id="biaya" class={`${c.detailBlock} scroll-mt-[calc(var(--spacing-header)+20px)]`}>
+                  <h2 class={c.detailH2}>{svc.guide.title}</h2>
+                  <p class="mt-0 mb-[18px] max-w-[66ch] text-[0.96rem] text-bz-muted">{svc.guide.intro}</p>
+                  <ul class={c.plainList}>
+                    {options.map(({ item, text }) => (
+                      <li class={`${c.plainLi} grid grid-cols-[minmax(0,1fr)_auto] gap-x-5 gap-y-1 max-480:grid-cols-1`}>
+                        <div>
+                          {item.slug === svc.slug ? (
+                            <strong class="font-semibold">{item.title}</strong>
+                          ) : (
+                            <a href={`${loc.prefix}/services/${item.slug}`} class="font-semibold underline underline-offset-4 decoration-bz-border-strong hover:text-bz-accent">{item.title}</a>
+                          )}
+                          <p class="mt-1 mb-0 text-bz-muted">{text}</p>
+                        </div>
+                        <span class={c.skuPrice}>{ui.fromPrefix} {loc.formatPrice(priceOf(loc, item))}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <h3 class="mt-7 mb-2.5 font-serif font-semibold text-[1.12rem] tracking-[-0.015em]">{svc.guide.factorsTitle}</h3>
+                  <ul class="m-0 pl-5 list-disc marker:text-bz-accent text-[0.96rem] text-bz-muted">
+                    {svc.guide.factors.map((factor) => <li class="py-1">{factor}</li>)}
+                  </ul>
+                </section>
+                <section class={c.detailBlock}>
+                  <h2 class={c.detailH2}>{svc.guide.faqTitle}</h2>
+                  <FaqBlock faqs={svc.guide.faqs} />
+                </section>
+              </>
+            )
+          }
+
+          {
+            svc.related && (
+              <p class={`${c.detailBlock} text-[0.96rem] text-bz-muted`}>
+                {svc.related.text} <a href={svc.related.href} class="text-bz-accent underline underline-offset-4">{svc.related.cta}</a>
+              </p>
+            )
+          }
 
           <section class={c.detailBlock}>
             <h2 class={c.detailH2}>{ui.secMoreIn(category.name)}</h2>

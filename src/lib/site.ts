@@ -21,6 +21,12 @@ export const organizationSchema = (lang: "id" | "en" = "id") => ({
   parentOrganization: { "@id": "https://algonetwork.id/#organization" },
 });
 
+export const faqSchema = (faqs: { q: string; a: string }[]) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+});
+
 export const escapeHtml = (text: string | number) =>
   String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 

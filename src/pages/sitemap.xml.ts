@@ -3,6 +3,7 @@ import { catalogs } from "@/lib/catalog";
 import { getPosts } from "@/lib/blog";
 import { SITE } from "@/lib/site";
 import { PRIVACY_UPDATED } from "@/data/privacy";
+import { GEO_AGENCY_UPDATED } from "@/data/geo-agency";
 
 export const GET: APIRoute = async () => {
   const { meta, services } = catalogs.id;
@@ -15,7 +16,7 @@ export const GET: APIRoute = async () => {
   const url = (loc: string, lastmod: string, changefreq: string, priority: string, alternates = "") =>
     `    <url>\n        <loc>${loc}</loc>\n${alternates}        <lastmod>${lastmod}T00:00:00+00:00</lastmod>\n        <changefreq>${changefreq}</changefreq>\n        <priority>${priority}</priority>\n    </url>`;
 
-  const bilingual = (idPath: string, enPath: string, changefreq: string, priority: string, lastmod = lastUpdated) => {
+  const bilingual = (idPath: string, enPath: string, changefreq: string, priority: string, lastmod = lastUpdated, enLastmod = lastmod) => {
     const idUrl = `${SITE}${idPath}`;
     const enUrl = `${SITE}${enPath}`;
     const alternates =
@@ -24,13 +25,16 @@ export const GET: APIRoute = async () => {
         `        <xhtml:link rel="alternate" hreflang="en" href="${enUrl}" />`,
         `        <xhtml:link rel="alternate" hreflang="x-default" href="${idUrl}" />`,
       ].join("\n") + "\n";
-    return [url(idUrl, lastmod, changefreq, priority, alternates), url(enUrl, lastmod, changefreq, priority, alternates)].join("\n");
+    return [url(idUrl, lastmod, changefreq, priority, alternates), url(enUrl, enLastmod, changefreq, priority, alternates)].join("\n");
   };
 
   const entries = [
     bilingual("/", "/en", "daily", "1.00", latestDate),
     bilingual("/services", "/en/services", "weekly", "0.95"),
-    ...services.map((svc) => bilingual(`/services/${svc.slug}`, `/en/services/${svc.slug}`, "weekly", "0.85")),
+    ...services.map((svc, i) =>
+      bilingual(`/services/${svc.slug}`, `/en/services/${svc.slug}`, "weekly", "0.85", svc.updated ?? lastUpdated, catalogs.en.services[i].updated ?? lastUpdated),
+    ),
+    url(`${SITE}/en/geo-agency`, GEO_AGENCY_UPDATED, "monthly", "0.80"),
     bilingual("/terms", "/en/terms", "monthly", "0.50"),
     ...services.map((svc) => bilingual(`/terms/${svc.slug}`, `/en/terms/${svc.slug}`, "monthly", "0.45")),
     bilingual("/privacy", "/en/privacy", "yearly", "0.30", PRIVACY_UPDATED),
