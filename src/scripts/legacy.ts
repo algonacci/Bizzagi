@@ -1,4 +1,5 @@
 import { waLink } from "@/lib/site";
+import { track } from "./pageEvents";
 
 // Behaviour of the old Gp template (main.js) plus small replacements for AOS, Swiper, Isotope, GLightbox and PureCounter.
 const $ = <T extends Element = HTMLElement>(selector: string) => document.querySelector<T>(selector);
@@ -306,6 +307,7 @@ for (const form of $$<HTMLFormElement>("[data-contact-form]")) {
 
     const lines = fields.map((field) => `${labelOf(field)}:${field instanceof HTMLTextAreaElement ? "\n" : " "}${field.value.trim()}`);
     link.href = waLink(waPhone, [intro, "", ...lines].join("\n"));
+    track("form_submit", { form_name: "contact" });
     window.open(link.href, "_blank", "noopener,noreferrer");
   });
 }
