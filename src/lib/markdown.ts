@@ -1,4 +1,3 @@
-// Same converter as the old scripts/blog.mjs, so article HTML stays byte-identical.
 import { SITE, escapeHtml } from "./site";
 
 function inline(text: string) {
@@ -32,10 +31,10 @@ export function markdownToHtml(markdown: string) {
     if (line.startsWith("```")) {
       flushParagraph();
       flushList();
-      const lang = line.slice(3).trim();
+      const lang = line.slice(3).trim().match(/^[\w-]+$/)?.[0];
       const body: string[] = [];
       while (++i < lines.length && !lines[i].startsWith("```")) body.push(lines[i]);
-      html.push(`<pre><code${lang ? ` class="language-${lang}"` : ""}>${escapeHtml(body.join("\n"))}</code></pre>`);
+      html.push(`<pre tabindex="0"><code${lang ? ` class="language-${lang}"` : ""}>${escapeHtml(body.join("\n"))}</code></pre>`);
       continue;
     }
     const heading = line.match(/^(#{2,4})\s+(.*)$/);
