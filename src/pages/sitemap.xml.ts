@@ -1,5 +1,5 @@
 import type { APIRoute } from "astro";
-import { catalogs } from "@/lib/catalog";
+import { TERMS_UPDATED, catalogs } from "@/lib/catalog";
 import { getPosts } from "@/lib/blog";
 import { SITE } from "@/lib/site";
 import { PRIVACY_UPDATED } from "@/data/privacy";
@@ -35,8 +35,8 @@ export const GET: APIRoute = async () => {
       bilingual(`/services/${svc.slug}`, `/en/services/${svc.slug}`, "weekly", "0.85", svc.updated ?? lastUpdated, catalogs.en.services[i].updated ?? lastUpdated),
     ),
     url(`${SITE}/en/geo-agency`, GEO_AGENCY_UPDATED, "monthly", "0.80"),
-    bilingual("/terms", "/en/terms", "monthly", "0.50"),
-    ...services.map((svc) => bilingual(`/terms/${svc.slug}`, `/en/terms/${svc.slug}`, "monthly", "0.45")),
+    bilingual("/terms", "/en/terms", "monthly", "0.50", TERMS_UPDATED),
+    ...services.map((svc) => bilingual(`/terms/${svc.slug}`, `/en/terms/${svc.slug}`, "monthly", "0.45", TERMS_UPDATED)),
     bilingual("/privacy", "/en/privacy", "yearly", "0.30", PRIVACY_UPDATED),
     url(`${SITE}/blog`, latestDate, "weekly", "0.80"),
     ...posts.map((post) => url(`${SITE}/blog/${post.slug}`, post.updated, "monthly", "0.70")),

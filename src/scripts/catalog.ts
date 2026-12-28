@@ -1,3 +1,4 @@
+import "./pageSetup";
 import { track } from "./pageEvents";
 
 const isEn = (document.documentElement.lang || "id").toLowerCase().startsWith("en");

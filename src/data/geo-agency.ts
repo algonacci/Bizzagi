@@ -1,5 +1,8 @@
 export const GEO_AGENCY_UPDATED = "2026-12-28";
 
+const RETAINER_IDR = 3500000;
+const retainerPrice = `Rp${RETAINER_IDR.toLocaleString("en-US")}`;
+
 export const geoAgency = {
   title: "GEO Agency & B2B SaaS Website Design, SE Asia | Bizzagi",
   description:
@@ -38,9 +41,18 @@ export const geoAgency = {
   scopeLead: "Three catalog services cover a first release. Order one, or run them in this order.",
   scope: [
     { slug: "company-profile-website", text: "Up to 5 core pages with a clear path to a demo, plus sitemap, llms.txt, and Organization schema." },
-    { slug: "technical-seo-audit", text: "Indexing, canonicals, headings, and structured data fixed on the site, not only listed in a report." },
+    { slug: "technical-seo-audit", text: "For a site of up to 50 URLs. Indexing, canonicals, headings, and structured data fixed on the site, not only listed in a report." },
     { slug: "seo-geo-content-pack", text: "Five articles that answer buyer questions, with links back to your product pages." },
   ],
+  scopeNote: "Rupiah prices are the starting prices in our Indonesian catalog for the same service.",
+  retainerTitle: "Monthly SEO retainer",
+  retainerIdr: RETAINER_IDR,
+  retainerPrice,
+  retainerLead: "For the work that repeats after the first release.",
+  retainerIncludesTitle: "Included each month",
+  retainerIncludes: ["Technical SEO upkeep for one site", "4 articles, written in Indonesian", "A monthly report"],
+  retainerExcludesTitle: "Quoted separately",
+  retainerExcludes: ["English content", "Ad spend", "Paid backlinks", "Custom development"],
   costTitle: "What changes the cost",
   cost: [
     "Pages beyond the first five, such as one page per use case or industry.",
@@ -48,8 +60,7 @@ export const geoAgency = {
     "Languages. Each market you sell to needs its own version of the key pages.",
     "How many new articles you need, and how often someone checks the AI answers.",
   ],
-  costNote:
-    "We do not publish a monthly retainer. Ongoing work is scoped as repeat catalog orders or a written proposal with a fixed price.",
+  costNote: "We confirm the price in writing before any work starts.",
   faqTitle: "Questions buyers ask about GEO agencies",
   faqs: [
     {
@@ -62,7 +73,7 @@ export const geoAgency = {
     },
     {
       q: "How much does a GEO agency cost?",
-      a: "At Bizzagi you pay per catalog service, and each one has a public starting price on this page. The total depends on page count, languages, case studies, and the number of articles.",
+      a: `At Bizzagi, one-time services have public starting prices on this page. The monthly retainer starts from ${retainerPrice} per month and covers technical SEO upkeep for one site, 4 articles in Indonesian, and a monthly report. English content is quoted separately. The total depends on page count, languages, case studies, and the number of articles.`,
     },
     {
       q: "Does schema markup get us cited by AI tools?",
