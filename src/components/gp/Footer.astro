@@ -1,4 +1,5 @@
 ---
+import SocialLinks from "@/components/gp/SocialLinks.astro";
 import Icon from "@/components/Icon.astro";
 import { container, footerH4, footerLinkA, footerLinkIcon, footerLinkItem, footerLinkList, row } from "@/lib/gp";
 
@@ -22,6 +23,7 @@ const { brand, infoClass, columns, credits = false } = Astro.props;
           <div class="mb-[30px] [&_p]:text-[0.875rem] [&_p]:leading-6 [&_p]:mb-0 [&_p]:font-raleway [&_p]:text-white">
             <h2 class="text-[28px] mt-0 mx-0 mb-5 py-0.5 px-0 leading-none font-bold uppercase">{brand}<span class="text-brand">.</span></h2>
             <slot />
+            <SocialLinks class="text-white hover:text-brand" />
           </div>
         </div>
         {

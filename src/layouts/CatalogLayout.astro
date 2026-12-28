@@ -1,4 +1,5 @@
 ---
+import SocialLinks from "@/components/gp/SocialLinks.astro";
 import "@/styles/global.css";
 import { LOCALES, catalogs, type LocaleKey } from "@/lib/catalog";
 import { SITE, organizationSchema, waLink } from "@/lib/site";
@@ -132,6 +133,7 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
           </a>
           <p class="mt-2.5 mb-1 mx-0 text-[0.9rem] text-bz-muted max-w-[44ch]">{ui.footerTagline(meta.legalEntity)}</p>
           <div class="text-[0.82rem] text-bz-faint">&copy; 2026 Bizzagi &middot; {meta.address}</div>
+          <SocialLinks class={footerLink} />
         </div>
 
         <div class="flex flex-wrap items-center gap-x-[22px] gap-y-3.5 text-[0.9rem]">
