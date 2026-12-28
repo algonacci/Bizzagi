@@ -20,6 +20,19 @@ export type Service = {
   exclusions: string[];
   acceptanceCriteria: string[];
   partnerRef?: PartnerRef;
+  updated?: string;
+  related?: { href: string; text: string; cta: string };
+  guide?: {
+    metaTitle: string;
+    metaDescription: string;
+    title: string;
+    intro: string;
+    options: { slug: string; text: string }[];
+    factorsTitle: string;
+    factors: string[];
+    faqTitle: string;
+    faqs: { q: string; a: string }[];
+  };
 };
 export type Catalog = {
   meta: { brand: string; legalEntity: string; site: string; whatsappNumber: string; whatsappDisplay: string; email: string; address: string; currency: string; lastUpdated: string };

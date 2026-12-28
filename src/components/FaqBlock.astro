@@ -1,0 +1,17 @@
+---
+interface Props {
+  faqs: { q: string; a: string }[];
+}
+const { faqs } = Astro.props;
+---
+
+<dl class="m-0 border-t border-bz-border">
+  {
+    faqs.map(({ q, a }) => (
+      <div class="py-[18px] px-0.5 border-b border-bz-border">
+        <dt class="text-[1.02rem] font-semibold text-bz-text">{q}</dt>
+        <dd class="mt-2 mb-0 mx-0 max-w-[70ch] text-[0.96rem] text-bz-muted">{a}</dd>
+      </div>
+    ))
+  }
+</dl>

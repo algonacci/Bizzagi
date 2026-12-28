@@ -152,6 +152,7 @@ const id = {
   footerLinks: [
     { href: "/", label: "Beranda" },
     { href: "/services", label: "Katalog Layanan (117 SKU)" },
+    { href: "/services/company-profile-website", label: "Jasa Pembuatan Company Profile" },
     { href: "/terms", label: "Ketentuan Layanan" },
     { href: "/privacy", label: "Kebijakan Privasi" },
     { href: "/en", label: "English Version", hreflang: "en", lang: "en" },
@@ -258,6 +259,7 @@ const en: HomeCopy = {
   footerLinks: [
     { href: "/en", label: "Home" },
     { href: "/en/services", label: "Service Catalog (117 SKUs)" },
+    { href: "/en/geo-agency", label: "GEO Agency for B2B SaaS" },
     { href: "/en/terms", label: "Service Terms" },
     { href: "/en/privacy", label: "Privacy Policy" },
     { href: "/", label: "Versi Bahasa Indonesia", hreflang: "id", lang: "id" },

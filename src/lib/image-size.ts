@@ -9,7 +9,7 @@ const walk = (dir: string): string[] =>
   readdirSync(dir).flatMap((name) => {
     const full = join(dir, name);
     if (statSync(full).isDirectory()) return walk(full);
-    return IMAGE.test(name) ? [relative(ROOT, full)] : [];
+    return IMAGE.test(name) ? [relative(ROOT, full).replaceAll("\\", "/")] : [];
   });
 
 const files = walk(ROOT);

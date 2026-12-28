@@ -276,7 +276,54 @@
         "Seluruh halaman dapat diakses dengan clean URL dan canonical benar",
         "Schema Organization dan sitemap.xml valid tanpa error",
         "Responsive check lulus pada mobile, tablet, dan desktop"
-      ]
+      ],
+      "updated": "2026-12-28",
+      "guide": {
+        "metaTitle": "Jasa Pembuatan Company Profile Website | Bizzagi",
+        "metaDescription": "Jasa pembuatan company profile berbentuk website, mulai Rp 2.500.000 untuk hingga 5 halaman inti. Lihat isi paket, faktor biaya, dan waktu kerjanya.",
+        "title": "Berapa biaya pembuatan website company profile?",
+        "intro": "Di Bizzagi, website company profile mulai Rp 2.500.000 untuk hingga 5 halaman inti dan selesai dalam 7 hari kerja. Bandingkan dulu dengan dua paket lain bila kebutuhan Anda lebih kecil atau lebih besar.",
+        "options": [
+          {
+            "slug": "one-page-landing-page",
+            "text": "Untuk satu penawaran atau kampanye di satu halaman."
+          },
+          {
+            "slug": "company-profile-website",
+            "text": "Untuk profil, layanan, portofolio, dan kontak perusahaan."
+          },
+          {
+            "slug": "cms-ecommerce-website",
+            "text": "Untuk tim yang ingin mengubah isi sendiri lewat CMS atau berjualan online."
+          }
+        ],
+        "factorsTitle": "Yang membuat biayanya berubah",
+        "factors": [
+          "Jumlah halaman di luar 5 halaman inti.",
+          "Kesiapan materi: profil, daftar layanan, foto, dan logo yang siap dipakai.",
+          "Kebutuhan mengubah isi sendiri lewat CMS, portal klien, atau toko online.",
+          "Domain dan email bisnis, yang dibayar langsung ke penyedianya."
+        ],
+        "faqTitle": "Pertanyaan tentang pembuatan company profile",
+        "faqs": [
+          {
+            "q": "Berapa biaya jasa pembuatan website company profile?",
+            "a": "Harga mulai Rp 2.500.000 untuk hingga 5 halaman inti: Beranda, Tentang, Layanan, Portofolio, dan Kontak. Domain tidak termasuk. Halaman tambahan dihitung per halaman dan dikonfirmasi tertulis sebelum Tahap 1."
+          },
+          {
+            "q": "Berapa lama pembuatannya?",
+            "a": "Estimasinya 7 hari kerja untuk ruang lingkup standar. Siapkan profil perusahaan, daftar layanan, kontak resmi, dan logo agar kerangka Tahap 1 bisa segera disetujui."
+          },
+          {
+            "q": "Apakah Bizzagi membuat company profile dalam bentuk PDF?",
+            "a": "Paket ini menghasilkan website. Untuk bahan presentasi, lihat paket pitch deck dan konten presentasi (BZ-109) di katalog."
+          },
+          {
+            "q": "Setelah selesai, website menjadi milik siapa?",
+            "a": "Milik Anda. Repositori Git dan deployment produksi diserahkan setelah pelunasan."
+          }
+        ]
+      }
     },
     {
       "sku": "BZ-004",
