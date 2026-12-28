@@ -1,3 +1,4 @@
+import "./pageSetup";
 import { waLink } from "@/lib/site";
 import { track } from "./pageEvents";
 

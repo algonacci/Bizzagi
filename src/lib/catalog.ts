@@ -46,6 +46,9 @@ export type LocaleKey = "id" | "en";
 
 export const catalogs: Record<LocaleKey, Catalog> = { id: catalogIdJson as Catalog, en: catalogEnJson as Catalog };
 
+const WARRANTY_ADDED = "2026-12-28";
+export const TERMS_UPDATED = [WARRANTY_ADDED, catalogs.id.meta.lastUpdated].sort()[1];
+
 export function fitText(text: string, maxLen: number) {
   const clean = String(text).replace(/\s+/g, " ").trim();
   if (clean.length <= maxLen) return clean;
@@ -195,6 +198,9 @@ const LOCALE_DATA = {
       termsIndexH1: "Ketentuan layanan &amp; batas ruang lingkup",
       termsIndexSub:
         "Setiap SKU di Bizzagi berjalan dengan aturan inti yang sama agar hasil kerja dapat diprediksi, bebas biaya tersembunyi, dan jelas batas tanggung jawabnya.",
+      warrantyTitle: "Garansi perbaikan 30 hari",
+      warrantyText:
+        "Bila ada fungsi dalam ruang lingkup yang disepakati tidak berjalan sesuai kesepakatan, kami memperbaikinya tanpa biaya selama 30 hari setelah serah terima. Fitur baru, perubahan yang dibuat pihak lain, dan gangguan layanan pihak ketiga tidak termasuk.",
       termsPerSkuH2: "Ketentuan spesifik per SKU",
       termsPerSkuSub: "Pilih SKU untuk melihat daftar In-Scope, Out-of-Scope, dan Acceptance Criteria.",
       termsRowPrefix: "Ketentuan:",
@@ -213,7 +219,7 @@ const LOCALE_DATA = {
       tSec2: "2. Tidak termasuk (Out-of-Scope)",
       tSec3: "3. Kewajiban input dari klien",
       tSec4: "4. Kriteria penerimaan &amp; quality gate",
-      tSec5: "5. Aturan revisi, pembayaran &amp; kepemilikan",
+      tSec5: "5. Aturan revisi, pembayaran, kepemilikan &amp; garansi",
       tRuleRev:
         "<strong>Revisi Tahap 1:</strong> Semua penyesuaian struktur, ruang lingkup, dan alur dilakukan pada Tahap 1 hingga kerangka disetujui tertulis. Perubahan arah di luar kerangka setelah tahap eksekusi dimulai dihitung sebagai SKU tambahan.",
       tRulePay: (legal: string | number) =>
@@ -326,6 +332,9 @@ const LOCALE_DATA = {
       termsIndexH1: "Service terms &amp; scope boundaries",
       termsIndexSub:
         "Every Bizzagi SKU follows the same core guardrails so delivery stays predictable, free of hidden fees, and crystal clear on accountability.",
+      warrantyTitle: "30-day bug warranty",
+      warrantyText:
+        "If a function in the agreed scope does not work as agreed, we fix it free of charge within 30 days after handover. New features, changes made by others, and faults in third-party services are not covered.",
       termsPerSkuH2: "Per-SKU written terms",
       termsPerSkuSub: "Select any SKU to inspect its exact In-Scope, Out-of-Scope, and Acceptance Criteria.",
       termsRowPrefix: "Terms:",
@@ -344,7 +353,7 @@ const LOCALE_DATA = {
       tSec2: "2. Excluded (Out-of-Scope)",
       tSec3: "3. Required client inputs",
       tSec4: "4. Acceptance criteria &amp; quality gate",
-      tSec5: "5. Revisions, payment &amp; ownership",
+      tSec5: "5. Revisions, payment, ownership &amp; warranty",
       tRuleRev:
         "<strong>Stage 1 Revisions:</strong> All structural, scope, and workflow adjustments happen during Stage 1 until the written blueprint is approved. Directional pivots after execution begins are scoped as an additional SKU.",
       tRulePay: (legal: string | number) =>

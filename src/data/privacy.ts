@@ -12,7 +12,7 @@ export type PrivacyCopy = {
   sections: Section[];
 };
 
-export const PRIVACY_UPDATED = "2026-12-24";
+export const PRIVACY_UPDATED = "2026-12-28";
 
 type Meta = { legalEntity: string; email: string; whatsappDisplay: string; address: string };
 
@@ -33,7 +33,7 @@ const id = (m: Meta): PrivacyCopy => ({
     {
       title: "2. Data yang diproses saat Anda berkunjung",
       body: [
-        "Situs ini berupa halaman statis. Kami tidak punya akun pengguna, tidak memasang cookie sendiri, tidak memakai alat perekam sesi, dan tidak memasang iklan atau pelacak iklan.",
+        "Situs ini berupa halaman statis. Kami tidak punya akun pengguna, tidak memakai alat perekam sesi, dan tidak memasang iklan. Selain cookie Google Analytics yang dijelaskan di bagian 3, kami tidak memasang cookie sendiri.",
         "Seperti situs lain, browser Anda tetap mengirim data teknis setiap kali memuat halaman, misalnya alamat IP, jenis browser dan perangkat, halaman yang dibuka, dan waktu akses. Data ini diterima oleh penyedia layanan di bagian 3.",
         "Di halaman katalog, pilihan mode terang atau gelap disimpan di penyimpanan lokal browser Anda (kunci bizzagi-theme). Nilai ini tidak dikirim ke mana pun dan bisa Anda hapus lewat pengaturan browser.",
       ],
@@ -44,6 +44,7 @@ const id = (m: Meta): PrivacyCopy => ({
       list: [
         "<strong>Cloudflare</strong>: menyajikan seluruh situs dan melindunginya dari lalu lintas berbahaya. Cloudflare menerima data teknis setiap permintaan.",
         "<strong>Cloudflare Web Analytics</strong>: menghitung statistik kunjungan, misalnya jumlah tampilan halaman dan negara asal. Menurut Cloudflare, layanan ini tidak memakai cookie.",
+        `<strong>Google Analytics, lewat Google Tag Manager</strong>: menghitung kunjungan, klik pada tombol kontak, dan form yang terkirim. Isi form dan pesan WhatsApp tidak dikirim ke Google Analytics. Layanan ini memasang cookie dengan nama berawalan <code>_ga</code>, dan data kejadiannya disimpan 14 bulan. Fitur iklannya kami matikan. Pengunjung dari Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss diukur tanpa cookie analitik. Bila tidak ingin dihitung, pasang <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">add-on penolakan dari Google</a> di browser Anda.`,
         "<strong>Google Fonts</strong>: menyediakan huruf yang dipakai situs. Saat huruf dimuat, Google menerima alamat IP dan jenis browser Anda.",
         "<strong>Google Maps</strong>: peta lokasi kantor di bagian Kontak beranda. Peta ini dimuat dari Google, yang menerima alamat IP Anda dan dapat memasang cookie miliknya.",
         "<strong>WhatsApp</strong>: hanya dibuka bila Anda menekan tombol atau tautan WhatsApp. Percakapan selanjutnya tunduk pada kebijakan WhatsApp.",
@@ -98,7 +99,7 @@ const en = (m: Meta): PrivacyCopy => ({
     {
       title: "2. Data processed when you visit",
       body: [
-        "This site is made of static pages. We have no user accounts, set no cookies of our own, use no session recording tools, and run no ads or ad trackers.",
+        "This site is made of static pages. We have no user accounts, use no session recording tools, and run no ads. Apart from the Google Analytics cookies explained in section 3, we set no cookies of our own.",
         "As with any website, your browser still sends technical data each time it loads a page, such as your IP address, browser and device type, the page opened, and the time of access. This data reaches the providers listed in section 3.",
         "On the catalog pages, your light or dark mode choice is kept in your browser's local storage (key bizzagi-theme). It is not sent anywhere, and you can clear it in your browser settings.",
       ],
@@ -109,6 +110,7 @@ const en = (m: Meta): PrivacyCopy => ({
       list: [
         "<strong>Cloudflare</strong>: serves the whole site and protects it from malicious traffic. Cloudflare receives the technical data of every request.",
         "<strong>Cloudflare Web Analytics</strong>: counts visit statistics such as page views and country of origin. According to Cloudflare, it does not use cookies.",
+        `<strong>Google Analytics, through Google Tag Manager</strong>: counts visits, clicks on contact buttons, and sent forms. What you type in a form and your WhatsApp messages are not sent to Google Analytics. It sets cookies whose names start with <code>_ga</code>, and event data is kept for 14 months. We keep its advertising features off. Visitors in the European Economic Area, the UK, and Switzerland are measured without analytics cookies. If you do not want to be counted, install <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google's opt-out add-on</a> in your browser.`,
         "<strong>Google Fonts</strong>: supplies the typefaces the site uses. When they load, Google receives your IP address and browser type.",
         "<strong>Google Maps</strong>: the office map in the Contact section of the home page. It loads from Google, which receives your IP address and may set its own cookies.",
         "<strong>WhatsApp</strong>: opens only when you press a WhatsApp button or link. The conversation that follows falls under WhatsApp's policy.",

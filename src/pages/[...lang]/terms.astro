@@ -34,7 +34,7 @@ const { meta, rules, services } = catalogs[locale];
         <p class="text-bz-muted mt-0 mx-0 mb-8">{ui.termsIndexSub}</p>
       </div>
 
-      <div class={`${c.rulesPanel} mb-11`}>
+      <div class={`${c.rulesPanel} mb-4`}>
         {
           rules.map((rule) => (
             <article class={c.ruleCol}>
@@ -44,6 +44,10 @@ const { meta, rules, services } = catalogs[locale];
           ))
         }
       </div>
+      <article class="mb-11 py-[26px] px-6 border border-bz-border rounded-lg bg-bz-panel">
+        <h2 class={c.ruleH3}>{ui.warrantyTitle}</h2>
+        <p class={`${c.ruleP} max-w-[82ch]`}>{ui.warrantyText}</p>
+      </article>
 
       <div class={c.bandHead}>
         <h2 class={c.bandH2}>{ui.termsPerSkuH2}</h2>

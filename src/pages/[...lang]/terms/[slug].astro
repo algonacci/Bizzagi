@@ -1,7 +1,7 @@
 ---
 import type { GetStaticPaths } from "astro";
 import CatalogLayout from "@/layouts/CatalogLayout.astro";
-import { LOCALES, catalogs, priceOf, type Category, type LocaleKey, type Service } from "@/lib/catalog";
+import { LOCALES, TERMS_UPDATED, catalogs, priceOf, type Category, type LocaleKey, type Service } from "@/lib/catalog";
 import { skuOgImage } from "@/lib/og-banner";
 import { SITE, escapeHtml, waLink } from "@/lib/site";
 import * as c from "@/lib/ui";
@@ -79,7 +79,7 @@ const sections = [
           <div>{ui.metaCat}: <strong>{category.name}</strong></div>
           <div>{ui.metaFrom}: <strong>{priceDisplay}</strong></div>
           <div>{ui.metaSla}: <strong>{svc.turnaround}</strong></div>
-          <div>{ui.metaEffective}: <strong>{meta.lastUpdated}</strong></div>
+          <div>{ui.metaEffective}: <strong>{TERMS_UPDATED}</strong></div>
         </div>
 
         {
@@ -102,6 +102,7 @@ const sections = [
             <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRulePay(escapeHtml(meta.legalEntity))} />
             <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRuleThird(escapeHtml(svc.priceNote))} />
             <li class={`${c.plainLi} text-bz-muted`} set:html={ui.tRuleOwn} />
+            <li class={`${c.plainLi} text-bz-muted`}><strong>{ui.warrantyTitle}:</strong> {ui.warrantyText}</li>
           </ul>
         </section>
 
