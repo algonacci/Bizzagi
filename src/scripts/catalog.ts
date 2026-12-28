@@ -1,3 +1,5 @@
+import { track } from "./pageEvents";
+
 const isEn = (document.documentElement.lang || "id").toLowerCase().startsWith("en");
 const t = isEn
   ? {
@@ -194,6 +196,7 @@ if (orderForm) {
       statusEl.innerHTML = t.openingWa(waUrl);
       statusEl.dataset.state = "success";
     }
+    track("form_submit", { form_name: "service_order" });
     window.open(waUrl, "_blank", "noopener,noreferrer");
   });
 }
