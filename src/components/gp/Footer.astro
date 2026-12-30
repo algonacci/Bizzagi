@@ -13,6 +13,7 @@ interface Props {
 }
 
 const { brand, infoClass, columns, credits = false } = Astro.props;
+const isEn = Astro.url.pathname === "/en" || Astro.url.pathname.startsWith("/en/");
 ---
 
 <footer id="footer" class="bg-black pt-0 px-0 pb-[30px] text-white text-[0.875rem]">
@@ -47,6 +48,9 @@ const { brand, infoClass, columns, credits = false } = Astro.props;
   <div class={container}>
     <div class="text-center pt-[30px]">
       &copy; Copyright <strong><span>{brand}</span></strong>. All Rights Reserved
+    </div>
+    <div class="pt-2.5 text-center text-[13px]">
+      <a href={isEn ? "https://algonetwork.id/en" : "https://algonetwork.id/"} class="text-white underline hover:text-brand">{isEn ? "Part of Algo Network Indonesia" : "Bagian dari Algo Network Indonesia"}</a>
     </div>
     {
       credits && (
