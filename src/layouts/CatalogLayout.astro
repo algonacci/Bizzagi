@@ -133,6 +133,7 @@ const footerLink = "text-bz-muted [transition:color_0.2s_ease] hover:text-bz-acc
           </a>
           <p class="mt-2.5 mb-1 mx-0 text-[0.9rem] text-bz-muted max-w-[44ch]">{ui.footerTagline(meta.legalEntity)}</p>
           <div class="text-[0.82rem] text-bz-faint">&copy; 2026 Bizzagi &middot; {meta.address}</div>
+          <a href={loc.lang === "en" ? "https://algonetwork.id/en" : "https://algonetwork.id/"} class:list={[footerLink, "inline-block mt-1 text-[0.82rem]"]}>{loc.lang === "en" ? "Part of Algo Network Indonesia" : "Bagian dari Algo Network Indonesia"}</a>
           <SocialLinks class={footerLink} />
         </div>
 
